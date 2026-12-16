@@ -1,6 +1,6 @@
 /* Generado por el motor de Cero Vagos. No editar a mano. */
 window.CERO_VAGOS = {
- "generado": "2026-12-16T01:26:01",
+ "generado": "2026-12-16T16:15:30",
  "total": 470,
  "stats": {
   "total_procesadas": 33987,
