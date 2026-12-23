@@ -1,20 +1,20 @@
 /* Generado por el motor de Cero Vagos. No editar a mano. */
 window.CERO_VAGOS = {
- "generado": "2026-12-22T12:54:51",
- "total": 431,
+ "generado": "2026-12-23T12:29:45",
+ "total": 429,
  "stats": {
-  "total_procesadas": 34346,
-  "aprobadas_vigentes": 431,
-  "tasa_aprobacion": 1.3,
-  "sin_sueldo": 25983,
+  "total_procesadas": 34440,
+  "aprobadas_vigentes": 429,
+  "tasa_aprobacion": 1.2,
+  "sin_sueldo": 26063,
   "pct_sin_sueldo": 76,
   "sueldo_mediano": 1500,
   "por_fuente": {
-   "Bumeran": 371,
+   "Bumeran": 369,
    "Laborum": 60
   },
   "por_departamento": {
-   "Lima": 360,
+   "Lima": 358,
    "Arequipa": 22,
    "Callao": 19,
    "La Libertad": 6,
@@ -33,6 +33,93 @@ window.CERO_VAGOS = {
  "ofertas": [
   {
    "id": 1,
+   "puesto": "Jefe",
+   "empresa": "LIVING GREEN INTERNATIONAL",
+   "cat": "Marketing",
+   "min": 4900,
+   "max": 5000,
+   "moneda": "PEN",
+   "modalidad": "Presencial",
+   "ciudad": "Lima",
+   "fuente": "Bumeran",
+   "dias": 1,
+   "vence": "2027-03-22",
+   "restan": 89,
+   "score": 100,
+   "resumen": "Buscamos al mejor talento para asumir el reto de Jefe/a de Contenido y Narrativa de Marca con una visión estratégica de marca para dirigir nuestro equipo interno de diseño, audiovisual y redacción.",
+   "funciones": [
+    "Liderar y guiar al equipo de diseño, audiovisual y redacción creativa.",
+    "Desarrollar y ejecutar estrategias de contenido y narrativa de marca.",
+    "Gestionar la recepción de briefs, la conceptualización y el desarrollo de propuestas creativas.",
+    "Asegurar la coherencia y calidad de la comunicación de marca en todas las plataformas.",
+    "Coordinar las estrategias de marketing con las áreas comerciales por canal.",
+    "Proporcionar retroalimentación clara y constructiva al equipo.",
+    "Colaborar con otros equipos para alinear las estrategias de contenido con los objetivos generales."
+   ],
+   "requisitos": [
+    "Bachiller o titulado en Marketing, Comunicación, Publicidad, Administración de Empresas o carreras afines.",
+    "Experiencia mínima de 3 años en puestos similares.",
+    "Experiencia comprobada en agencias de publicidad o en roles de marketing de marca.",
+    "Experiencia en liderazgo de equipos creativos.",
+    "Sólida comprensión de la estrategia de marca y la narrativa.",
+    "Excelentes habilidades de comunicación, presentación y gestión de proyectos.",
+    "Capacidad para pensar de forma estratégica y creativa.",
+    "Portfolio que demuestre experiencia en la gestión de contenido y narrativa de marca."
+   ],
+   "beneficios": [
+    "Ingreso a planilla desde el primer día (con todos los beneficios de ley).",
+    "Seguro de salud complementario (EPS cubierta al porcentaje que aplique).",
+    "Día libre por tu cumpleaños.",
+    "Early fridays - todo el año.",
+    "Descuentos hasta el 50% en productos de la marca.",
+    "Autonomía y liderazgo para proponer, innovar y dejar tu huella en la evolución visual y narrativa de una marca emblemática.",
+    "Oportunidad de crecimiento y aprendizaje.",
+    "Estabilidad laboral y pertenecer a una marca peruana líder en su rubro.",
+    "Si cuentas con disponibilidad inmediata, envíanos tu CV + portafolio y se parte de la familia Santa Natura! 🍃✨"
+   ],
+   "url": "https://www.bumeran.com.pe/empleos/jefe-a-de-contenido-y-narrativa-de-marca-living-green-international-1118708795.html"
+  },
+  {
+   "id": 2,
+   "puesto": "Ingeniero de Proyectos",
+   "empresa": "Confidencial",
+   "cat": "Ingeniería",
+   "min": 1800,
+   "max": 2000,
+   "moneda": "PEN",
+   "modalidad": "Presencial",
+   "ciudad": "Lima",
+   "fuente": "Bumeran",
+   "dias": 1,
+   "vence": "2027-03-22",
+   "restan": 89,
+   "score": 96,
+   "resumen": "En Bitel Digital Solutions (BDS), buscamos a un nuevo Ingeniero de proyectos , que cumplirá las siguientes funciones :",
+   "funciones": [
+    "Apoyar en la planificación, ejecución, seguimiento y cierre de los proyectos asignados.",
+    "Realizar el seguimiento de cronogramas, hitos, riesgos y entregables del proyecto.",
+    "Coordinar con equipos internos, proveedores y contratistas.",
+    "Coordinar con las sucursales para los diversos proyectos de corp",
+    "Asegurar el cumplimiento de la metodología, estándares y procedimientos de la PMO",
+    "Apoyar en la gestión de riesgos y en la escalación de incidencias."
+   ],
+   "requisitos": [
+    "Egresado o Bachiller en Telecomunicaciones o Ingeniería Electrónica (no estudiantes)",
+    "1 año de experiencia en gestión de proyectos o roles de coordinación",
+    "Conocimiento de gestión de proyectos (alcance, tiempo, costos y riesgos)",
+    "Conocimiento de procesos y documentación PMO.",
+    "Disponibilidad para apoyar en actividades de campo",
+    "Manejo del idioma inglés oral como mínimo a nivel B1 (se evaluará)"
+   ],
+   "beneficios": [
+    "Ingreso a planilla MyPE (del partner de Bitel)",
+    "Seguro EsSalud",
+    "Oportunidad de crecimiento y línea de carrera"
+   ],
+   "url": "https://www.bumeran.com.pe/empleos/ingeniero-de-proyectos-ing-telecomunicaciones-o-electronica-1118708690.html"
+  },
+  {
+   "id": 3,
    "puesto": "Atención al cliente",
    "empresa": "Laureate Perú",
    "cat": "Ingeniería",
@@ -42,9 +129,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 0,
+   "dias": 1,
    "vence": "2027-03-22",
-   "restan": 90,
+   "restan": 89,
    "score": 95,
    "resumen": "En Cibertec contribuimos a la transformación del Perú a través de una educación inclusiva, accesible y de calidad que transforma vidas .",
    "funciones": [
@@ -77,7 +164,48 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/acompanamiento-y-retencion-temporal-6-meses-cibertec-fijo-s-1770-cercado-de-lima-laureate-peru-1118707208.html"
   },
   {
-   "id": 2,
+   "id": 4,
+   "puesto": "Representante de Servicios",
+   "empresa": "CAJA CUSCO",
+   "cat": "Ventas",
+   "min": 1380,
+   "max": 1380,
+   "moneda": "PEN",
+   "modalidad": "Presencial",
+   "ciudad": "Cusco",
+   "fuente": "Bumeran",
+   "dias": 1,
+   "vence": "2027-04-21",
+   "restan": 119,
+   "score": 94,
+   "resumen": "Atender las operaciones de clientes y realizar la venta de servicios brindando un servicio de calidad, transparencia de información y guardando la confidencialidad de las operaciones e información de clientes garantizando la confidencialidad de información de los usuarios.",
+   "funciones": [
+    "Atender las operaciones de clientes y realizar la venta de servicios brindando un servicio de calidad, transparencia de información y guardando la confidencialidad de las operaciones e información de clientes garantizando la confidencialidad de información de los usuarios.",
+    "Orientar a los clientes con información transparente sobre los productos y servicios que se ofrecen, brindando soluciones para asegurar una atención de calidad, cortesía a clientes y preservar una buena imagen institucional.",
+    "Realizar la venta de servicios según las metas asignadas para el cumplimiento de objetivos de las Agencia y de la empresa.",
+    "Realizar el cuadre de efectivo de forma diaria e informar en caso de identificar sobrantes o faltantes para cumplir con los procedimientos de control interno.",
+    "Realizar actividades de control interno que aseguren que las operaciones se realicen cumpliendo los procedimientos internos y normas de entes supervisores, a fin de minimizar riesgos de sanciones."
+   ],
+   "requisitos": [
+    "Experiencia al Cliente",
+    "Espíritu Colaborativo",
+    "Mejora Continua",
+    "Profesional Técnico, Egresado, Bachiller o Estudios truncos de cualquier especialidad de Institutos o Universidades.",
+    "Representante de servicios con categoría superior: Seis (6) meses en el mismo cargo o un (1) año como Auxiliar de Atención al Usuario y Calidad o Puestos equivalentes en empresas del Sistema Financiero.",
+    "Representante de servicios junior: sin experiencia"
+   ],
+   "beneficios": [
+    "Remuneración fija de S/. 1380.",
+    "Tarjeta de alimentación trimestral.",
+    "Oportunidad de Línea de carrera.",
+    "Ingreso a planilla con todos los beneficios de ley.",
+    "Opcional: Acceso a seguro privado de salud.",
+    "Fecha límite de postulación: Lunes 28 de Diciembre del 2026"
+   ],
+   "url": "https://www.bumeran.com.pe/empleos/representante-de-servicios-agencia-puerto-maldonado-caja-cusco-1118708628.html"
+  },
+  {
+   "id": 5,
    "puesto": "Asistente Contable",
    "empresa": "Hunting Consulting SAC",
    "cat": "Contabilidad",
@@ -87,9 +215,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 0,
+   "dias": 1,
    "vence": "2027-03-22",
-   "restan": 90,
+   "restan": 89,
    "score": 92,
    "resumen": "Gestionar y registrar comprobantes de compras y ventas, verificando su correcto sustento contable.",
    "funciones": [
@@ -115,7 +243,53 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/asistente-contable-trabajo-de-lunes-a-viernes-hunting-consulting-sac-1118707225.html"
   },
   {
-   "id": 3,
+   "id": 6,
+   "puesto": "Teleoperador de Ventas Call Center",
+   "empresa": "Confidencial",
+   "cat": "Ventas",
+   "min": 1300,
+   "max": 1300,
+   "moneda": "PEN",
+   "modalidad": "Presencial",
+   "ciudad": "Lima",
+   "fuente": "Bumeran",
+   "dias": 1,
+   "vence": "2027-03-22",
+   "restan": 89,
+   "score": 89,
+   "resumen": "La Universidad Norbert Wiener se encuentra en búsqueda de un(a) Ejecutivo(a) de Ventas Call Center para incorporarse a nuestro equipo comercial.",
+   "funciones": [
+    "Realizar llamadas a potenciales clientes para brindar información sobre los programas académicos de la universidad.",
+    "Contactar y realizar seguimiento a prospectos interesados en carreras y programas de estudio.",
+    "Asesorar a los postulantes durante el proceso de admisión y matrícula.",
+    "Gestionar y realizar seguimiento a la base de datos asignada.",
+    "Registrar y actualizar la información de los prospectos en el sistema.",
+    "Cumplir con los objetivos y metas comerciales establecidos.",
+    "Realizar seguimiento oportuno para lograr el cierre de ventas.",
+    "Brindar una atención de calidad y resolver consultas de los potenciales estudiantes.",
+    "Tipo de trabajo",
+    "Modalidad: Presencial.",
+    "Jornada: Tiempo completo.",
+    "Lugar de trabajo: Lima."
+   ],
+   "requisitos": [
+    "Experiencia en ventas, call center, atención al cliente o puestos comerciales.",
+    "Disponibilidad para trabajar de manera presencial Lima",
+    "Habilidades de comunicación, negociación y orientación al logro.",
+    "Manejo de herramientas ofimáticas a nivel básico/intermedio.Teleoperador de Ventas / Call Center / Sector educativo / variable asegurable desde el 1er mes"
+   ],
+   "beneficios": [
+    "Ingreso a planilla desde el primer día.",
+    "Sueldo S/1300 + comisiones S/3000 a mas",
+    "Incentivos y bonos por cumplimiento de objetivos.",
+    "Capacitación y acompañamiento constante.",
+    "Oportunidad de desarrollo y crecimiento profesional.",
+    "Pertenecer a una institución educativa reconocida."
+   ],
+   "url": "https://www.bumeran.com.pe/empleos/teleoperador-de-ventas-call-center-sector-educativo-comisiones-s-3000-a-mas-1118708791.html"
+  },
+  {
+   "id": 7,
    "puesto": "Asistente de Operaciones E-commerce",
    "empresa": "SANTILLANA S.A.",
    "cat": "Logística",
@@ -125,9 +299,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 1,
+   "dias": 2,
    "vence": "2027-03-21",
-   "restan": 89,
+   "restan": 88,
    "score": 97,
    "resumen": "Misión del puesto: Brindar asistencia en todo el proceso y flujo de atención logísticos de los pedidos adquiridos por los canales on-line. Gestionar reclamos y reprogramaciones con cliente interno y externo.",
    "funciones": [
@@ -160,7 +334,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/asistente-de-operaciones-e-commerce-santillana-s.a.-1118707154.html"
   },
   {
-   "id": 4,
+   "id": 8,
    "puesto": "Técnico de Mantenimiento",
    "empresa": "OXO LABORATORIO OPTICO",
    "cat": "Ingeniería",
@@ -170,9 +344,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 1,
+   "dias": 2,
    "vence": "2027-03-21",
-   "restan": 89,
+   "restan": 88,
    "score": 95,
    "resumen": "CONVOCATORIA LABORAL: TÉCNICO DE MANTENIMIENTO",
    "funciones": [
@@ -200,7 +374,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/tecnico-de-mantenimiento-oxo-laboratorio-optico-1118707054.html"
   },
   {
-   "id": 5,
+   "id": 9,
    "puesto": "Analista de Selección Senior- Inglés avanzado",
    "empresa": "CHAMBA TALENT S.A.C.",
    "cat": "Recursos Humanos",
@@ -210,9 +384,9 @@ window.CERO_VAGOS = {
    "modalidad": "Remoto",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 1,
+   "dias": 2,
    "vence": "2027-03-21",
-   "restan": 89,
+   "restan": 88,
    "score": 95,
    "resumen": "¡Estamos buscando talento para nuestro equipo!",
    "funciones": [
@@ -243,7 +417,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/analista-de-seleccion-senior-ingles-avanzado-chamba-talent-s.a.c.-1118707103.html"
   },
   {
-   "id": 6,
+   "id": 10,
    "puesto": "Analista de data y calidad",
    "empresa": "CHAMBA TALENT S.A.C.",
    "cat": "Tecnología",
@@ -253,9 +427,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 1,
+   "dias": 2,
    "vence": "2027-03-21",
-   "restan": 89,
+   "restan": 88,
    "score": 95,
    "resumen": "¿Cuáles serán tus principales funciones?",
    "funciones": [
@@ -288,7 +462,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/analista-de-data-y-calidad-chamba-talent-s.a.c.-1118707120.html"
   },
   {
-   "id": 7,
+   "id": 11,
    "puesto": "Tecnico Mantenimiento Mecánico",
    "empresa": "Productos Paraíso del Perú",
    "cat": "Ingeniería",
@@ -298,9 +472,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Callao",
    "fuente": "Bumeran",
-   "dias": 1,
+   "dias": 2,
    "vence": "2027-04-20",
-   "restan": 119,
+   "restan": 118,
    "score": 91,
    "resumen": "Mantener el correcto funcionamiento de todas las máquinas y equipos industriales existentes en la empresa.",
    "funciones": [
@@ -331,7 +505,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/tecnico-mantenimiento-mecanico-productos-paraiso-del-peru-1118707066.html"
   },
   {
-   "id": 8,
+   "id": 12,
    "puesto": "Analista de Contrataciones de Bienes y Servicios",
    "empresa": "Caja de Pensiones Militar Policial",
    "cat": "Ingeniería",
@@ -341,9 +515,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 1,
+   "dias": 2,
    "vence": "2027-03-21",
-   "restan": 89,
+   "restan": 88,
    "score": 89,
    "resumen": "Brindar asistencia técnica a las unidades orgánicas usuarias para la elaboración de las especificaciones técnicas y/o términos de referencia relacionadas a contrataciones de bienes y servicios de la CPMP, iguales o inferiores a ocho (8) UIT .",
    "funciones": [
@@ -380,7 +554,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/analista-de-contrataciones-de-bienes-y-servicios-caja-de-pensiones-militar-policial-1118707116.html"
   },
   {
-   "id": 9,
+   "id": 13,
    "puesto": "Diseñadora Gráfica y Audiovisual",
    "empresa": "SEMDRIA CORP SAC",
    "cat": "Marketing",
@@ -390,9 +564,9 @@ window.CERO_VAGOS = {
    "modalidad": "Remoto",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 1,
+   "dias": 2,
    "vence": "2027-02-19",
-   "restan": 59,
+   "restan": 58,
    "score": 86,
    "resumen": "Crear piezas de diseño gráfico para diversas plataformas.",
    "funciones": [
@@ -419,7 +593,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/disenadora-grafica-y-audiovisual-part-time-semdria-corp-sac-1118707165.html"
   },
   {
-   "id": 10,
+   "id": 14,
    "puesto": "Ejecutiva de Ventas B2C Senior",
    "empresa": "GRUPO FAX",
    "cat": "Ventas",
@@ -429,9 +603,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 2,
+   "dias": 3,
    "vence": "2027-02-18",
-   "restan": 58,
+   "restan": 57,
    "score": 90,
    "resumen": "Gestionar cartera de clientes y atender leads.",
    "funciones": [
@@ -457,7 +631,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/ejecutiva-de-ventas-b2c-senior-grupo-fax-1118705741.html"
   },
   {
-   "id": 11,
+   "id": 15,
    "puesto": "Asesor de Negocios Chiclayo",
    "empresa": "TECHNETSOL SOCIEDAD ANONIMA CERRADA",
    "cat": "Ventas",
@@ -467,9 +641,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Chiclayo",
    "fuente": "Bumeran",
-   "dias": 2,
+   "dias": 3,
    "vence": "2027-04-19",
-   "restan": 118,
+   "restan": 117,
    "score": 89,
    "resumen": "Horarios flexibles, altas comisiones y crecimiento real. Vacantes disponibles ¡Postula ahora!",
    "funciones": [
@@ -497,7 +671,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/asesor-de-negocios-chiclayo-banca-pyme-fuerza-de-ventas-externa-scotiabank-technetsol-sociedad-anonima-cerrada-1118705708.html"
   },
   {
-   "id": 12,
+   "id": 16,
    "puesto": "Practicante de Servicio Técnico",
    "empresa": "Confidencial",
    "cat": "Prácticas",
@@ -507,9 +681,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 2,
+   "dias": 3,
    "vence": "2027-03-20",
-   "restan": 88,
+   "restan": 87,
    "score": 87,
    "resumen": "Apoyar en la gestión y seguimiento de órdenes de servicio.",
    "funciones": [
@@ -540,7 +714,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/practicante-de-servicio-tecnico-callao-1118705757.html"
   },
   {
-   "id": 13,
+   "id": 17,
    "puesto": "Operario de Limpieza",
    "empresa": "ManpowerGroup Perú",
    "cat": "Ventas",
@@ -550,9 +724,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 2,
+   "dias": 3,
    "vence": "2027-03-20",
-   "restan": 88,
+   "restan": 87,
    "score": 81,
    "resumen": "¡Únete a nuestro equipo de Operarios de Limpieza!",
    "funciones": [
@@ -578,7 +752,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/sin-experiencia-operario-de-limpieza-turno-a-escoger-ingreso-directo-manpowergroup-peru-1118705766.html"
   },
   {
-   "id": 14,
+   "id": 18,
    "puesto": "Analista de Sistemas",
    "empresa": "Believing Talents",
    "cat": "Tecnología",
@@ -588,9 +762,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 3,
+   "dias": 4,
    "vence": "2027-02-17",
-   "restan": 57,
+   "restan": 56,
    "score": 95,
    "resumen": "Envía tu CV al correo: lourdes﹫believingtalents.com (único medio de recepción de CV)",
    "funciones": [
@@ -619,7 +793,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/analista-de-sistemas-sector-educativo-y-religioso-believing-talents-1118705505.html"
   },
   {
-   "id": 15,
+   "id": 19,
    "puesto": "Asesor comercial",
    "empresa": "TECHNETSOL SOCIEDAD ANONIMA CERRADA",
    "cat": "Ventas",
@@ -629,9 +803,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Huaraz",
    "fuente": "Bumeran",
-   "dias": 3,
+   "dias": 4,
    "vence": "2027-04-18",
-   "restan": 117,
+   "restan": 116,
    "score": 89,
    "resumen": "Horarios flexibles, altas comisiones y crecimiento real. ¡Postula ahora!",
    "funciones": [
@@ -659,7 +833,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/asesor-comercial-banca-pyme-scotiabank-huaraz-altas-comisiones-technetsol-sociedad-anonima-cerrada-1118705541.html"
   },
   {
-   "id": 16,
+   "id": 20,
    "puesto": "Tecnico de Mantenimiento y Servicios Generales",
    "empresa": "CASALINDA",
    "cat": "Ingeniería",
@@ -669,9 +843,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 3,
+   "dias": 4,
    "vence": "2027-03-19",
-   "restan": 87,
+   "restan": 86,
    "score": 86,
    "resumen": "Estamos buscando un Técnico de Mantenimiento y Servicios Generales con iniciativa, responsabilidad y ganas de crecer junto a nosotros. ¡Postula ahora!",
    "funciones": [
@@ -704,7 +878,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/tecnico-de-mantenimiento-y-servicios-generales-casalinda-1118519224.html"
   },
   {
-   "id": 17,
+   "id": 21,
    "puesto": "Soldador de Estructuras Livianas",
    "empresa": "Metal Brikal Mecanica",
    "cat": "Otros",
@@ -714,9 +888,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 3,
+   "dias": 4,
    "vence": "2027-02-17",
-   "restan": 57,
+   "restan": 56,
    "score": 84,
    "resumen": "Realizar soldadura, armado y habilitado de estructuras metálicas livianas (barandas).",
    "funciones": [
@@ -738,7 +912,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/soldador-de-estructuras-livianas-metal-brikal-mecanica-1118705469.html"
   },
   {
-   "id": 18,
+   "id": 22,
    "puesto": "Practicante Comercial Volvo Ce",
    "empresa": "Volvo Perú  S.A.",
    "cat": "Prácticas",
@@ -748,9 +922,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 4,
+   "dias": 5,
    "vence": "2027-03-18",
-   "restan": 86,
+   "restan": 85,
    "score": 94,
    "resumen": "¿Buscas nuevos retos? ¿Te apasiona el área Comercial?",
    "funciones": [
@@ -781,7 +955,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/practicante-comercial-volvo-ce-volvo-peru-s.a.-1118705246.html"
   },
   {
-   "id": 19,
+   "id": 23,
    "puesto": "Asesor Comercial",
    "empresa": "Confidencial",
    "cat": "Ventas",
@@ -791,9 +965,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 4,
+   "dias": 5,
    "vence": "2027-02-16",
-   "restan": 56,
+   "restan": 55,
    "score": 90,
    "resumen": "Nuestro cliente es una empresa en crecimiento, dedicada a la venta de motos y vehículos eléctricos, que busca sumar a su equipo a un(a) Asesor de Ventas",
    "funciones": [
@@ -825,7 +999,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/asesor-comercial-1118705059.html"
   },
   {
-   "id": 20,
+   "id": 24,
    "puesto": "Tecnico Electricista Industrial",
    "empresa": "Confidencial",
    "cat": "Ingeniería",
@@ -835,9 +1009,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 6,
+   "dias": 7,
    "vence": "2027-03-16",
-   "restan": 84,
+   "restan": 83,
    "score": 98,
    "resumen": "Importante empresa del sector Industrial se Encuentra en búsqueda de un técnico Electricista para Santa Anita",
    "funciones": [
@@ -867,7 +1041,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/tecnico-electricista-industrial-santa-anita-planilla-directa-1118702340.html"
   },
   {
-   "id": 21,
+   "id": 25,
    "puesto": "Mecanico de Planta Concentradora",
    "empresa": "MINERA BATEAS",
    "cat": "Ingeniería",
@@ -877,9 +1051,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Arequipa",
    "fuente": "Bumeran",
-   "dias": 6,
+   "dias": 7,
    "vence": "2027-04-15",
-   "restan": 114,
+   "restan": 113,
    "score": 97,
    "resumen": "Ejecutar trabajos de mantenimiento mecánico preventivo y correctivo en equipos y sistemas de planta.",
    "funciones": [
@@ -910,49 +1084,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/mecanico-de-planta-concentradora-minera-bateas-1118702484.html"
   },
   {
-   "id": 22,
-   "puesto": "Analista comercial",
-   "empresa": "Confidencial",
-   "cat": "Ventas",
-   "min": 2500,
-   "max": 3500,
-   "moneda": "PEN",
-   "modalidad": "Presencial",
-   "ciudad": "Lima",
-   "fuente": "Bumeran",
-   "dias": 6,
-   "vence": "2027-03-16",
-   "restan": 84,
-   "score": 93,
-   "resumen": "Buscamos un(a) Analista Comercial que brinde soporte a la gestión comercial mediante el análisis de información, elaboración de indicadores y seguimiento de los resultados del negocio.",
-   "funciones": [
-    "Elaborar y actualizar reportes y dashboards analíticos de la gestión comercial.",
-    "Analizar los resultados periódicos de los indicadores de gestión .",
-    "Realizar seguimiento a los inventarios de producto terminado y telas , considerando rotación y niveles de agotamiento.",
-    "Identificar oportunidades para optimizar y simplificar procesos .",
-    "Definir indicadores para medir el desempeño de negocios y campañas comerciales.",
-    "Proponer promociones y descuentos para productos fuera de temporada y clientes específicos.",
-    "Mantener actualizadas las bases de información de la empresa.",
-    "Brindar soporte en la implementación de nuevos proyectos ."
-   ],
-   "requisitos": [
-    "Bachiller o egresado(a) de Ingeniería Industrial, Ingeniería de Sistemas o Administración .",
-    "Mínimo 2 años de experiencia en el área funcional.",
-    "Experiencia en análisis, control y gestión de indicadores .",
-    "Manejo de Excel Avanzado .",
-    "Inglés básico.",
-    "Deseable conocimiento de: SAP, Power BI, SQL, QVIEW"
-   ],
-   "beneficios": [
-    "Ingreso a planilla desde el primer día.",
-    "Oportunidades de desarrollo y aprendizaje.",
-    "Integrarte a un grupo empresarial con presencia en diferentes sectores.",
-    "Si cuentas con experiencia en análisis comercial, indicadores y manejo avanzado de Excel, ¡queremos conocerte!"
-   ],
-   "url": "https://www.bumeran.com.pe/empleos/analista-comercial-1118702418.html"
-  },
-  {
-   "id": 23,
+   "id": 26,
    "puesto": "Cajero",
    "empresa": "MERCE CONSULTING",
    "cat": "Ventas",
@@ -962,9 +1094,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 6,
+   "dias": 7,
    "vence": "2027-03-16",
-   "restan": 84,
+   "restan": 83,
    "score": 90,
    "resumen": "¿Tienes experiencia en manejo de caja, te gusta el trabajo dinámico y buscas nuevos retos en el sector retail?",
    "funciones": [
@@ -990,7 +1122,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/cajero-a-|-gestion-rotativa-merce-consulting-1118702476.html"
   },
   {
-   "id": 24,
+   "id": 27,
    "puesto": "Contador General",
    "empresa": "Awara Human Solutions",
    "cat": "Contabilidad",
@@ -1000,9 +1132,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 6,
+   "dias": 7,
    "vence": "2027-03-16",
-   "restan": 84,
+   "restan": 83,
    "score": 89,
    "resumen": "Empresa del sector de servicios tecnológicos y seguridad electrónica se encuentra en búsqueda de un/a Contador/a General, quien será responsable de liderar la gestión contable, financiera y tributaria de la organización.",
    "funciones": [
@@ -1034,7 +1166,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/contador-general-ate-awara-human-solutions-1118702414.html"
   },
   {
-   "id": 25,
+   "id": 28,
    "puesto": "Practicante",
    "empresa": "AVAL PERU S.A",
    "cat": "Prácticas",
@@ -1044,9 +1176,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 6,
+   "dias": 7,
    "vence": "2027-03-16",
-   "restan": 84,
+   "restan": 83,
    "score": 86,
    "resumen": "Practicante Profesional de Contabilidad – Santa Anita",
    "funciones": [
@@ -1077,7 +1209,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/egresados-o-bachiller-en-contabilidad-practicante-profesional-de-contabilidad-lunes-a-viernes-aval-peru-s.a-1118702431.html"
   },
   {
-   "id": 26,
+   "id": 29,
    "puesto": "Asesor",
    "empresa": "Boxera",
    "cat": "Ventas",
@@ -1087,9 +1219,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 7,
+   "dias": 8,
    "vence": "2027-02-13",
-   "restan": 53,
+   "restan": 52,
    "score": 94,
    "resumen": "Brindar asesoramiento y atención a clientes.",
    "funciones": [
@@ -1116,7 +1248,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/asesor-a-de-ventas-y-atencion-al-cliente-part-time-boxera-1118699595.html"
   },
   {
-   "id": 27,
+   "id": 30,
    "puesto": "Ejecutivo de Ventas Técnicas",
    "empresa": "ManpowerGroup Perú",
    "cat": "Ventas",
@@ -1126,9 +1258,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 8,
+   "dias": 9,
    "vence": "2027-03-14",
-   "restan": 82,
+   "restan": 81,
    "score": 97,
    "resumen": "Identificar y desarrollar nuevas oportunidades comerciales en los sectores construcción e industrial.",
    "funciones": [
@@ -1168,7 +1300,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/ejecutivo-de-ventas-tecnicas--construccion-e-industria-manpowergroup-peru-1118699460.html"
   },
   {
-   "id": 28,
+   "id": 31,
    "puesto": "Asesora Atención al Cliente",
    "empresa": "CMC",
    "cat": "Atención al Cliente",
@@ -1178,9 +1310,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Arequipa",
    "fuente": "Bumeran",
-   "dias": 8,
+   "dias": 9,
    "vence": "2027-04-13",
-   "restan": 112,
+   "restan": 111,
    "score": 95,
    "resumen": "CENTRO DE IDIOMAS , con más de 25 años de experiencia en la enseñanza del idioma inglés, se encuentra en la búsqueda de ASESORA DE ATENCIÓN AL CLIENTE para la Sede HUNTER , que cumpla con el siguiente perfil:",
    "funciones": [
@@ -1207,7 +1339,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/asesora-atencion-al-cliente-turno-tarde-sede-hunter-cmc-1118699405.html"
   },
   {
-   "id": 29,
+   "id": 32,
    "puesto": "Atención al cliente",
    "empresa": "ManpowerGroup Perú",
    "cat": "Atención al Cliente",
@@ -1217,9 +1349,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 8,
+   "dias": 9,
    "vence": "2027-03-14",
-   "restan": 82,
+   "restan": 81,
    "score": 92,
    "resumen": "En Manpower Perú buscamos al mejor talento para asumir un nuevo reto laboral como Atención al cliente - Real Plaza Salaverry para laborar. ¡La oportunidad de tener un futuro mejor, está aquí!",
    "funciones": [
@@ -1255,7 +1387,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/atencion-al-cliente-part-time-real-plaza-salaverry-ingreso-inmediato-manpowergroup-peru-1118697799.html"
   },
   {
-   "id": 30,
+   "id": 33,
    "puesto": "Analista de Reclutamiento y Selección",
    "empresa": "Caja de Pensiones Militar Policial",
    "cat": "Recursos Humanos",
@@ -1265,9 +1397,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 8,
+   "dias": 9,
    "vence": "2027-03-14",
-   "restan": 82,
+   "restan": 81,
    "score": 89,
    "resumen": "Somos la empresa “Caja de Pensiones Militar Policial”, ubicada en el distrito de San Isidro y actualmente estamos en búsqueda de un (1) nuevo talento para el puesto de Analista de Reclutamiento y Selección – Dpto. de Gestión de Personas.",
    "funciones": [
@@ -1301,7 +1433,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/analista-de-reclutamiento-y-seleccion-caja-de-pensiones-militar-policial-1118699061.html"
   },
   {
-   "id": 31,
+   "id": 34,
    "puesto": "Atención al Cliente",
    "empresa": "Happyland Perú",
    "cat": "Atención al Cliente",
@@ -1311,9 +1443,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Arequipa",
    "fuente": "Bumeran",
-   "dias": 8,
+   "dias": 9,
    "vence": "2027-03-14",
-   "restan": 82,
+   "restan": 81,
    "score": 86,
    "resumen": "Somos HAPPYLAND, empresa líder en entretenimiento familiar, te invita a postular al equipo de ATENCIÓN AL CLIENTE para nuestro parque del Centro Comercial Mall Arequipa y Real Plaza Arequipa.",
    "funciones": [
@@ -1341,7 +1473,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/atencion-al-cliente-part-time-full-time-happyland-arequipa-happyland-peru-1118697786.html"
   },
   {
-   "id": 32,
+   "id": 35,
    "puesto": "Atención al Cliente",
    "empresa": "Happyland Perú",
    "cat": "Atención al Cliente",
@@ -1351,9 +1483,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Chiclayo",
    "fuente": "Bumeran",
-   "dias": 8,
+   "dias": 9,
    "vence": "2027-03-14",
-   "restan": 82,
+   "restan": 81,
    "score": 86,
    "resumen": "Somos HAPPYLAND, empresa líder en entretenimiento familiar, te invita a postular al equipo de ATENCIÓN AL CLIENTE para nuestro parque del Centro Comercial Real Plaza Chiclayo.",
    "funciones": [
@@ -1382,7 +1514,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/atencion-al-cliente-part-time-full-time-happyland-real-plaza-chiclayo-happyland-peru-1118697788.html"
   },
   {
-   "id": 33,
+   "id": 36,
    "puesto": "Atención al Cliente",
    "empresa": "Happyland Perú",
    "cat": "Atención al Cliente",
@@ -1392,9 +1524,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Huancayo",
    "fuente": "Bumeran",
-   "dias": 8,
+   "dias": 9,
    "vence": "2027-03-14",
-   "restan": 82,
+   "restan": 81,
    "score": 86,
    "resumen": "Somos HAPPYLAND, empresa líder en entretenimiento familiar, te invita a postular al equipo de ATENCIÓN AL CLIENTE para nuestro parque del Centro Comercial Jockey Plaza.",
    "funciones": [
@@ -1423,7 +1555,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/atencion-al-cliente-part-time-full-time-happyland-jockey-plaza-happyland-peru-1118697789.html"
   },
   {
-   "id": 34,
+   "id": 37,
    "puesto": "Atención al Cliente",
    "empresa": "Happyland Perú",
    "cat": "Atención al Cliente",
@@ -1433,9 +1565,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 8,
+   "dias": 9,
    "vence": "2027-03-14",
-   "restan": 82,
+   "restan": 81,
    "score": 86,
    "resumen": "Somos HAPPYLAND, empresa líder en entretenimiento familiar, te invita a postular al equipo de ATENCIÓN AL CLIENTE para nuestro parque del Centro Comercial Real Plaza Salaverry.",
    "funciones": [
@@ -1464,7 +1596,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/atencion-al-cliente-part-time-full-time-happyland-real-plaza-salaverry-happyland-peru-1118697791.html"
   },
   {
-   "id": 35,
+   "id": 38,
    "puesto": "Operario de Limpieza",
    "empresa": "Confidencial",
    "cat": "Ventas",
@@ -1474,9 +1606,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 8,
+   "dias": 9,
    "vence": "2027-04-13",
-   "restan": 112,
+   "restan": 111,
    "score": 79,
    "resumen": "¡Únete a nuestro equipo de Operarios de Limpieza!",
    "funciones": [
@@ -1500,7 +1632,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/operario-de-limpieza-escoge-tu-horarios-fijos-1118699437.html"
   },
   {
-   "id": 36,
+   "id": 39,
    "puesto": "Asesora de atención al cliente",
    "empresa": "ManpowerGroup Perú",
    "cat": "Atención al Cliente",
@@ -1510,9 +1642,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 9,
+   "dias": 10,
    "vence": "2027-03-13",
-   "restan": 81,
+   "restan": 80,
    "score": 97,
    "resumen": "En Manpower Perú buscamos al mejor talento para asumir un nuevo reto laboral como Atención al cliente - San Isidro para laborar en una importante empresa del sector automotriz. ¡La oportunidad de tener un futuro mejor, está aquí!",
    "funciones": [
@@ -1540,7 +1672,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/asesora-de-atencion-al-cliente-san-isidro-ingreso-inmediato-manpowergroup-peru-1118697782.html"
   },
   {
-   "id": 37,
+   "id": 40,
    "puesto": "Analista de Marketing",
    "empresa": "Believing Talents",
    "cat": "Marketing",
@@ -1550,9 +1682,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 9,
+   "dias": 10,
    "vence": "2027-02-11",
-   "restan": 51,
+   "restan": 50,
    "score": 95,
    "resumen": "ENVÍA TU CV: reclutamiento﹫believingtalents.com (ASUNTO: Analista de Marketing)",
    "funciones": [
@@ -1580,7 +1712,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/analista-de-marketing--sector-turismo-believing-talents-1118697643.html"
   },
   {
-   "id": 38,
+   "id": 41,
    "puesto": "Vendedor",
    "empresa": "FOODALI",
    "cat": "Ventas",
@@ -1590,9 +1722,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 9,
+   "dias": 10,
    "vence": "2027-02-11",
-   "restan": 51,
+   "restan": 50,
    "score": 90,
    "resumen": "Estamos cerca al cruce de Av. Villarán con Av. Aviación buscamos personas proactivas, comunicativas, sociables y honestas con afinidad y gusto por la alimentación saludable para unirse a nuestro equipo de atención en tienda.",
    "funciones": [
@@ -1620,7 +1752,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/vendedora-asesora-de-tienda-saludable--part-time-tarde-o-noche--surquillo-foodali-1118697642.html"
   },
   {
-   "id": 39,
+   "id": 42,
    "puesto": "Teleoperador de Ventas",
    "empresa": "Confidencial",
    "cat": "Ventas",
@@ -1630,9 +1762,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 9,
+   "dias": 10,
    "vence": "2027-03-13",
-   "restan": 81,
+   "restan": 80,
    "score": 89,
    "resumen": "La Universidad Norbert Wiener se encuentra en búsqueda de un(a) Ejecutivo(a) de Ventas Call Center para incorporarse a nuestro equipo comercial.",
    "funciones": [
@@ -1666,7 +1798,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/teleoperador-de-ventas-call-center-sector-educativo-variable-asegurable-desde-el-1er-mes-1118697760.html"
   },
   {
-   "id": 40,
+   "id": 43,
    "puesto": "Analista de Formalización Hipotecaria",
    "empresa": "Grupo Carrillo Royalty S.A.C.",
    "cat": "Otros",
@@ -1676,9 +1808,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 9,
+   "dias": 10,
    "vence": "2027-03-13",
-   "restan": 81,
+   "restan": 80,
    "score": 81,
    "resumen": "Supervisar las etapas de prefirma, firma y postfirma, verificando que cada expediente cumpla con los requisitos documentarios y los plazos establecidos.",
    "funciones": [
@@ -1704,7 +1836,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/analista-de-formalizacion-hipotecaria-grupo-carrillo-royalty-s.a.c.-1118697702.html"
   },
   {
-   "id": 41,
+   "id": 44,
    "puesto": "Asistente administrativo",
    "empresa": "Saori  Yagui",
    "cat": "Administración",
@@ -1714,9 +1846,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Callao",
    "fuente": "Bumeran",
-   "dias": 10,
+   "dias": 11,
    "vence": "2027-03-12",
-   "restan": 80,
+   "restan": 79,
    "score": 100,
    "resumen": "Gestionar requerimientos, cotizaciones y órdenes de compra.",
    "funciones": [
@@ -1752,7 +1884,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/asistente-administrativo-a-jr-saori-yagui-1118697139.html"
   },
   {
-   "id": 42,
+   "id": 45,
    "puesto": "Asesor(a) Remoto de Cobranza Telefónica",
    "empresa": "Yo Si Pago",
    "cat": "Contabilidad",
@@ -1762,9 +1894,9 @@ window.CERO_VAGOS = {
    "modalidad": "Remoto",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 10,
+   "dias": 11,
    "vence": "2027-02-10",
-   "restan": 50,
+   "restan": 49,
    "score": 98,
    "resumen": "Gestionar la comunicación telefónica y vía WhatsApp con clientes para la recuperación de deudas.",
    "funciones": [
@@ -1791,7 +1923,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/asesora-remoto-de-cobranza-telefonica-yo-si-pago-1118697384.html"
   },
   {
-   "id": 43,
+   "id": 46,
    "puesto": "Técnico Especialista en Sistemas de Bombeo y Automatización",
    "empresa": "REDITUS",
    "cat": "Tecnología",
@@ -1801,9 +1933,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 10,
+   "dias": 11,
    "vence": "2027-02-10",
-   "restan": 50,
+   "restan": 49,
    "score": 98,
    "resumen": "Ejecutar trabajos de mantenimiento preventivo y correctivo de sistemas de bombeo.",
    "funciones": [
@@ -1832,7 +1964,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/tecnico-especialista-en-sistemas-de-bombeo-y-automatizacion-reditus-1118696279.html"
   },
   {
-   "id": 44,
+   "id": 47,
    "puesto": "Capacitador Comercial- Sector Salud",
    "empresa": "Grupo Red Salud",
    "cat": "Ventas",
@@ -1842,9 +1974,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 10,
+   "dias": 11,
    "vence": "2027-02-10",
-   "restan": 50,
+   "restan": 49,
    "score": 98,
    "resumen": "¡Únete al GRUPO RED SALUD y transforma el cuidado de la salud en el país como Capacitador Comercial!",
    "funciones": [
@@ -1877,7 +2009,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/capacitador-comercial-sector-salud-grupo-red-salud-1118697136.html"
   },
   {
-   "id": 45,
+   "id": 48,
    "puesto": "Asesor financiero",
    "empresa": "NEXO BUSINESS S.A.C.",
    "cat": "Ventas",
@@ -1887,9 +2019,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 10,
+   "dias": 11,
    "vence": "2027-02-10",
-   "restan": 50,
+   "restan": 49,
    "score": 98,
    "resumen": "¿Tienes experiencia en el sector financiero y habilidades comerciales? ¡Esta oportunidad es para ti!",
    "funciones": [
@@ -1923,7 +2055,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/asesor-financiero-nexo-business-s.a.c.-1118697383.html"
   },
   {
-   "id": 46,
+   "id": 49,
    "puesto": "Asesor de inversiones",
    "empresa": "NEXO BUSINESS S.A.C.",
    "cat": "Ventas",
@@ -1933,9 +2065,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 10,
+   "dias": 11,
    "vence": "2027-02-10",
-   "restan": 50,
+   "restan": 49,
    "score": 98,
    "resumen": "¿Tienes experiencia comercial en el sector financiero y habilidades para negociar con clientes e inversionistas? ¡Únete a nuestro equipo!",
    "funciones": [
@@ -1971,7 +2103,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/asesor-de-inversiones-nexo-business-s.a.c.-1118697388.html"
   },
   {
-   "id": 47,
+   "id": 50,
    "puesto": "Asistente de Admisión",
    "empresa": "Innomedic International EIRL",
    "cat": "Ingeniería",
@@ -1981,9 +2113,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 10,
+   "dias": 11,
    "vence": "2027-02-10",
-   "restan": 50,
+   "restan": 49,
    "score": 98,
    "resumen": "Clínica especializada en el rubro de Salud Ocupacional, se encuentra en la búsqueda de nuevos talentos para integrarse a nuestro equipo de trabajo y ocupar la posición de: ASISTENTE DE ADMISIÓN",
    "funciones": [
@@ -2019,7 +2151,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/asistente-de-admision-innomedic-international-eirl-1118697420.html"
   },
   {
-   "id": 48,
+   "id": 51,
    "puesto": "Supervisor de Atención al Cliente",
    "empresa": "MOOBIZ CORP S.A.C",
    "cat": "Atención al Cliente",
@@ -2029,9 +2161,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 10,
+   "dias": 11,
    "vence": "2027-02-10",
-   "restan": 50,
+   "restan": 49,
    "score": 98,
    "resumen": "Contamos con tecnología propia (app y plataforma web), atención humana 24/7 y cobertura nacional . Detrás de cada viaje hay un equipo, no solo un algoritmo.",
    "funciones": [
@@ -2064,7 +2196,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/supervisor-de-atencion-al-cliente--call-center-|-la-molina-moobiz-corp-s.a.c-1118697473.html"
   },
   {
-   "id": 49,
+   "id": 52,
    "puesto": "Ejecutivo Comercial",
    "empresa": "Saori  Yagui",
    "cat": "Ventas",
@@ -2074,9 +2206,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Callao",
    "fuente": "Bumeran",
-   "dias": 10,
+   "dias": 11,
    "vence": "2027-03-12",
-   "restan": 80,
+   "restan": 79,
    "score": 97,
    "resumen": "Prospectar y desarrollar nuevas oportunidades de negocio.",
    "funciones": [
@@ -2114,7 +2246,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/ejecutivo-comercial-venta-de-repuestos-y-servicios-saori-yagui-1118696766.html"
   },
   {
-   "id": 50,
+   "id": 53,
    "puesto": "Jefe",
    "empresa": "NEGOCIOS JORDI S.R.L.",
    "cat": "Ingeniería",
@@ -2124,9 +2256,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 10,
+   "dias": 11,
    "vence": "2027-02-10",
-   "restan": 50,
+   "restan": 49,
    "score": 97,
    "resumen": "Realizar el corte, porcionamiento y acondicionamiento de diferentes tipos de carnes, de acuerdo con las especificaciones y requerimientos de producción.",
    "funciones": [
@@ -2162,7 +2294,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/cortador-de-carnes-gramaje-negocios-jordi-s.r.l.-1118696944.html"
   },
   {
-   "id": 51,
+   "id": 54,
    "puesto": "UPN Ate: Asesor educativo Comercial Admisión",
    "empresa": "Laureate Perú",
    "cat": "Ventas",
@@ -2172,9 +2304,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 10,
+   "dias": 11,
    "vence": "2027-03-12",
-   "restan": 80,
+   "restan": 79,
    "score": 97,
    "resumen": "En UPN contribuimos a la transformación del Perú a través de una educación inclusiva, accesible y de calidad que transforma vidas .",
    "funciones": [
@@ -2210,7 +2342,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/upn-ate-asesor-educativo-comercial-admision-call-center--fijo-s-1350-comisiones-planilla-upn-laureate-peru-1118697316.html"
   },
   {
-   "id": 52,
+   "id": 55,
    "puesto": "UPN SJL: Asesor(a) educativo (a) Comercial",
    "empresa": "Laureate Perú",
    "cat": "Ventas",
@@ -2220,9 +2352,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 10,
+   "dias": 11,
    "vence": "2027-03-12",
-   "restan": 80,
+   "restan": 79,
    "score": 97,
    "resumen": "En UPN contribuimos a la transformación del Perú a través de una educación inclusiva, accesible y de calidad que transforma vidas .",
    "funciones": [
@@ -2258,7 +2390,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/upn-sjl-asesora-educativo-a-comercial-call-center--fijo-s-1350-comisiones-planilla-upn-laureate-peru-1118697317.html"
   },
   {
-   "id": 53,
+   "id": 56,
    "puesto": "Auxiliar de Administración",
    "empresa": "ESTACION DE SERVICIOS SAN JOSE",
    "cat": "Administración",
@@ -2268,9 +2400,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Arequipa",
    "fuente": "Bumeran",
-   "dias": 10,
+   "dias": 11,
    "vence": "2027-03-12",
-   "restan": 80,
+   "restan": 79,
    "score": 95,
    "resumen": "Apoyar al Administrador en la supervisión y seguimiento de las actividades diarias de la estación de servicio, verificando el cumplimiento de los procedimientos internos.",
    "funciones": [
@@ -2307,7 +2439,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/auxiliar-de-administracion-estacion-de-servicios-san-jose-1118696147.html"
   },
   {
-   "id": 54,
+   "id": 57,
    "puesto": "Asesor Comercial Inmobiliario",
    "empresa": "Estrada Capitales",
    "cat": "Ventas",
@@ -2317,9 +2449,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 10,
+   "dias": 11,
    "vence": "2027-02-10",
-   "restan": 50,
+   "restan": 49,
    "score": 95,
    "resumen": "ASESOR(A) COMERCIAL INMOBILIARIO – VENTA DE LOTES",
    "funciones": [
@@ -2349,7 +2481,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/asesor-comercial-inmobiliario-venta-de-lotes-estrada-capitales-1118696365.html"
   },
   {
-   "id": 55,
+   "id": 58,
    "puesto": "Operador de Planta de Tratamiento de Agua",
    "empresa": "Hidromaquinarias",
    "cat": "Ingeniería",
@@ -2359,9 +2491,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Cerro De Pasco",
    "fuente": "Bumeran",
-   "dias": 10,
+   "dias": 11,
    "vence": "2027-03-12",
-   "restan": 80,
+   "restan": 79,
    "score": 95,
    "resumen": "Operación de equipos y sistemas de tratamiento de agua.",
    "funciones": [
@@ -2388,7 +2520,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/operador-de-planta-de-tratamiento-de-agua-hidromaquinarias-1118696645.html"
   },
   {
-   "id": 56,
+   "id": 59,
    "puesto": "Docente de Educación Inicial y Docente de Educación Primaria",
    "empresa": "André Breton",
    "cat": "Educación",
@@ -2398,9 +2530,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Arequipa",
    "fuente": "Bumeran",
-   "dias": 10,
+   "dias": 11,
    "vence": "2027-03-12",
-   "restan": 80,
+   "restan": 79,
    "score": 95,
    "resumen": "Somos el Colegio André Breton, una institución educativa comprometida con la formación integral de nuestros estudiantes y con una educación de calidad.",
    "funciones": [
@@ -2431,7 +2563,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/docente-de-educacion-inicial-y-docente-de-educacion-primaria--ano-escolar-2027-andre-breton-1118696803.html"
   },
   {
-   "id": 57,
+   "id": 60,
    "puesto": "Gestor(a) Educativo",
    "empresa": "André Breton",
    "cat": "Ingeniería",
@@ -2441,9 +2573,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Arequipa",
    "fuente": "Bumeran",
-   "dias": 10,
+   "dias": 11,
    "vence": "2027-03-12",
-   "restan": 80,
+   "restan": 79,
    "score": 95,
    "resumen": "Somos el Colegio André Breton, una institución educativa comprometida con la formación integral de nuestros estudiantes y con una educación de calidad.",
    "funciones": [
@@ -2471,7 +2603,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/gestora-educativoa-ano-escolar-2027-andre-breton-1118696855.html"
   },
   {
-   "id": 58,
+   "id": 61,
    "puesto": "Analista Contable Senior",
    "empresa": "Cont Habilidad Financiera",
    "cat": "Contabilidad",
@@ -2481,9 +2613,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Arequipa",
    "fuente": "Bumeran",
-   "dias": 10,
+   "dias": 11,
    "vence": "2027-03-12",
-   "restan": 80,
+   "restan": 79,
    "score": 95,
    "resumen": "Asegurar la calidad, oportunidad y razonabilidad de la información contable y tributaria de nuestros clientes. Para ello, supervisas al equipo contable, validas y culminas los estados financieros y garantizas el cumplimiento del cronograma acordado con el cliente.",
    "funciones": [
@@ -2512,7 +2644,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/analista-contable-senior-cont-habilidad-financiera-1118697054.html"
   },
   {
-   "id": 59,
+   "id": 62,
    "puesto": "Asesor",
    "empresa": "IMPORTACIONES CASO SAC",
    "cat": "Ventas",
@@ -2522,9 +2654,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Puno",
    "fuente": "Bumeran",
-   "dias": 10,
+   "dias": 11,
    "vence": "2027-03-12",
-   "restan": 80,
+   "restan": 79,
    "score": 95,
    "resumen": "Atender al público, ofreciendo asesoramiento personalizado y promoviendo la venta de productos.",
    "funciones": [
@@ -2550,7 +2682,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/asesor-a-de-ventas-tienda-juliaca-importaciones-caso-sac-1118696632.html"
   },
   {
-   "id": 60,
+   "id": 63,
    "puesto": "Atención al cliente",
    "empresa": "MORILEE  BRIDAL PERU",
    "cat": "Ventas",
@@ -2560,9 +2692,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 10,
+   "dias": 11,
    "vence": "2027-02-10",
-   "restan": 50,
+   "restan": 49,
    "score": 92,
    "resumen": "Actualmente, nos encontramos en la búsqueda de una Asesora de Ventas que se integre a nuestro equipo y comparta nuestra pasión por la atención al cliente, las ventas y el mundo nupcial.",
    "funciones": [
@@ -2604,7 +2736,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/asesora-de-ventas-full-time-morilee-bridal-peru-1118697359.html"
   },
   {
-   "id": 61,
+   "id": 64,
    "puesto": "Asesor comercial",
    "empresa": "TECHNETSOL SOCIEDAD ANONIMA CERRADA",
    "cat": "Ventas",
@@ -2614,9 +2746,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Arequipa",
    "fuente": "Bumeran",
-   "dias": 10,
+   "dias": 11,
    "vence": "2027-04-11",
-   "restan": 110,
+   "restan": 109,
    "score": 89,
    "resumen": "Horarios flexibles, altas comisiones y crecimiento real. ¡Postula ahora!",
    "funciones": [
@@ -2644,7 +2776,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/asesor-comercial-banca-pyme-scotiabank-arequipa-altas-comisiones-technetsol-sociedad-anonima-cerrada-1118203604.html"
   },
   {
-   "id": 62,
+   "id": 65,
    "puesto": "Ejecutivo Comercial Inmobiliario",
    "empresa": "REDITUS",
    "cat": "Ventas",
@@ -2654,9 +2786,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 10,
+   "dias": 11,
    "vence": "2027-02-10",
-   "restan": 50,
+   "restan": 49,
    "score": 89,
    "resumen": "Atender, asesorar y dar seguimiento a potenciales clientes.",
    "funciones": [
@@ -2683,7 +2815,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/ejecutivo-comercial-inmobiliario-cerro-azul-reditus-1118696245.html"
   },
   {
-   "id": 63,
+   "id": 66,
    "puesto": "Practicante Administrativo",
    "empresa": "Conciencia Ambiental S.R.L.",
    "cat": "Prácticas",
@@ -2693,9 +2825,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 10,
+   "dias": 11,
    "vence": "2027-02-10",
-   "restan": 50,
+   "restan": 49,
    "score": 89,
    "resumen": "En COAM nos encontramos en búsqueda de un(a) Practicante Administrativo – Digitación , que brinde apoyo en el registro y actualización de información administrativa y documentaria en nuestro sistema NetSuite.",
    "funciones": [
@@ -2725,7 +2857,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/practicante-administrativo--digitacion-contraloria-conciencia-ambiental-s.r.l.-1118696490.html"
   },
   {
-   "id": 64,
+   "id": 67,
    "puesto": "Administrador(a) Educativo",
    "empresa": "André Breton",
    "cat": "Administración",
@@ -2735,9 +2867,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Arequipa",
    "fuente": "Bumeran",
-   "dias": 10,
+   "dias": 11,
    "vence": "2027-03-12",
-   "restan": 80,
+   "restan": 79,
    "score": 89,
    "resumen": "Somos el Colegio André Breton, una institución educativa comprometida con la formación integral de nuestros estudiantes y con una educación de calidad.",
    "funciones": [
@@ -2763,7 +2895,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/administradora-educativoa--ano-escolar-2027-andre-breton-1118696838.html"
   },
   {
-   "id": 65,
+   "id": 68,
    "puesto": "Atención al cliente",
    "empresa": "FRONTIS CONSULTORES ASOCIADOS S.A.C.",
    "cat": "Atención al Cliente",
@@ -2773,9 +2905,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 10,
+   "dias": 11,
    "vence": "2027-02-10",
-   "restan": 50,
+   "restan": 49,
    "score": 89,
    "resumen": "Buscamos personas dinámicas, responsables y con vocación de servicio, apasionadas por el café y la atención al cliente.",
    "funciones": [
@@ -2799,7 +2931,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/colaboradora-multifuncional--cafeteria-frontis-consultores-asociados-s.a.c.-1118697438.html"
   },
   {
-   "id": 66,
+   "id": 69,
    "puesto": "Panadero",
    "empresa": "FRONTIS CONSULTORES ASOCIADOS S.A.C.",
    "cat": "Gastronomía",
@@ -2809,9 +2941,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 10,
+   "dias": 11,
    "vence": "2027-02-10",
-   "restan": 50,
+   "restan": 49,
    "score": 89,
    "resumen": "¡Únete a nuestro equipo! Nos encontramos en la búsqueda de un(a) Panadero(a) con experiencia, responsabilidad y compromiso con la calidad de los productos.",
    "funciones": [
@@ -2836,7 +2968,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/panadero-frontis-consultores-asociados-s.a.c.-1118697441.html"
   },
   {
-   "id": 67,
+   "id": 70,
    "puesto": "Vendedor de Campo",
    "empresa": "NIDER INTERNACIONAL",
    "cat": "Ventas",
@@ -2846,9 +2978,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 10,
+   "dias": 11,
    "vence": "2027-02-10",
-   "restan": 50,
+   "restan": 49,
    "score": 89,
    "resumen": ", empresa comercializadora de autopartes de la marca OCASAKI JAPAN , se encuentra en la búsqueda de Vendedores(as) de Campo para Lima Metropolitana.",
    "funciones": [
@@ -2885,7 +3017,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/vendedor-de-campo--autopartes-repuestos-automotrices-nider-internacional-1118697126.html"
   },
   {
-   "id": 68,
+   "id": 71,
    "puesto": "Analista Senior de Banca de Inversión",
    "empresa": "NEXO CAPITAL",
    "cat": "Otros",
@@ -2895,9 +3027,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 10,
+   "dias": 11,
    "vence": "2027-02-10",
-   "restan": 50,
+   "restan": 49,
    "score": 87,
    "resumen": "Evaluar estados financieros, proyectar flujos de caja y analizar garantías para determinar la capacidad de pago del cliente.",
    "funciones": [
@@ -2921,7 +3053,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/analista-senior-de-banca-de-inversion-nexo-capital-1118696926.html"
   },
   {
-   "id": 69,
+   "id": 72,
    "puesto": "Gestor de Cobranzas de Campo Motorizado Lima Sur",
    "empresa": "Grupo Carrillo Royalty S.A.C.",
    "cat": "Contabilidad",
@@ -2931,9 +3063,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 10,
+   "dias": 11,
    "vence": "2027-03-12",
-   "restan": 80,
+   "restan": 79,
    "score": 86,
    "resumen": "¡Convierte tu experiencia en negociación y cobranzas en una oportunidad para incrementar tus ingresos!",
    "funciones": [
@@ -2976,7 +3108,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/gestor-de-cobranzas-de-campo-motorizado-lima-sur-grupo-carrillo-royalty-s.a.c.-1118697502.html"
   },
   {
-   "id": 70,
+   "id": 73,
    "puesto": "Ejecutivo Comercial",
    "empresa": "TECHNETSOL SOCIEDAD ANONIMA CERRADA",
    "cat": "Ventas",
@@ -2986,9 +3118,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Arequipa",
    "fuente": "Bumeran",
-   "dias": 10,
+   "dias": 11,
    "vence": "2027-04-11",
-   "restan": 110,
+   "restan": 109,
    "score": 84,
    "resumen": "¿Buscas generar altos ingresos según tu desempeño? ¡Únete a nuestro equipo!",
    "funciones": [
@@ -3016,7 +3148,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/ejecutivo-comercial-|-asesor-de-negocios-|-banca-pyme--arequipa-productos-scotiabank-technetsol-sociedad-anonima-cerrada-1118410735.html"
   },
   {
-   "id": 71,
+   "id": 74,
    "puesto": "Contrato fijo-Operario de Maquina-con o",
    "empresa": "cyl",
    "cat": "Otros",
@@ -3026,9 +3158,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 10,
+   "dias": 11,
    "vence": "2027-02-10",
-   "restan": 50,
+   "restan": 49,
    "score": 83,
    "resumen": "Empresa referente en el sector automotriz peruano, especializada en la fabricación de empaquetaduras de motor se encuentra en la búsqueda de OPERARIOS DE MÁQUINA.",
    "funciones": [
@@ -3058,7 +3190,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/contrato-fijo-operario-de-maquina-con-o-sin-experiencia-cyl-1118697449.html"
   },
   {
-   "id": 72,
+   "id": 75,
    "puesto": "Contrato fijo-Operario de Maquina-Bonos y gratificación",
    "empresa": "cyl",
    "cat": "Otros",
@@ -3068,9 +3200,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 10,
+   "dias": 11,
    "vence": "2027-02-10",
-   "restan": 50,
+   "restan": 49,
    "score": 83,
    "resumen": "Empresa referente en el sector automotriz peruano, especializada en la fabricación de empaquetaduras de motor se encuentra en la búsqueda de OPERARIOS DE MÁQUINA.",
    "funciones": [
@@ -3100,7 +3232,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/contrato-fijo-operario-de-maquina-bonos-y-gratificacion-cyl-1118697450.html"
   },
   {
-   "id": 73,
+   "id": 76,
    "puesto": "Contrato fijo-Operario de Maquina-Vacaciones",
    "empresa": "cyl",
    "cat": "Otros",
@@ -3110,9 +3242,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 10,
+   "dias": 11,
    "vence": "2027-02-10",
-   "restan": 50,
+   "restan": 49,
    "score": 83,
    "resumen": "Empresa referente en el sector automotriz peruano, especializada en la fabricación de empaquetaduras de motor se encuentra en la búsqueda de OPERARIOS DE MÁQUINA.",
    "funciones": [
@@ -3142,7 +3274,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/contrato-fijo-operario-de-maquina-vacaciones-cyl-1118697451.html"
   },
   {
-   "id": 74,
+   "id": 77,
    "puesto": "Contrato fijo-Operario de Producción-Seguro",
    "empresa": "cyl",
    "cat": "Ingeniería",
@@ -3152,9 +3284,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 10,
+   "dias": 11,
    "vence": "2027-02-10",
-   "restan": 50,
+   "restan": 49,
    "score": 83,
    "resumen": "Empresa referente en el sector automotriz peruano, especializada en la fabricación de empaquetaduras de motor se encuentra en la búsqueda de OPERARIOS DE MÁQUINA.",
    "funciones": [
@@ -3184,7 +3316,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/contrato-fijo-operario-de-produccion-seguro-cyl-1118697453.html"
   },
   {
-   "id": 75,
+   "id": 78,
    "puesto": "Contrato fijo-Operario de Maquina- Planilla",
    "empresa": "cyl",
    "cat": "Recursos Humanos",
@@ -3194,9 +3326,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 10,
+   "dias": 11,
    "vence": "2027-02-10",
-   "restan": 50,
+   "restan": 49,
    "score": 83,
    "resumen": "Empresa referente en el sector automotriz peruano, especializada en la fabricación de empaquetaduras de motor se encuentra en la búsqueda de OPERARIOS DE MÁQUINA.",
    "funciones": [
@@ -3226,7 +3358,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/contrato-fijo-operario-de-maquina-planilla-cyl-1118697454.html"
   },
   {
-   "id": 76,
+   "id": 79,
    "puesto": "Contrato fijo-Operario de maquina- turno rotativo",
    "empresa": "cyl",
    "cat": "Otros",
@@ -3236,9 +3368,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 10,
+   "dias": 11,
    "vence": "2027-02-10",
-   "restan": 50,
+   "restan": 49,
    "score": 83,
    "resumen": "Empresa referente en el sector automotriz peruano, especializada en la fabricación de empaquetaduras de motor se encuentra en la búsqueda de OPERARIOS DE MÁQUINA.",
    "funciones": [
@@ -3268,7 +3400,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/contrato-fijo-operario-de-maquina-turno-rotativo-cyl-1118697457.html"
   },
   {
-   "id": 77,
+   "id": 80,
    "puesto": "Gerente Comercial",
    "empresa": "HELPNET PERU S.A.C.",
    "cat": "Ventas",
@@ -3278,9 +3410,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 11,
+   "dias": 12,
    "vence": "2027-03-11",
-   "restan": 79,
+   "restan": 78,
    "score": 98,
    "resumen": "En GrupoExpro, nos encontramos en la búsqueda de un(a) Director(a) Comercial para importante institución educativa de enseñanza superior con sede en Los Olivos.",
    "funciones": [
@@ -3309,7 +3441,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/gerente-comercial--sector-educativo-helpnet-peru-s.a.c.-1118697217.html"
   },
   {
-   "id": 78,
+   "id": 81,
    "puesto": "Asesor de Cobranza",
    "empresa": "Confidencial",
    "cat": "Contabilidad",
@@ -3319,9 +3451,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 11,
+   "dias": 12,
    "vence": "2027-03-11",
-   "restan": 79,
+   "restan": 78,
    "score": 89,
    "resumen": "¡TRABAJA DE LUNES A VIERNES! ASESORES DE COBRANZA | S/ 1,400 + COMISIONES ILIMITADAS | PLANILLA COMPLETA",
    "funciones": [
@@ -3360,7 +3492,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/asesor-de-cobranza-teleoperador-planilla-completa-te-capacitamos-en-1-dia-1118697156.html"
   },
   {
-   "id": 79,
+   "id": 82,
    "puesto": "Teleoperadora de ventas",
    "empresa": "DELPILZONE",
    "cat": "Ventas",
@@ -3370,9 +3502,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 11,
+   "dias": 12,
    "vence": "2027-03-11",
-   "restan": 79,
+   "restan": 78,
    "score": 86,
    "resumen": "Somos Depilzone SAC; Clínica de depilación Láser; nos encontramos en busca de Teleoperadora de ventas para PUEBLO LIBRE.",
    "funciones": [
@@ -3400,7 +3532,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/asesora-de-ventas-delpilzone-1118697194.html"
   },
   {
-   "id": 80,
+   "id": 83,
    "puesto": "Técnico Electrónico",
    "empresa": "Confidencial",
    "cat": "Ingeniería",
@@ -3410,9 +3542,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 11,
+   "dias": 12,
    "vence": "2027-03-11",
-   "restan": 79,
+   "restan": 78,
    "score": 85,
    "resumen": "Ejecutar el mantenimiento preventivo y correctivo de sistemas eléctricos, electrónicos y de automatización de máquinas industriales.",
    "funciones": [
@@ -3438,7 +3570,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/tecnico-electronico-1118697264.html"
   },
   {
-   "id": 81,
+   "id": 84,
    "puesto": "Promotor",
    "empresa": "Persona Natural",
    "cat": "Ventas",
@@ -3448,9 +3580,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 13,
+   "dias": 14,
    "vence": "2027-02-07",
-   "restan": 47,
+   "restan": 46,
    "score": 100,
    "resumen": "Buscamos personas dinámicas y proactivas para unirse a nuestro equipo como Promotor/a de Degustación . Serás responsable de representar marcas reconocidas, interactuando con el público y fomentando el conocimiento y la prueba de productos.",
    "funciones": [
@@ -3477,7 +3609,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/promotor-a-de-degustacion-persona-natural-1118692484.html"
   },
   {
-   "id": 82,
+   "id": 85,
    "puesto": "Técnico de Refrigeración y Aire Acondicionado",
    "empresa": "MV PERU",
    "cat": "Tecnología",
@@ -3487,9 +3619,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 13,
+   "dias": 14,
    "vence": "2027-03-09",
-   "restan": 77,
+   "restan": 76,
    "score": 100,
    "resumen": "En MV PERÚ, empresa especializada en servicios de refrigeración y aire acondicionado, buscamos incorporar a nuestro equipo 01 Técnico con experiencia en instalación, mantenimiento y diagnóstico de equipos.",
    "funciones": [
@@ -3520,7 +3652,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/tecnico-de-refrigeracion-y-aire-acondicionado-mv-peru-1118693998.html"
   },
   {
-   "id": 83,
+   "id": 86,
    "puesto": "Contador General-carabayllo",
    "empresa": "Peru Productos Agricolas",
    "cat": "Contabilidad",
@@ -3530,9 +3662,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 13,
+   "dias": 14,
    "vence": "2027-03-09",
-   "restan": 77,
+   "restan": 76,
    "score": 97,
    "resumen": "Creemos en la innovación, la excelencia operativa y el talento de nuestra gente para seguir transformando el agro peruano. Linkdln : INVERAGRO Peru Productos Agrícolas S.A.C.",
    "funciones": [
@@ -3561,7 +3693,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/contador-general-carabayllo-peru-productos-agricolas-1118693034.html"
   },
   {
-   "id": 84,
+   "id": 87,
    "puesto": "Ejecutivo(a) de Telemarketing y Ventas",
    "empresa": "M&C COMPANY SAC",
    "cat": "Ventas",
@@ -3571,9 +3703,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Arequipa",
    "fuente": "Bumeran",
-   "dias": 13,
+   "dias": 14,
    "vence": "2027-03-09",
-   "restan": 77,
+   "restan": 76,
    "score": 92,
    "resumen": "Realizar llamadas telefónicas para ofrecer productos o servicios.",
    "funciones": [
@@ -3600,7 +3732,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/ejecutivoa-de-telemarketing-y-ventas-mc-company-sac-1118693563.html"
   },
   {
-   "id": 85,
+   "id": 88,
    "puesto": "Supervisor de Chancado",
    "empresa": "SERVICIOS CORPORATIVOS GRUPO LOMAS SOCIEDAD ANONIMA CERRADA",
    "cat": "Ingeniería",
@@ -3610,9 +3742,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Arequipa",
    "fuente": "Bumeran",
-   "dias": 13,
+   "dias": 14,
    "vence": "2027-03-09",
-   "restan": 77,
+   "restan": 76,
    "score": 92,
    "resumen": "Supervisar el pesaje, carga y descarga del mineral recibido.",
    "funciones": [
@@ -3640,7 +3772,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/supervisor-de-chancado-mineria-arequipa-servicios-corporativos-grupo-lomas-sociedad-anonima-cerrada-1118693725.html"
   },
   {
-   "id": 86,
+   "id": 89,
    "puesto": "Técnico Electricista Industrial",
    "empresa": "Groupmen",
    "cat": "Ingeniería",
@@ -3650,9 +3782,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 13,
+   "dias": 14,
    "vence": "2027-02-07",
-   "restan": 47,
+   "restan": 46,
    "score": 92,
    "resumen": "busca personal para realizar instalaciones, mantenimiento y atención de emergencias eléctricas en empresas e industrias.",
    "funciones": [
@@ -3678,7 +3810,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/tecnico-electricista-industrial-groupmen-1118690542.html"
   },
   {
-   "id": 87,
+   "id": 90,
    "puesto": "Auxiliar de Almacen",
    "empresa": "E&A IMPLEMENTOS Y LOGISTICA S.A.C",
    "cat": "Logística",
@@ -3688,9 +3820,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 13,
+   "dias": 14,
    "vence": "2027-02-07",
-   "restan": 47,
+   "restan": 46,
    "score": 92,
    "resumen": "se encuentra en búsqueda de personas responsables, comprometidas y con disposición para trabajar en el puesto de AUXILIAR DE ALMACÉN.",
    "funciones": [
@@ -3727,7 +3859,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/auxiliar-de-almacen-ea-implementos-y-logistica-s.a.c-1118690547.html"
   },
   {
-   "id": 88,
+   "id": 91,
    "puesto": "Cajero Bancario",
    "empresa": "TRUST CONSULTING",
    "cat": "Recursos Humanos",
@@ -3737,9 +3869,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 13,
+   "dias": 14,
    "vence": "2027-03-09",
-   "restan": 77,
+   "restan": 76,
    "score": 92,
    "resumen": "Importante empresa del sector bancario se encuentra en búsqueda de nuevos talentos:",
    "funciones": [
@@ -3766,7 +3898,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/cajero-bancario-planilla-bbva-la-molina-ate-santa-anita-san-luis-chosica-huaycan-trust-consulting-1118693244.html"
   },
   {
-   "id": 89,
+   "id": 92,
    "puesto": "Practicante de Edición de Video",
    "empresa": "Guilian Granda Mendoza",
    "cat": "Prácticas",
@@ -3776,9 +3908,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Arequipa",
    "fuente": "Bumeran",
-   "dias": 13,
+   "dias": 14,
    "vence": "2027-03-09",
-   "restan": 77,
+   "restan": 76,
    "score": 90,
    "resumen": "Atendo Salud, startup de salud digital, busca un Practicante de Edición de Video para crear contenido educativo en formato vertical.",
    "funciones": [
@@ -3799,7 +3931,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/practicante-de-edicion-de-video-guilian-granda-mendoza-1118690436.html"
   },
   {
-   "id": 90,
+   "id": 93,
    "puesto": "Operario(a) de Limpieza",
    "empresa": "OVERVIEW",
    "cat": "Otros",
@@ -3809,9 +3941,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 13,
+   "dias": 14,
    "vence": "2027-02-07",
-   "restan": 47,
+   "restan": 46,
    "score": 86,
    "resumen": "Título: Operario(a) de Limpieza + Turno Día y Noche en Edificio de Barranco",
    "funciones": [
@@ -3839,7 +3971,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/operarioa-de-limpieza-turno-dia-y-noche-en-edificio-de-barranco-overview-1118693001.html"
   },
   {
-   "id": 91,
+   "id": 94,
    "puesto": "Supervisora",
    "empresa": "CAPITAL PERU RR.HH. S.R.L",
    "cat": "Ventas",
@@ -3849,9 +3981,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Huaraz",
    "fuente": "Bumeran",
-   "dias": 13,
+   "dias": 14,
    "vence": "2027-03-09",
-   "restan": 77,
+   "restan": 76,
    "score": 86,
    "resumen": "Empresa lider en el sector moda Leonisa se encuentra en la búsqueda de Supervisora Zonal que residan en Huaraz con afinidad para trabajo en zona (catalogo) , que cuenten con auto y brevete A 1 para realizar trabajo en zona (CAMPO).",
    "funciones": [
@@ -3875,7 +4007,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/supervisora-gerenta-zonal-huaraz-leonisa-s-3500-a-mas-con-auto-y-brevete-capital-peru-rr.hh.-s.r.l-1118694167.html"
   },
   {
-   "id": 92,
+   "id": 95,
    "puesto": "Ayudante de Panadería",
    "empresa": "Pasteleria Cosmos",
    "cat": "Otros",
@@ -3885,9 +4017,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 13,
+   "dias": 14,
    "vence": "2027-02-07",
-   "restan": 47,
+   "restan": 46,
    "score": 81,
    "resumen": "Colaborar en la elaboración de diversos tipos de panes.",
    "funciones": [
@@ -3911,7 +4043,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/ayudante-de-panaderia-pasteleria-cosmos-1118693852.html"
   },
   {
-   "id": 93,
+   "id": 96,
    "puesto": "Almacenero Picking de Repuestos",
    "empresa": "MYM REPUESTOS Y SERVICIOS",
    "cat": "Logística",
@@ -3921,9 +4053,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 13,
+   "dias": 14,
    "vence": "2027-03-09",
-   "restan": 77,
+   "restan": 76,
    "score": 78,
    "resumen": "¡ÚNETE A NUESTRO EQUIPO! Estamos buscando dos ALMACENEROS PICKING DE REPUESTOS",
    "funciones": [
@@ -3945,7 +4077,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/almacenero-picking-de-repuestos-mym-repuestos-y-servicios-1118693414.html"
   },
   {
-   "id": 94,
+   "id": 97,
    "puesto": "Ejecutivo comercial Trainee en factoring",
    "empresa": "EFIDE",
    "cat": "Prácticas",
@@ -3955,9 +4087,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 14,
+   "dias": 15,
    "vence": "2027-02-06",
-   "restan": 46,
+   "restan": 45,
    "score": 100,
    "resumen": "Ejecutivo(a) Comercial Trainee – Factoring",
    "funciones": [
@@ -3990,7 +4122,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/ejecutivo-comercial-trainee-en-factoring-efide-1118689984.html"
   },
   {
-   "id": 95,
+   "id": 98,
    "puesto": "Analista de Medios Digitales",
    "empresa": "Capital Estate",
    "cat": "Ventas",
@@ -4000,9 +4132,9 @@ window.CERO_VAGOS = {
    "modalidad": "Híbrido",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 14,
+   "dias": 15,
    "vence": "2027-02-06",
-   "restan": 46,
+   "restan": 45,
    "score": 98,
    "resumen": "Sobre Capital Estate Comercializamos departamentos y lotes en primera venta para desarrolladoras en Lima. También gestionamos el marketing digital y la pauta de esos proyectos, y trabajamos junto al equipo de ventas.",
    "funciones": [
@@ -4037,7 +4169,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/analista-de-medios-digitales-trafficker-capital-estate-1118689153.html"
   },
   {
-   "id": 96,
+   "id": 99,
    "puesto": "Teleoperador de Atención a cliente",
    "empresa": "Consultoria",
    "cat": "Atención al Cliente",
@@ -4047,9 +4179,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 14,
+   "dias": 15,
    "vence": "2027-02-06",
-   "restan": 46,
+   "restan": 45,
    "score": 98,
    "resumen": "Brindar atención y orientación a clientes a través de llamadas y canales escritos.",
    "funciones": [
@@ -4081,7 +4213,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/teleoperador-de-atencion-a-cliente-consultoria-1118689719.html"
   },
   {
-   "id": 97,
+   "id": 100,
    "puesto": "Supervisor Comercial",
    "empresa": "ADN RETAIL S.A.C.",
    "cat": "Ventas",
@@ -4091,9 +4223,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 14,
+   "dias": 15,
    "vence": "2027-03-08",
-   "restan": 76,
+   "restan": 75,
    "score": 97,
    "resumen": "1 Supervisor para la Región Norte - Oriente",
    "funciones": [
@@ -4132,7 +4264,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/supervisor-comercial-adn-retail-s.a.c.-1118692930.html"
   },
   {
-   "id": 98,
+   "id": 101,
    "puesto": "Supervisor Postventa",
    "empresa": "ADN RETAIL S.A.C.",
    "cat": "Ventas",
@@ -4142,9 +4274,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 14,
+   "dias": 15,
    "vence": "2027-03-08",
-   "restan": 76,
+   "restan": 75,
    "score": 97,
    "resumen": "Por encargo de una importante empresa nacional dedicada a la venta de motores marinos de alta gama con mas de 20 años en el mercado local estamos en la búsqueda para incorporar a su equipo de trabajo a 1 Supervisor de Postventa.",
    "funciones": [
@@ -4181,7 +4313,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/supervisor-postventa-adn-retail-s.a.c.-1118692950.html"
   },
   {
-   "id": 99,
+   "id": 102,
    "puesto": "Asistente Contable",
    "empresa": "ADN RETAIL S.A.C.",
    "cat": "Contabilidad",
@@ -4191,9 +4323,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 14,
+   "dias": 15,
    "vence": "2027-03-08",
-   "restan": 76,
+   "restan": 75,
    "score": 97,
    "resumen": "Contablidad y Finanzas",
    "funciones": [
@@ -4230,7 +4362,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/asistente-contable-adn-retail-s.a.c.-1118692954.html"
   },
   {
-   "id": 100,
+   "id": 103,
    "puesto": "Analista de Operaciones y Logística",
    "empresa": "ADN RETAIL S.A.C.",
    "cat": "Logística",
@@ -4240,9 +4372,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 14,
+   "dias": 15,
    "vence": "2027-03-08",
-   "restan": 76,
+   "restan": 75,
    "score": 97,
    "resumen": "Verificar el cumplimiento de procedimientos, niveles de servicio, controles de inventario, despachos y compromisos establecidos.",
    "funciones": [
@@ -4280,7 +4412,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/analista-de-operaciones-y-logistica-adn-retail-s.a.c.-1118692955.html"
   },
   {
-   "id": 101,
+   "id": 104,
    "puesto": "Supervisor de Ventas",
    "empresa": "TICONA EDIFICACIONES",
    "cat": "Ventas",
@@ -4290,9 +4422,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 14,
+   "dias": 15,
    "vence": "2027-02-06",
-   "restan": 46,
+   "restan": 45,
    "score": 95,
    "resumen": "Supervisar, dirigir y motivar al equipo de asesores comerciales para el cumplimiento de metas de ventas.",
    "funciones": [
@@ -4322,7 +4454,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/supervisor-de-ventas-ticona-edificaciones-1118689050.html"
   },
   {
-   "id": 102,
+   "id": 105,
    "puesto": "Auxiliar Administrativo",
    "empresa": "Holding Pack sac",
    "cat": "Administración",
@@ -4332,9 +4464,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 14,
+   "dias": 15,
    "vence": "2027-02-06",
-   "restan": 46,
+   "restan": 45,
    "score": 95,
    "resumen": "Nos encontramos en la búsqueda de un(a) Auxiliar Administrativo con capacidad de organización, responsabilidad y orientación al detalle, para integrarse a nuestro equipo de trabajo.",
    "funciones": [
@@ -4366,7 +4498,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/auxiliar-administrativo-holding-pack-sac-1118689277.html"
   },
   {
-   "id": 103,
+   "id": 106,
    "puesto": "Asistente Contable",
    "empresa": "Holding Pack sac",
    "cat": "Contabilidad",
@@ -4376,9 +4508,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 14,
+   "dias": 15,
    "vence": "2027-02-06",
-   "restan": 46,
+   "restan": 45,
    "score": 95,
    "resumen": "Nos encontramos en la búsqueda de un(a) Asistente Contable con conocimientos en facturación, nóminas y gestión contable, con capacidad de organización, análisis y orientación al detalle.",
    "funciones": [
@@ -4412,7 +4544,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/asistente-contable-holding-pack-sac-1118689302.html"
   },
   {
-   "id": 104,
+   "id": 107,
    "puesto": "Técnico",
    "empresa": "CORPORACION AIREX SAC",
    "cat": "Logística",
@@ -4422,9 +4554,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Callao",
    "fuente": "Bumeran",
-   "dias": 14,
+   "dias": 15,
    "vence": "2027-03-08",
-   "restan": 76,
+   "restan": 75,
    "score": 95,
    "resumen": "Gestionar integralmente los requerimientos de compra de todas las áreas de la empresa.",
    "funciones": [
@@ -4464,7 +4596,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/comprador-corporacion-airex-sac-1118689630.html"
   },
   {
-   "id": 105,
+   "id": 108,
    "puesto": "Técnico Soldador",
    "empresa": "SATRINSA",
    "cat": "Ingeniería",
@@ -4474,9 +4606,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Arequipa",
    "fuente": "Bumeran",
-   "dias": 14,
+   "dias": 15,
    "vence": "2027-03-08",
-   "restan": 76,
+   "restan": 75,
    "score": 95,
    "resumen": "Ejecutar trabajos de mantenimiento y reparación de tolvas de volquetes y tanques cisterna.",
    "funciones": [
@@ -4505,7 +4637,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/tecnico-soldador-satrinsa-1118690200.html"
   },
   {
-   "id": 106,
+   "id": 109,
    "puesto": "Asistente de Recursos Humanos",
    "empresa": "Holding Pack sac",
    "cat": "Recursos Humanos",
@@ -4515,9 +4647,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 14,
+   "dias": 15,
    "vence": "2027-02-06",
-   "restan": 46,
+   "restan": 45,
    "score": 95,
    "resumen": "Mantener actualizados los expedientes físicos y digitales de los trabajadores.",
    "funciones": [
@@ -4553,7 +4685,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/asistente-de-recursos-humanos-holding-pack-sac-1118689227.html"
   },
   {
-   "id": 107,
+   "id": 110,
    "puesto": "Representante Comercial",
    "empresa": "ADECCO PERU S.A.",
    "cat": "Ventas",
@@ -4563,9 +4695,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Trujillo",
    "fuente": "Bumeran",
-   "dias": 14,
+   "dias": 15,
    "vence": "2027-04-07",
-   "restan": 106,
+   "restan": 105,
    "score": 94,
    "resumen": "Adecco es la empresa de Recursos Humanos más grande del mundo. Somos líderes en gestión humana. Diariamente ayudamos a más de 700,000 personas a encontrar trabajo a través de nuestra amplia red.",
    "funciones": [
@@ -4594,7 +4726,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/representante-comercial-rubro-consumo-masivo-adecco-peru-s.a.-1118692324.html"
   },
   {
-   "id": 108,
+   "id": 111,
    "puesto": "Jefe de Almacén",
    "empresa": "CONSORCIO SUAREZ",
    "cat": "Logística",
@@ -4604,9 +4736,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 14,
+   "dias": 15,
    "vence": "2027-02-06",
-   "restan": 46,
+   "restan": 45,
    "score": 93,
    "resumen": "Empresa dedicada a la distribución y suministro de alimentos para el Programa de Alimentación Escolar (PAE) requiere incorporar a un(a) Jefe de Almacén para liderar la gestión de almacén, inocuidad y control operativo en planta/almacenes.",
    "funciones": [
@@ -4630,7 +4762,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/jefe-de-almacen-consorcio-suarez-1118689716.html"
   },
   {
-   "id": 109,
+   "id": 112,
    "puesto": "Analista de Marketing",
    "empresa": "Ange Group S.A.C.",
    "cat": "Marketing",
@@ -4640,9 +4772,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 14,
+   "dias": 15,
    "vence": "2027-02-06",
-   "restan": 46,
+   "restan": 45,
    "score": 92,
    "resumen": "Apoyar en la planificación, ejecución y seguimiento del plan de marketing.",
    "funciones": [
@@ -4672,7 +4804,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/analista-de-marketing-ange-group-s.a.c.-1118689204.html"
   },
   {
-   "id": 110,
+   "id": 113,
    "puesto": "Practicante comercial y desarrollo",
    "empresa": "PRIME ENTERPRISES",
    "cat": "Prácticas",
@@ -4682,9 +4814,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 14,
+   "dias": 15,
    "vence": "2027-02-06",
-   "restan": 46,
+   "restan": 45,
    "score": 92,
    "resumen": "¡Únete a Prime Enterprises y desarrolla tu potencial!",
    "funciones": [
@@ -4717,7 +4849,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/practicante-comercial-y-desarrollo-prime-enterprises-1118689560.html"
   },
   {
-   "id": 111,
+   "id": 114,
    "puesto": "Asistente de Comercial y Marketing",
    "empresa": "O & M SERVICIO INTEGRAL EN TELECOMUNICACIONES S.R.",
    "cat": "Ventas",
@@ -4727,9 +4859,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 14,
+   "dias": 15,
    "vence": "2027-02-06",
-   "restan": 46,
+   "restan": 45,
    "score": 92,
    "resumen": "Apoyar en la elaboración de cotizaciones, propuestas comerciales y presentaciones para clientes.",
    "funciones": [
@@ -4771,7 +4903,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/asistente-de-comercial-y-marketing-o-m-servicio-integral-en-telecomunicaciones-s.r.-1118689759.html"
   },
   {
-   "id": 112,
+   "id": 115,
    "puesto": "Asistente de Producción y Proyectos",
    "empresa": "O & M SERVICIO INTEGRAL EN TELECOMUNICACIONES S.R.",
    "cat": "Ingeniería",
@@ -4781,9 +4913,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 14,
+   "dias": 15,
    "vence": "2027-02-06",
-   "restan": 46,
+   "restan": 45,
    "score": 92,
    "resumen": "Brindar soporte en la planificación y programación de actividades de producción y proyectos.",
    "funciones": [
@@ -4826,7 +4958,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/asistente-de-produccion-y-proyectos-o-m-servicio-integral-en-telecomunicaciones-s.r.-1118689769.html"
   },
   {
-   "id": 113,
+   "id": 116,
    "puesto": "Asesor(a) de Ventas Inmobiliario",
    "empresa": "Confidencial",
    "cat": "Ventas",
@@ -4836,9 +4968,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 14,
+   "dias": 15,
    "vence": "2027-03-08",
-   "restan": 76,
+   "restan": 75,
    "score": 91,
    "resumen": "Asesorar al cliente",
    "funciones": [
@@ -4862,7 +4994,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/asesora-de-ventas-inmobiliario-lima-sur-1118692942.html"
   },
   {
-   "id": 114,
+   "id": 117,
    "puesto": "Vendedora Minka",
    "empresa": "ADN RETAIL S.A.C.",
    "cat": "Ventas",
@@ -4872,9 +5004,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 14,
+   "dias": 15,
    "vence": "2027-03-08",
-   "restan": 76,
+   "restan": 75,
    "score": 90,
    "resumen": "Responsable de brindar una adecuada atención al cliente de acuerdo a los estándares de la compañía.",
    "funciones": [
@@ -4898,7 +5030,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/vendedora-minka-adn-retail-s.a.c.-1118692792.html"
   },
   {
-   "id": 115,
+   "id": 118,
    "puesto": "Ingeniero Residente",
    "empresa": "Confidencial",
    "cat": "Ingeniería",
@@ -4908,9 +5040,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Ica",
    "fuente": "Bumeran",
-   "dias": 14,
+   "dias": 15,
    "vence": "2027-04-07",
-   "restan": 106,
+   "restan": 105,
    "score": 90,
    "resumen": "Empresa que brinda servicios de Ingeniería, Mantenimiento y Logística Interna a empresas mineras se encuentra en la búsqueda de un RESIDENTE para laborar en Marcona.",
    "funciones": [
@@ -4936,7 +5068,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/ingeniero-residente-marcona--1118393243.html"
   },
   {
-   "id": 116,
+   "id": 119,
    "puesto": "Asesor(a) de Ventas",
    "empresa": "TCI CORPORATION S.A.C.",
    "cat": "Ventas",
@@ -4946,9 +5078,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 14,
+   "dias": 15,
    "vence": "2027-02-06",
-   "restan": 46,
+   "restan": 45,
    "score": 89,
    "resumen": "¡ÚNETE A NUESTRO EQUIPO! | ASESOR(A) DE VENTAS – PART TIME",
    "funciones": [
@@ -4981,7 +5113,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/asesora-de-ventas-part-time-tci-corporation-s.a.c.-1118688976.html"
   },
   {
-   "id": 117,
+   "id": 120,
    "puesto": "Atención al cliente",
    "empresa": "consorcio opalo andino",
    "cat": "Otros",
@@ -4991,9 +5123,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 14,
+   "dias": 15,
    "vence": "2027-02-06",
-   "restan": 46,
+   "restan": 45,
    "score": 89,
    "resumen": "¿Te apasiona la belleza y el estilismo? En Frizé Salón, salón de belleza en Santiago de Surco, buscamos Estilistas recién egresadas o con poca experiencia, con muchas ganas de aprender y crecer en el rubro.",
    "funciones": [
@@ -5020,7 +5152,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/estilista-recien-egresada-consorcio-opalo-andino-1118689166.html"
   },
   {
-   "id": 118,
+   "id": 121,
    "puesto": "Operador de Balanza",
    "empresa": "CISTERNA DEL MAR S.A.C.",
    "cat": "Tecnología",
@@ -5030,9 +5162,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Callao",
    "fuente": "Bumeran",
-   "dias": 14,
+   "dias": 15,
    "vence": "2027-03-08",
-   "restan": 76,
+   "restan": 75,
    "score": 89,
    "resumen": "Buscamos un Operador de Balanza - HORARIO ROTATIVO , con experiencia para unirse a nuestro equipo. El candidato ideal será responsable de operar equipos de pesaje, registrar datos y asegurar la precisión de las mediciones.",
    "funciones": [
@@ -5066,7 +5198,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/operador-de-balanza-cisterna-del-mar-s.a.c.-1118689351.html"
   },
   {
-   "id": 119,
+   "id": 122,
    "puesto": "Auxiliar de Almacen",
    "empresa": "GRUPO IGARASHI",
    "cat": "Logística",
@@ -5076,9 +5208,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 14,
+   "dias": 15,
    "vence": "2027-02-06",
-   "restan": 46,
+   "restan": 45,
    "score": 89,
    "resumen": "Realizar picking y packing de mercadería según requerimiento.",
    "funciones": [
@@ -5101,7 +5233,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/auxiliar-de-almacen-grupo-igarashi-1118689968.html"
   },
   {
-   "id": 120,
+   "id": 123,
    "puesto": "Promotora de Marca",
    "empresa": "Velcasa",
    "cat": "Ventas",
@@ -5111,9 +5243,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 14,
+   "dias": 15,
    "vence": "2027-02-06",
-   "restan": 46,
+   "restan": 45,
    "score": 84,
    "resumen": "Abordar visitantes en nuestro módulo de centro comercial.",
    "funciones": [
@@ -5141,7 +5273,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/promotora-de-marca-velcasa-1118689727.html"
   },
   {
-   "id": 121,
+   "id": 124,
    "puesto": "UPN Piura: Coordinador de Eventos educativos",
    "empresa": "Laureate Perú",
    "cat": "Ingeniería",
@@ -5151,9 +5283,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Piura",
    "fuente": "Bumeran",
-   "dias": 15,
+   "dias": 16,
    "vence": "2027-04-06",
-   "restan": 105,
+   "restan": 104,
    "score": 97,
    "resumen": "Misión del puesto: Liderar la planificación y ejecución de los eventos de admisión, garantizando una excelente experiencia de marca para prospectos, padres, colegios y empresas, y asegurando el cumplimiento de los KPIs del área.",
    "funciones": [
@@ -5187,7 +5319,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/upn-piura-coordinador-de-eventos-educativos-laureate-peru-1118692298.html"
   },
   {
-   "id": 122,
+   "id": 125,
    "puesto": "Chofer A1",
    "empresa": "APPARKA",
    "cat": "Logística",
@@ -5197,9 +5329,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Laborum",
-   "dias": 16,
+   "dias": 17,
    "vence": "2027-01-06",
-   "restan": 15,
+   "restan": 14,
    "score": 97,
    "resumen": "RESUMEN: Nos encontramos en búsqueda de un Conductor/Chofer A1 para la posición de Valet Parking, para nuestra sede ubicada en Parque Norte San Borja.",
    "funciones": [
@@ -5232,7 +5364,7 @@ window.CERO_VAGOS = {
    "url": "https://www.laborum.pe/job/apparka/chofer-a1-valet-parking-parque-norte-san-borja-6am-a-2-45pm/6b14d3f6aef7a40bd7491f8b"
   },
   {
-   "id": 123,
+   "id": 126,
    "puesto": "Analista Senior Contable",
    "empresa": "BUMERAN SELECTA",
    "cat": "Contabilidad",
@@ -5242,9 +5374,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 16,
+   "dias": 17,
    "vence": "2027-03-06",
-   "restan": 74,
+   "restan": 73,
    "score": 95,
    "resumen": "Participar en el cierre contable mensual de la empresa.",
    "funciones": [
@@ -5289,7 +5421,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/analista-senior-contable-los-olivos-bumeran-selecta-1118690539.html"
   },
   {
-   "id": 124,
+   "id": 127,
    "puesto": "UPC Surco (Derby): Asesor de atención al alumno Contact Center",
    "empresa": "Laureate",
    "cat": "Ingeniería",
@@ -5299,9 +5431,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Laborum",
-   "dias": 16,
+   "dias": 17,
    "vence": "2027-01-06",
-   "restan": 15,
+   "restan": 14,
    "score": 94,
    "resumen": "En UPC contribuimos a la transformación del Perú a través de una educación inclusiva, accesible y de calidad que transforma vidas.",
    "funciones": [
@@ -5333,7 +5465,7 @@ window.CERO_VAGOS = {
    "url": "https://www.laborum.pe/job/laureate/upc-surco-derby-asesor-de-atencion-al-alumno-contact-center/6b14d3ddaef7a40bd7491f63"
   },
   {
-   "id": 125,
+   "id": 128,
    "puesto": "Ejecutivo de Ventas B2B",
    "empresa": "Smart Sales Partners",
    "cat": "Ventas",
@@ -5343,9 +5475,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Laborum",
-   "dias": 16,
+   "dias": 17,
    "vence": "2027-01-06",
-   "restan": 15,
+   "restan": 14,
    "score": 94,
    "resumen": "RESUMEN: ¿Te apasiona la venta consultiva y construir relaciones comerciales con empresas? Esta oportunidad es para ti.",
    "funciones": [
@@ -5380,7 +5512,7 @@ window.CERO_VAGOS = {
    "url": "https://www.laborum.pe/job/smart-sales-partners/ejecutivo-de-ventas-b2b-culqi-bcp-en-lima-planilla-completa/6b14d146aef7a40bd7491a5e"
   },
   {
-   "id": 126,
+   "id": 129,
    "puesto": "Gestor(a) de Creadores de Contenido",
    "empresa": "ANDES PANDA HOLDING S.A.C.",
    "cat": "Marketing",
@@ -5390,9 +5522,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Laborum",
-   "dias": 16,
+   "dias": 17,
    "vence": "2027-01-06",
-   "restan": 15,
+   "restan": 14,
    "score": 92,
    "resumen": "Si te motivan los retos, disfrutas conectar con las personas y quieres formar parte de una agencia pionera en Latinoamérica, ¡esta oportunidad es para ti!",
    "funciones": [
@@ -5417,7 +5549,7 @@ window.CERO_VAGOS = {
    "url": "https://www.laborum.pe/job/andes-panda-holding-s-a-c/gestor-a-de-creadores-de-contenido/6b14bf27aef7a40bd748ec74"
   },
   {
-   "id": 127,
+   "id": 130,
    "puesto": "Chofer de Reparto (S",
    "empresa": "Consulting and Management",
    "cat": "Logística",
@@ -5427,9 +5559,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Laborum",
-   "dias": 16,
+   "dias": 17,
    "vence": "2027-01-06",
-   "restan": 15,
+   "restan": 14,
    "score": 92,
    "resumen": "RESUMEN: Nuestra empresa, principal comercializador de hardware con operaciones a nivel nacional, busca al mejor talento para que se incorpore al puesto de chofer transportista.",
    "funciones": [
@@ -5454,7 +5586,7 @@ window.CERO_VAGOS = {
    "url": "https://www.laborum.pe/job/consulting-and-management/chofer-de-reparto-s-2000-planilla-completa-importante/6b14d787aef7a40bd7492668"
   },
   {
-   "id": 128,
+   "id": 131,
    "puesto": "Ejecutivo Negociador de Cartera Temprana",
    "empresa": "GRUPO CARRILLO ROYALTY S.A.C",
    "cat": "Otros",
@@ -5464,9 +5596,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Laborum",
-   "dias": 16,
+   "dias": 17,
    "vence": "2027-01-06",
-   "restan": 15,
+   "restan": 14,
    "score": 92,
    "resumen": "RESUMEN: Ejecutivo Negociador de Cartera Temprana",
    "funciones": [
@@ -5494,7 +5626,7 @@ window.CERO_VAGOS = {
    "url": "https://www.laborum.pe/job/grupo-carrillo-royalty-s-a-c/ejecutivo-negociador-de-cartera-temprana-sector-financiero/6b14cd6faef7a40bd74910e9"
   },
   {
-   "id": 129,
+   "id": 132,
    "puesto": "Asistente de Almacén",
    "empresa": "OCA GLOBAL PERÚ",
    "cat": "Logística",
@@ -5504,9 +5636,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Laborum",
-   "dias": 16,
+   "dias": 17,
    "vence": "2027-01-06",
-   "restan": 15,
+   "restan": 14,
    "score": 92,
    "resumen": "¿Tienes experiencia en almacenes y logística? ¡Esta oportunidad es para ti!",
    "funciones": [
@@ -5533,7 +5665,7 @@ window.CERO_VAGOS = {
    "url": "https://www.laborum.pe/job/oca-global-peru/asistente-de-almacen-gas-servicio-de-emergencia-ate/6b14ce72aef7a40bd749135d"
   },
   {
-   "id": 130,
+   "id": 133,
    "puesto": "Promotor de Campo",
    "empresa": "Cantol S.A.C.",
    "cat": "Ventas",
@@ -5543,9 +5675,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Laborum",
-   "dias": 16,
+   "dias": 17,
    "vence": "2027-01-06",
-   "restan": 15,
+   "restan": 14,
    "score": 89,
    "resumen": "RESUMEN: ¡BUSCAMOS PROMOTORES DE CAMPO PARA LIMA ESTE!",
    "funciones": [
@@ -5574,7 +5706,7 @@ window.CERO_VAGOS = {
    "url": "https://www.laborum.pe/job/cantol-s-a-c/promotor-de-campo-canal-ferretero-lima-este/6b14c36daef7a40bd748f73f"
   },
   {
-   "id": 131,
+   "id": 134,
    "puesto": "Auxiliar de Almacén",
    "empresa": "Consulting and Management",
    "cat": "Logística",
@@ -5584,9 +5716,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Laborum",
-   "dias": 16,
+   "dias": 17,
    "vence": "2027-01-06",
-   "restan": 15,
+   "restan": 14,
    "score": 88,
    "resumen": "RESUMEN: Empresa líder en la comercialización de productos tecnológicos a nivel nacional, se encuentra en la búsqueda del mejor talento para ocupar el puesto de Auxiliar de Almacén - Inventario.",
    "funciones": [
@@ -5610,7 +5742,7 @@ window.CERO_VAGOS = {
    "url": "https://www.laborum.pe/job/consulting-and-management/auxiliar-de-almacen-inventario-s-1730-planilla-completa/6b14daf2aef7a40bd7492c48"
   },
   {
-   "id": 132,
+   "id": 135,
    "puesto": "Call Center",
    "empresa": "ADECCO PERU S.A.",
    "cat": "Ventas",
@@ -5620,9 +5752,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 16,
+   "dias": 17,
    "vence": "2027-03-06",
-   "restan": 74,
+   "restan": 73,
    "score": 87,
    "resumen": "Contactar y atender clientes potenciales para la venta de productos/servicios. (ventas hogar de entel)",
    "funciones": [
@@ -5644,7 +5776,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/trabaja-de-10am-a-5pm-cercado-de-lima-ventas-planlla-completa-adecco-peru-s.a.-1118690460.html"
   },
   {
-   "id": 133,
+   "id": 136,
    "puesto": "Asesor(a) de Atención al Cliente",
    "empresa": "LIMA DERMA S.A.C.",
    "cat": "Atención al Cliente",
@@ -5654,9 +5786,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 17,
+   "dias": 18,
    "vence": "2027-03-05",
-   "restan": 73,
+   "restan": 72,
    "score": 97,
    "resumen": "ÚNETE A UNA DE LAS CLÍNICAS DERMATOLÓGICAS MÁS RECONOCIDAS DEL PERÚ – LIMA, PERÚ (Sueldo: 2,000 Soles)",
    "funciones": [
@@ -5690,7 +5822,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/asesora-de-atencion-al-cliente-lima-derma-s.a.c.-1118690257.html"
   },
   {
-   "id": 134,
+   "id": 137,
    "puesto": "Asesor de Ventas de Diplomados UPC Chorrillos",
    "empresa": "Laureate Perú",
    "cat": "Ventas",
@@ -5700,9 +5832,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 17,
+   "dias": 18,
    "vence": "2027-03-05",
-   "restan": 73,
+   "restan": 72,
    "score": 97,
    "resumen": "¡Únete a UPC! ❤️En UPC contribuimos a la transformación del Perú a través de una educación inclusiva, accesible y de calidad que transforma vidas.",
    "funciones": [
@@ -5738,7 +5870,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/asesor-de-ventas-de-diplomados-upc-chorrillos-sueldo-fijo-s-1500-comisiones-hasta-s-4000-laureate-peru-1118690342.html"
   },
   {
-   "id": 135,
+   "id": 138,
    "puesto": "Atención al cliente",
    "empresa": "Laureate",
    "cat": "Ventas",
@@ -5748,9 +5880,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Laborum",
-   "dias": 17,
+   "dias": 18,
    "vence": "2027-01-05",
-   "restan": 14,
+   "restan": 13,
    "score": 97,
    "resumen": "En UPC contribuimos a la transformación del Perú a través de una educación inclusiva, accesible y de calidad que transforma vidas.",
    "funciones": [
@@ -5786,7 +5918,7 @@ window.CERO_VAGOS = {
    "url": "https://www.laborum.pe/job/laureate/upc-chorrillos-asesor-de-ventas-diplomados-s-1-500-comsiones/6b13bae9aef7a40bd746b9a4"
   },
   {
-   "id": 136,
+   "id": 139,
    "puesto": "Ayudante de Producción y Fabricación",
    "empresa": "CYL",
    "cat": "Ingeniería",
@@ -5796,9 +5928,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 17,
+   "dias": 18,
    "vence": "2027-02-03",
-   "restan": 43,
+   "restan": 42,
    "score": 94,
    "resumen": "¡POSTULA Y FORMA PARTE DE UNA EMPRESA DEL SECTOR AUTOMOTRIZ!",
    "funciones": [
@@ -5830,7 +5962,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/ayudante-de-produccion-y-fabricacion-|-con-o-sin-experiencia-|-ate-cyl-1118690188.html"
   },
   {
-   "id": 137,
+   "id": 140,
    "puesto": "Supervisor de producción",
    "empresa": "Centro Carnes S.R.L",
    "cat": "Ingeniería",
@@ -5840,9 +5972,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Callao",
    "fuente": "Laborum",
-   "dias": 17,
+   "dias": 18,
    "vence": "2027-01-05",
-   "restan": 14,
+   "restan": 13,
    "score": 94,
    "resumen": "RESUMEN: Empresa CENTRO CARNES, nos encontramos en la búsqueda de un supervisor de producción para nuestra sede en Ventanilla.",
    "funciones": [
@@ -5869,7 +6001,7 @@ window.CERO_VAGOS = {
    "url": "https://www.laborum.pe/job/centro-carnes-s-r-l/supervisor-de-produccion/6b14020eaef7a40bd747a0ab"
   },
   {
-   "id": 138,
+   "id": 141,
    "puesto": "Auxiliar de Trabajos Manuales",
    "empresa": "CYL",
    "cat": "Otros",
@@ -5879,9 +6011,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 17,
+   "dias": 18,
    "vence": "2027-02-03",
-   "restan": 43,
+   "restan": 42,
    "score": 92,
    "resumen": "Importante empresa del sector tecnológico se encuentra en búsqueda de personal para realizar actividades manuales relacionadas con el acondicionamiento y reparación de equipos electrónicos.",
    "funciones": [
@@ -5914,7 +6046,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/auxiliar-de-trabajos-manuales-|-sector-tecnologico-|-ate-cyl-1118690194.html"
   },
   {
-   "id": 139,
+   "id": 142,
    "puesto": "Ejecutivo(a) de Negociación y Cobranza Preventiva",
    "empresa": "GRUPO CARRILLO ROYALTY S.A.C",
    "cat": "Contabilidad",
@@ -5924,9 +6056,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Laborum",
-   "dias": 17,
+   "dias": 18,
    "vence": "2027-01-05",
-   "restan": 14,
+   "restan": 13,
    "score": 92,
    "resumen": "RESUMEN: Ejecutivo(a) de Negociación y Cobranza Preventiva MYPE",
    "funciones": [
@@ -5954,7 +6086,7 @@ window.CERO_VAGOS = {
    "url": "https://www.laborum.pe/job/grupo-carrillo-royalty-s-a-c/ejecutivo-a-de-negociacion-y-cobranza-preventiva-sector/6b1359a6aef7a40bd745fefc"
   },
   {
-   "id": 140,
+   "id": 143,
    "puesto": "Asistente de Transporte",
    "empresa": "Confidencial",
    "cat": "Logística",
@@ -5964,9 +6096,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 17,
+   "dias": 18,
    "vence": "2027-03-05",
-   "restan": 73,
+   "restan": 72,
    "score": 90,
    "resumen": "Importante empresa se encuentra en búsqueda de un(a) Asistente de Transporte (Callao).",
    "funciones": [
@@ -5999,7 +6131,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/asistente-de-transporte-horarios-rotativos-callao-1118690221.html"
   },
   {
-   "id": 141,
+   "id": 144,
    "puesto": "Operario de producción",
    "empresa": "Centro Carnes S.R.L",
    "cat": "Ventas",
@@ -6009,9 +6141,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Callao",
    "fuente": "Laborum",
-   "dias": 17,
+   "dias": 18,
    "vence": "2027-01-05",
-   "restan": 14,
+   "restan": 13,
    "score": 89,
    "resumen": "Ejecutar la operatividad de la producción.",
    "funciones": [
@@ -6046,7 +6178,7 @@ window.CERO_VAGOS = {
    "url": "https://www.laborum.pe/job/centro-carnes-s-r-l/operario-de-produccion-sede-ventanilla/6b1404cfaef7a40bd747aacf"
   },
   {
-   "id": 142,
+   "id": 145,
    "puesto": "Asistente Comercial",
    "empresa": "Confidencial",
    "cat": "Ventas",
@@ -6056,9 +6188,9 @@ window.CERO_VAGOS = {
    "modalidad": "Remoto",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 17,
+   "dias": 18,
    "vence": "2027-03-05",
-   "restan": 73,
+   "restan": 72,
    "score": 87,
    "resumen": "Atender llamadas, correos y consultas comerciales de clientes.",
    "funciones": [
@@ -6088,7 +6220,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/asistente-comercial-planilla-de-regimen-general-1118690227.html"
   },
   {
-   "id": 143,
+   "id": 146,
    "puesto": "Coordinador Contable",
    "empresa": "Believing Talents",
    "cat": "Contabilidad",
@@ -6098,9 +6230,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 18,
+   "dias": 19,
    "vence": "2027-02-02",
-   "restan": 42,
+   "restan": 41,
    "score": 95,
    "resumen": "ENVIAR CV: reclutamiento﹫believingtalents.com (ASUNTO: COORDINADOR CONTABLE)",
    "funciones": [
@@ -6131,7 +6263,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/coordinador-contable-believing-talents-1118669690.html"
   },
   {
-   "id": 144,
+   "id": 147,
    "puesto": "Asesor Comercial",
    "empresa": "Believing Talents",
    "cat": "Ventas",
@@ -6141,9 +6273,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 18,
+   "dias": 19,
    "vence": "2027-02-02",
-   "restan": 42,
+   "restan": 41,
    "score": 94,
    "resumen": "ENVIAR CV: 922 - 054 - 346 (UNICO MEDIO DE RECEPCION)",
    "funciones": [
@@ -6169,7 +6301,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/asesor-comercial-sector-inmobiliario-believing-talents-1118679479.html"
   },
   {
-   "id": 145,
+   "id": 148,
    "puesto": "Ejecutiva Comercial B2B",
    "empresa": "Believing Talents",
    "cat": "Ventas",
@@ -6179,9 +6311,9 @@ window.CERO_VAGOS = {
    "modalidad": "Remoto",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 18,
+   "dias": 19,
    "vence": "2027-02-02",
-   "restan": 42,
+   "restan": 41,
    "score": 92,
    "resumen": "Por encargo de nuestro cliente, importante empresa de consultoría comercial con proyectos ligados a una importante clínica, estamos en la búsqueda de 1 Ejecutiva Comercial con experiencia en venta de servicios intangibles.",
    "funciones": [
@@ -6207,7 +6339,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/ejecutiva-comercial-b2b-b2c-sector-salud-believing-talents-1118679476.html"
   },
   {
-   "id": 146,
+   "id": 149,
    "puesto": "Practicante profesional de ingeniería industrial en importadora y distribuidora de insumos",
    "empresa": "Laurus",
    "cat": "Prácticas",
@@ -6217,9 +6349,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 18,
+   "dias": 19,
    "vence": "2027-03-04",
-   "restan": 72,
+   "restan": 71,
    "score": 89,
    "resumen": "Apoyar en la gestión de órdenes de compra, analizar la rotación del inventario y alertar sobre necesidades de reposición y/o actualizaciones de precios.",
    "funciones": [
@@ -6249,7 +6381,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/practicante-profesional-de-ingenieria-industrial-en-importadora-y-distribuidora-de-insumos-quimicos-laurus-1118683644.html"
   },
   {
-   "id": 147,
+   "id": 150,
    "puesto": "UPN Ica: Coordinador de Eventos",
    "empresa": "Laureate Perú",
    "cat": "Ingeniería",
@@ -6259,9 +6391,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Ica",
    "fuente": "Bumeran",
-   "dias": 19,
+   "dias": 20,
    "vence": "2027-04-02",
-   "restan": 101,
+   "restan": 100,
    "score": 97,
    "resumen": "Misión del puesto: Liderar la planificación y ejecución de los eventos de admisión, garantizando una excelente experiencia de marca para prospectos, padres, colegios y empresas, y asegurando el cumplimiento de los KPIs del área.",
    "funciones": [
@@ -6295,7 +6427,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/coordinador-de-eventos-laureate-peru-1118687213.html"
   },
   {
-   "id": 148,
+   "id": 151,
    "puesto": "Operario de mantenimiento",
    "empresa": "Koketa",
    "cat": "Ingeniería",
@@ -6305,9 +6437,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Laborum",
-   "dias": 19,
+   "dias": 20,
    "vence": "2027-01-03",
-   "restan": 12,
+   "restan": 11,
    "score": 94,
    "resumen": "RESUMEN: Somos KOKETA, empresa del rubro textil con más de 35 años de experiencia en la fabricación y comercialización de prendas de vestir para mujer.",
    "funciones": [
@@ -6337,7 +6469,7 @@ window.CERO_VAGOS = {
    "url": "https://www.laborum.pe/job/koketa/operario-de-mantenimiento-todista/6b10c283a7e5b95dbfc4ed3e"
   },
   {
-   "id": 149,
+   "id": 152,
    "puesto": "Operario de Producción",
    "empresa": "NG Restaurants",
    "cat": "Ingeniería",
@@ -6347,9 +6479,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Laborum",
-   "dias": 19,
+   "dias": 20,
    "vence": "2027-01-03",
-   "restan": 12,
+   "restan": 11,
    "score": 92,
    "resumen": "RESUMEN: ¿Buscas una oportunidad laboral en un horario fijo de tarde? En NGR Grupo Intercorp estamos buscando Operarios de Producción para nuestra planta de Papa Johns.",
    "funciones": [
@@ -6378,7 +6510,7 @@ window.CERO_VAGOS = {
    "url": "https://www.laborum.pe/job/ng-restaurants/trabaja-con-o-sin-experiencia-operario-de-produccion-turno/6b10dbe8a7e5b95dbfc5326b"
   },
   {
-   "id": 150,
+   "id": 153,
    "puesto": "Anfitrion(a) de Estacionamiento! Cerca de Upc Monterrico Mall The Square Part",
    "empresa": "APPARKA",
    "cat": "Recursos Humanos",
@@ -6388,9 +6520,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Laborum",
-   "dias": 19,
+   "dias": 20,
    "vence": "2027-01-03",
-   "restan": 12,
+   "restan": 11,
    "score": 89,
    "resumen": "RESUMEN: En Apparka nos encontramos en búsqueda del mejor talento para el puesto de Anfitrión de Estacionamientos.",
    "funciones": [
@@ -6416,7 +6548,7 @@ window.CERO_VAGOS = {
    "url": "https://www.laborum.pe/job/apparka/anfitrion-a-de-estacionamiento-cerca-de-upc-monterrico-mall/6b10f1b9a7e5b95dbfc56942"
   },
   {
-   "id": 151,
+   "id": 154,
    "puesto": "Asistente de gestión comercial",
    "empresa": "Grupo inmobiliario Robles",
    "cat": "Ventas",
@@ -6426,9 +6558,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Laborum",
-   "dias": 19,
+   "dias": 20,
    "vence": "2027-01-03",
-   "restan": 12,
+   "restan": 11,
    "score": 89,
    "resumen": "Elaborar y actualizar reportes de ventas, indicadores comerciales y dashboards en Excel.",
    "funciones": [
@@ -6454,7 +6586,7 @@ window.CERO_VAGOS = {
    "url": "https://www.laborum.pe/job/grupo-inmobiliario-robles/asistente-de-gestion-comercial-horario-de-oficina-rubro/6b10db66a7e5b95dbfc530de"
   },
   {
-   "id": 152,
+   "id": 155,
    "puesto": "Supervisor",
    "empresa": "CALIMOD",
    "cat": "Ingeniería",
@@ -6464,9 +6596,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Laborum",
-   "dias": 19,
+   "dias": 20,
    "vence": "2027-01-03",
-   "restan": 12,
+   "restan": 11,
    "score": 89,
    "resumen": "RESUMEN: En GRUPO CALIMOD ConfiamosEnTuTalento",
    "funciones": [
@@ -6490,7 +6622,7 @@ window.CERO_VAGOS = {
    "url": "https://www.laborum.pe/job/calimod/convocatoria-masiva-operarios-de-produccion-almuerzo/6b10d838a7e5b95dbfc528e2"
   },
   {
-   "id": 153,
+   "id": 156,
    "puesto": "Asistente TI",
    "empresa": "EGASA PERU S.A.C.",
    "cat": "Tecnología",
@@ -6500,9 +6632,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Laborum",
-   "dias": 19,
+   "dias": 20,
    "vence": "2027-01-03",
-   "restan": 12,
+   "restan": 11,
    "score": 86,
    "resumen": "RESUMEN: ¡En Luckia estamos buscando talento!",
    "funciones": [
@@ -6539,7 +6671,7 @@ window.CERO_VAGOS = {
    "url": "https://www.laborum.pe/job/egasa-peru-s-a-c/asistente-ti-asistente-de-tecnologias-de-la-informacion/6b10b658a7e5b95dbfc4cb9c"
   },
   {
-   "id": 154,
+   "id": 157,
    "puesto": "Anfitrión de Estacionamientos",
    "empresa": "APPARKA",
    "cat": "Recursos Humanos",
@@ -6549,9 +6681,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Laborum",
-   "dias": 19,
+   "dias": 20,
    "vence": "2027-01-03",
-   "restan": 12,
+   "restan": 11,
    "score": 83,
    "resumen": "RESUMEN: En apparka nos encontramos en búsqueda del mejor talento para el puesto de Anfitrión de Estacionamientos.",
    "funciones": [
@@ -6577,7 +6709,7 @@ window.CERO_VAGOS = {
    "url": "https://www.laborum.pe/job/apparka/pago-quincenal-atc-anfitriones-de-estacionamiento-turno/6b10e003a7e5b95dbfc53eba"
   },
   {
-   "id": 155,
+   "id": 158,
    "puesto": "Call center",
    "empresa": "Contacto Eficaz",
    "cat": "Contabilidad",
@@ -6587,9 +6719,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Laborum",
-   "dias": 19,
+   "dias": 20,
    "vence": "2027-01-03",
-   "restan": 12,
+   "restan": 11,
    "score": 80,
    "resumen": "RESUMEN: Buscamos Asesores(as) de Cobranzas Carteras Castigadas con experiencia en call center.",
    "funciones": [
@@ -6616,7 +6748,7 @@ window.CERO_VAGOS = {
    "url": "https://www.laborum.pe/job/contacto-eficaz/entidades-financieras-cobranzas-comisiones-ilimitadas-mayor/6b10e8caa7e5b95dbfc55456"
   },
   {
-   "id": 156,
+   "id": 159,
    "puesto": "Asesor de Ventas Virtual Remoto",
    "empresa": "Carolina",
    "cat": "Ventas",
@@ -6626,9 +6758,9 @@ window.CERO_VAGOS = {
    "modalidad": "Remoto",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 20,
+   "dias": 21,
    "vence": "2027-01-31",
-   "restan": 40,
+   "restan": 39,
    "score": 100,
    "resumen": "Atender consultas de clientes y brindar asesoramiento sobre productos y servicios.",
    "funciones": [
@@ -6660,7 +6792,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/asesor-de-ventas-virtual-remoto-carolina-1118687197.html"
   },
   {
-   "id": 157,
+   "id": 160,
    "puesto": "Soporte Técnico Presencial N1",
    "empresa": "STEFANINI PERU S.A",
    "cat": "Tecnología",
@@ -6670,9 +6802,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 20,
+   "dias": 21,
    "vence": "2027-03-02",
-   "restan": 70,
+   "restan": 69,
    "score": 95,
    "resumen": "En Stefanini , somos más de 30,000 profesionales conectados desde 41 países, co-creando soluciones tecnológicas e impulsando la transformación digital de nuestros clientes.",
    "funciones": [
@@ -6708,7 +6840,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/soporte-tecnico-presencial-n1-n2-san-borja-stefanini-peru-s.a-1118687080.html"
   },
   {
-   "id": 158,
+   "id": 161,
    "puesto": "Operario de Almacen",
    "empresa": "Gizasi",
    "cat": "Logística",
@@ -6718,9 +6850,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 20,
+   "dias": 21,
    "vence": "2027-03-02",
-   "restan": 70,
+   "restan": 69,
    "score": 92,
    "resumen": "Buscamos Estibadores de Almacén para apoyar en las operaciones de recepción, carga, descarga, almacenamiento y despacho de productos cárnicos y congelados.",
    "funciones": [
@@ -6751,7 +6883,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/operario-de-almacen-carga-y-descarga-noche-gizasi-1118687007.html"
   },
   {
-   "id": 159,
+   "id": 162,
    "puesto": "Ayudante de Producción Electrónica",
    "empresa": "CYL",
    "cat": "Ingeniería",
@@ -6761,9 +6893,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 20,
+   "dias": 21,
    "vence": "2027-01-31",
-   "restan": 40,
+   "restan": 39,
    "score": 92,
    "resumen": "¡Forma parte de una empresa del sector tecnológico!",
    "funciones": [
@@ -6795,7 +6927,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/ayudante-de-produccion-electronica-|-ingreso-a-planilla-|-ate-cyl-1118687203.html"
   },
   {
-   "id": 160,
+   "id": 163,
    "puesto": "Docente Producción Musical",
    "empresa": "VISIVA",
    "cat": "Ingeniería",
@@ -6805,9 +6937,9 @@ window.CERO_VAGOS = {
    "modalidad": "Remoto",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 20,
+   "dias": 21,
    "vence": "2027-03-02",
-   "restan": 70,
+   "restan": 69,
    "score": 82,
    "resumen": "Somos VISIVA, holding educativo de CERTUS, UCAL | Universidad de Ciencias y Artes de América Latina y Toulouse Lautrec, tenemos el propósito de llenar el mundo de personas que lo mejoren.",
    "funciones": [
@@ -6837,7 +6969,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/docente-de-produccion-musical-digital-escuela-superior-toulouse-lautrec-visiva-1118687038.html"
   },
   {
-   "id": 161,
+   "id": 164,
    "puesto": "Auxiliar de Laboratorio de Calidad",
    "empresa": "Wellco Peruana SA",
    "cat": "Ingeniería",
@@ -6847,9 +6979,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Laborum",
-   "dias": 21,
+   "dias": 22,
    "vence": "2027-01-01",
-   "restan": 10,
+   "restan": 9,
    "score": 97,
    "resumen": "Verificar que las materias primas, los productos en proceso y los productos terminados cumplan con las especificaciones y estándares de calidad establecidos.",
    "funciones": [
@@ -6885,7 +7017,7 @@ window.CERO_VAGOS = {
    "url": "https://www.laborum.pe/job/wellco-peruana-sa/auxiliar-de-laboratorio-de-calidad-calidad/6b0e3f557b7786f235c30b01"
   },
   {
-   "id": 162,
+   "id": 165,
    "puesto": "Coordinador De Control De Calidad",
    "empresa": "Confidencial",
    "cat": "Ingeniería",
@@ -6895,9 +7027,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 21,
+   "dias": 22,
    "vence": "2027-03-01",
-   "restan": 69,
+   "restan": 68,
    "score": 93,
    "resumen": "Supervisar el cumplimiento de los protocolos de bioseguridad, uso de equipos de protección personal (EPP) y normas de prevención de riesgos biológicos.",
    "funciones": [
@@ -6929,7 +7061,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/coordinador-de-control-de-calidad-1118685521.html"
   },
   {
-   "id": 163,
+   "id": 166,
    "puesto": "Agente de Soporte Técnico",
    "empresa": "TP PERÚ",
    "cat": "Tecnología",
@@ -6939,9 +7071,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 21,
+   "dias": 22,
    "vence": "2027-03-01",
-   "restan": 69,
+   "restan": 68,
    "score": 92,
    "resumen": "¿Listo para subir de nivel? ¡Hazlo con este Equipo TOP!",
    "funciones": [
@@ -6969,7 +7101,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/agente-de-soporte-tecnico-bilingue-turno-tarde-gana-desde-s-.2390-a-mas-tp-peru-1118685349.html"
   },
   {
-   "id": 164,
+   "id": 167,
    "puesto": "Asistente de Almacén",
    "empresa": "Multifoods S.A.C.",
    "cat": "Logística",
@@ -6979,9 +7111,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Laborum",
-   "dias": 21,
+   "dias": 22,
    "vence": "2027-01-01",
-   "restan": 10,
+   "restan": 9,
    "score": 92,
    "resumen": "RESUMEN: La empresa Multifoods se encuentra en búsqueda del mejor perfil para cubrir el puesto de Asistente de Almacén para nuestra planta en Lurin.",
    "funciones": [
@@ -7008,7 +7140,7 @@ window.CERO_VAGOS = {
    "url": "https://www.laborum.pe/job/multifoods-s-a-c/asistente-de-almacen-empresa-de-alimentos-y-bebidas-lurin/6b0e36e47b7786f235c2f779"
   },
   {
-   "id": 165,
+   "id": 168,
    "puesto": "Auxiliar de Producción, Ate, Santa Clara",
    "empresa": "ilender Perú",
    "cat": "Ingeniería",
@@ -7018,9 +7150,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Laborum",
-   "dias": 21,
+   "dias": 22,
    "vence": "2027-01-01",
-   "restan": 10,
+   "restan": 9,
    "score": 91,
    "resumen": "RESUMEN: GANA HASTA S/ 1,840 AL MES*· TE OFRECEMOS:",
    "funciones": [
@@ -7050,7 +7182,7 @@ window.CERO_VAGOS = {
    "url": "https://www.laborum.pe/job/ilender-peru/auxiliar-de-produccion-ate-santa-clara/6b0e41837b7786f235c30ff6"
   },
   {
-   "id": 166,
+   "id": 169,
    "puesto": "Asesor Comercial",
    "empresa": "ConectaJobs",
    "cat": "Ventas",
@@ -7060,9 +7192,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 21,
+   "dias": 22,
    "vence": "2027-01-30",
-   "restan": 39,
+   "restan": 38,
    "score": 87,
    "resumen": "Atender y asesorar a clientes en la adquisición de productos y servicios.",
    "funciones": [
@@ -7083,7 +7215,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/asesor-comercial-jornada-completa-conectajobs-1118685347.html"
   },
   {
-   "id": 167,
+   "id": 170,
    "puesto": "Ejecutivo de Ventas Senior",
    "empresa": "On Negocios",
    "cat": "Ventas",
@@ -7093,9 +7225,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 22,
+   "dias": 23,
    "vence": "2027-02-28",
-   "restan": 68,
+   "restan": 67,
    "score": 97,
    "resumen": "Ejecutivo de Ventas Senior B2B – ON NEGOCIOS",
    "funciones": [
@@ -7129,7 +7261,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/ejecutivos-de-ventas-b2b-lunes-a-viernes-basico-movilidad-comisiones-planilla-completa-eps-on-negocios-1118683633.html"
   },
   {
-   "id": 168,
+   "id": 171,
    "puesto": "Asistente de Importaciones Junior",
    "empresa": "ManpowerGroup Perú",
    "cat": "Ingeniería",
@@ -7139,9 +7271,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 22,
+   "dias": 23,
    "vence": "2027-02-28",
-   "restan": 68,
+   "restan": 67,
    "score": 97,
    "resumen": "En Manpower Perú buscamos al mejor talento para asumir el reto como Asistente de Importaciones en el rubro industrial en la ciudad de Lima, Lurín . ¡La oportunidad de tener un futuro mejor está aquí!",
    "funciones": [
@@ -7177,7 +7309,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/asistente-de-importaciones-junior-|-rubro-industrial-lurin-manpowergroup-peru-1118683727.html"
   },
   {
-   "id": 169,
+   "id": 172,
    "puesto": "Operador de máquina envasadora",
    "empresa": "Total Talent Human Resources",
    "cat": "Recursos Humanos",
@@ -7187,9 +7319,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Callao",
    "fuente": "Laborum",
-   "dias": 22,
+   "dias": 23,
    "vence": "2026-12-30",
-   "restan": 8,
+   "restan": 7,
    "score": 97,
    "resumen": "RESUMEN: Importante empresa del sector alimentario se encuentra en búsqueda de:",
    "funciones": [
@@ -7222,7 +7354,7 @@ window.CERO_VAGOS = {
    "url": "https://www.laborum.pe/job/total-talent-human-resources/operador-de-maquina-envasadora-maquinista-callao-planilla/6b0d347b7b7786f235c23cd6"
   },
   {
-   "id": 170,
+   "id": 173,
    "puesto": "Técnico de las carreras",
    "empresa": "Total Talent Human Resources",
    "cat": "Ingeniería",
@@ -7232,9 +7364,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Callao",
    "fuente": "Laborum",
-   "dias": 22,
+   "dias": 23,
    "vence": "2026-12-30",
-   "restan": 8,
+   "restan": 7,
    "score": 95,
    "resumen": "RESUMEN: Importante empresa de consumo masivo, se encuentra en búsqueda de:",
    "funciones": [
@@ -7263,7 +7395,7 @@ window.CERO_VAGOS = {
    "url": "https://www.laborum.pe/job/total-talent-human-resources/tecnicos-instrumentista-electricista-controlista-con/6b0d34757b7786f235c23cb6"
   },
   {
-   "id": 171,
+   "id": 174,
    "puesto": "Operario(a) de Servicios Generales",
    "empresa": "Club de Regatas Lima",
    "cat": "Legal",
@@ -7273,9 +7405,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Callao",
    "fuente": "Laborum",
-   "dias": 22,
+   "dias": 23,
    "vence": "2026-12-30",
-   "restan": 8,
+   "restan": 7,
    "score": 95,
    "resumen": "RESUMEN: VACANTE: OPERARIO(A) DE SERVICIOS GENERALES LIMPIEZA",
    "funciones": [
@@ -7307,7 +7439,7 @@ window.CERO_VAGOS = {
    "url": "https://www.laborum.pe/job/club-de-regatas-lima/operario-a-de-servicios-generales-limpieza-filial-callao-la/6b0d3a687b7786f235c25864"
   },
   {
-   "id": 172,
+   "id": 175,
    "puesto": "Técnico de Mantenimiento de Servicios Industriales y Utilidades",
    "empresa": "Total Talent Human Resources",
    "cat": "Ingeniería",
@@ -7317,9 +7449,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Callao",
    "fuente": "Laborum",
-   "dias": 22,
+   "dias": 23,
    "vence": "2026-12-30",
-   "restan": 8,
+   "restan": 7,
    "score": 94,
    "resumen": "RESUMEN: Importante empresa del sector alimentario se encuentra en búsqueda de:",
    "funciones": [
@@ -7347,7 +7479,7 @@ window.CERO_VAGOS = {
    "url": "https://www.laborum.pe/job/total-talent-human-resources/tecnico-de-mantenimiento-de-servicios-industriales-y/6b0d34627b7786f235c23c56"
   },
   {
-   "id": 173,
+   "id": 176,
    "puesto": "Operario",
    "empresa": "Total Talent Human Resources",
    "cat": "Recursos Humanos",
@@ -7357,9 +7489,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Callao",
    "fuente": "Laborum",
-   "dias": 22,
+   "dias": 23,
    "vence": "2026-12-30",
-   "restan": 8,
+   "restan": 7,
    "score": 94,
    "resumen": "RESUMEN: Importante empresa del sector alimentario se encuentra en búsqueda de:",
    "funciones": [
@@ -7387,7 +7519,7 @@ window.CERO_VAGOS = {
    "url": "https://www.laborum.pe/job/total-talent-human-resources/operario-operador-de-caldera-compresor-chiller-alicorp/6b0d34687b7786f235c23c76"
   },
   {
-   "id": 174,
+   "id": 177,
    "puesto": "Asesor de Campo",
    "empresa": "PRESTACLUB",
    "cat": "Ventas",
@@ -7397,9 +7529,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 22,
+   "dias": 23,
    "vence": "2027-02-28",
-   "restan": 68,
+   "restan": 67,
    "score": 94,
    "resumen": "La función principal del ASISTENTE DE CAMPO es la de prospectar clientes en diversas zonas comerciales señaladas por la empresa y la jefatura comercial",
    "funciones": [
@@ -7430,7 +7562,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/asesor-de-campo-oficina-caqueta-prestaclub-1118682200.html"
   },
   {
-   "id": 175,
+   "id": 178,
    "puesto": "Operario",
    "empresa": "GRAFTON PERU S.A.C.",
    "cat": "Ingeniería",
@@ -7440,9 +7572,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Laborum",
-   "dias": 22,
+   "dias": 23,
    "vence": "2026-12-30",
-   "restan": 8,
+   "restan": 7,
    "score": 94,
    "resumen": "Ejecutar tareas operativas en producción y envasado de detergentes.",
    "funciones": [
@@ -7480,7 +7612,7 @@ window.CERO_VAGOS = {
    "url": "https://www.laborum.pe/job/grafton-peru-s-a-c/operario-de-produccion-s-1500-alimentacion-cubierta-bus-de/6b0ccc057b7786f235c1eb7a"
   },
   {
-   "id": 176,
+   "id": 179,
    "puesto": "Jefe de Recursos Humanos",
    "empresa": "SSP ventas del Peru",
    "cat": "Recursos Humanos",
@@ -7490,9 +7622,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Laborum",
-   "dias": 22,
+   "dias": 23,
    "vence": "2026-12-30",
-   "restan": 8,
+   "restan": 7,
    "score": 92,
    "resumen": "RESUMEN: Título del puesto: Jefe de Recursos Humanos Sector Seguridad Privada (Administración y Selección Operativa)",
    "funciones": [
@@ -7519,7 +7651,7 @@ window.CERO_VAGOS = {
    "url": "https://www.laborum.pe/job/ssp-ventas-del-peru/jefe-de-recursos-humanos-con-experiencia-en-rubro-de/6b0cff7b7b7786f235c20fcf"
   },
   {
-   "id": 177,
+   "id": 180,
    "puesto": "Supervisor",
    "empresa": "Financiera QAPAQ",
    "cat": "Prácticas",
@@ -7529,9 +7661,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Callao",
    "fuente": "Laborum",
-   "dias": 22,
+   "dias": 23,
    "vence": "2026-12-30",
-   "restan": 8,
+   "restan": 7,
    "score": 92,
    "resumen": "Promocionar los créditos microempresa según la zona asignada.",
    "funciones": [
@@ -7559,7 +7691,7 @@ window.CERO_VAGOS = {
    "url": "https://www.laborum.pe/job/financiera-qapaq/practicas-profesionales-asesor-de-negocios-en-formacion/6b0d368d7b7786f235c2467c"
   },
   {
-   "id": 178,
+   "id": 181,
    "puesto": "Operario de Almacén",
    "empresa": "INDELFI SAC",
    "cat": "Logística",
@@ -7569,9 +7701,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Callao",
    "fuente": "Laborum",
-   "dias": 22,
+   "dias": 23,
    "vence": "2026-12-30",
-   "restan": 8,
+   "restan": 7,
    "score": 91,
    "resumen": "RESUMEN: Grupo Copetrol, presente en el rubro hidrocarburos con más de 25 años de experiencia, se encuentra en la búsqueda de un:",
    "funciones": [
@@ -7596,7 +7728,7 @@ window.CERO_VAGOS = {
    "url": "https://www.laborum.pe/job/indelfi-sac/operario-de-almacen-recepcion-callao-av-oquendo-sede-callao/6b0d31ef7b7786f235c23091"
   },
   {
-   "id": 179,
+   "id": 182,
    "puesto": "Operario de Almacén",
    "empresa": "Total Talent Human Resources",
    "cat": "Logística",
@@ -7606,9 +7738,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Laborum",
-   "dias": 22,
+   "dias": 23,
    "vence": "2026-12-30",
-   "restan": 8,
+   "restan": 7,
    "score": 91,
    "resumen": "RESUMEN: Importante empresa industrial de colorantes y saborizantes naturales para alimentos se encuentra en búsqueda de un(a):",
    "funciones": [
@@ -7645,7 +7777,7 @@ window.CERO_VAGOS = {
    "url": "https://www.laborum.pe/job/total-talent-human-resources/operario-de-almacen-alimentacion-y-movilidad-santa-anita/6b0ccbd77b7786f235c1eb0f"
   },
   {
-   "id": 180,
+   "id": 183,
    "puesto": "Técnico Mecánico de Mantenimiento",
    "empresa": "Total Talent Human Resources",
    "cat": "Ingeniería",
@@ -7655,9 +7787,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Callao",
    "fuente": "Laborum",
-   "dias": 22,
+   "dias": 23,
    "vence": "2026-12-30",
-   "restan": 8,
+   "restan": 7,
    "score": 90,
    "resumen": "RESUMEN: Importante empresa del sector de alimentos, se encuentra en búsqueda de:",
    "funciones": [
@@ -7681,7 +7813,7 @@ window.CERO_VAGOS = {
    "url": "https://www.laborum.pe/job/total-talent-human-resources/tecnico-mecanico-de-mantenimiento-exp-sector-industrial-o/6b0d346f7b7786f235c23c96"
   },
   {
-   "id": 181,
+   "id": 184,
    "puesto": "Vendedor",
    "empresa": "IMPORTACIONES AF DIESEL SAC",
    "cat": "Ventas",
@@ -7691,9 +7823,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "La Libertad",
    "fuente": "Bumeran",
-   "dias": 22,
+   "dias": 23,
    "vence": "2027-02-28",
-   "restan": 68,
+   "restan": 67,
    "score": 89,
    "resumen": "Brindar atención al cliente en punto de venta.",
    "funciones": [
@@ -7720,7 +7852,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/vendedor-a-de-repuestos-para-tractocamiones-importaciones-af-diesel-sac-1118683615.html"
   },
   {
-   "id": 182,
+   "id": 185,
    "puesto": "Ejecutiva Comercial",
    "empresa": "Total Talent Human Resources",
    "cat": "Ventas",
@@ -7730,9 +7862,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Laborum",
-   "dias": 22,
+   "dias": 23,
    "vence": "2026-12-30",
-   "restan": 8,
+   "restan": 7,
    "score": 89,
    "resumen": "Contactar telefónicamente a clientes interesados provenientes de campañas en redes sociales.",
    "funciones": [
@@ -7760,7 +7892,7 @@ window.CERO_VAGOS = {
    "url": "https://www.laborum.pe/job/total-talent-human-resources/ejecutiva-comercial-ate/6b0ccbde7b7786f235c1eb2f"
   },
   {
-   "id": 183,
+   "id": 186,
    "puesto": "Vendedor de playa",
    "empresa": "ManpowerGroup",
    "cat": "Ventas",
@@ -7770,9 +7902,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Laborum",
-   "dias": 22,
+   "dias": 23,
    "vence": "2026-12-30",
-   "restan": 8,
+   "restan": 7,
    "score": 89,
    "resumen": "RESUMEN: Hola por encargo de uno de nuestros principales clientes líder en el sector GRIFERO nos encontramos en la búsqueda de VENDEDORES DE PLAYA.",
    "funciones": [
@@ -7798,7 +7930,7 @@ window.CERO_VAGOS = {
    "url": "https://www.laborum.pe/job/manpowergroup/vendedor-de-playa-para-reconocido-grifo-atencion-en/6b0d00a47b7786f235c2118c"
   },
   {
-   "id": 184,
+   "id": 187,
    "puesto": "Auxiliar de Servicio al",
    "empresa": "TRUST CONSULTING",
    "cat": "Recursos Humanos",
@@ -7808,9 +7940,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Callao",
    "fuente": "Laborum",
-   "dias": 22,
+   "dias": 23,
    "vence": "2026-12-30",
-   "restan": 8,
+   "restan": 7,
    "score": 88,
    "resumen": "PUESTO: AUXILIAR DE SERVICIO AL PASAJERO - NUEVO AEROPUERTO JORGE CHÁVEZ",
    "funciones": [
@@ -7841,7 +7973,7 @@ window.CERO_VAGOS = {
    "url": "https://www.laborum.pe/job/trust-consulting/trabaja-en-talma-nuevo-aeropuerto-necesita-auxiliares-de/6b0d33fe7b7786f235c23a94"
   },
   {
-   "id": 185,
+   "id": 188,
    "puesto": "Conductor",
    "empresa": "APPARKA",
    "cat": "Logística",
@@ -7851,9 +7983,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Laborum",
-   "dias": 23,
+   "dias": 24,
    "vence": "2026-12-29",
-   "restan": 7,
+   "restan": 6,
    "score": 97,
    "resumen": "RESUMEN: Nos encontramos en búsqueda de un Conductor A1 para la posición de Valet Parking PartTime, para nuestra sede ubicada en Edificio Anglo Cavenecia - San Isidro",
    "funciones": [
@@ -7884,7 +8016,7 @@ window.CERO_VAGOS = {
    "url": "https://www.laborum.pe/job/apparka/buscamos-chofer-a1-parttime-edificio-anglo-cavenecia-3pm-a/6b0b81ae7b7786f235c107a7"
   },
   {
-   "id": 186,
+   "id": 189,
    "puesto": "Supervisor de Almacén",
    "empresa": "Talento Humano Perú",
    "cat": "Logística",
@@ -7894,9 +8026,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 23,
+   "dias": 24,
    "vence": "2027-02-27",
-   "restan": 67,
+   "restan": 66,
    "score": 95,
    "resumen": "Nuestro cliente, editorial cuyas publicaciones están dirigidas fundamentalmente a niños, jóvenes, familia, comunidades parroquiales y a los agentes pastorales, nos ha solicitado la búsqueda de un (1) Supervisor de Almacén.",
    "funciones": [
@@ -7934,7 +8066,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/supervisor-de-almacen-talento-humano-peru-1118681920.html"
   },
   {
-   "id": 187,
+   "id": 190,
    "puesto": "Practicante profesional de base de datos",
    "empresa": "Caja Metropolitana de Lima",
    "cat": "Prácticas",
@@ -7944,9 +8076,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Laborum",
-   "dias": 23,
+   "dias": 24,
    "vence": "2026-12-29",
-   "restan": 7,
+   "restan": 6,
    "score": 95,
    "resumen": "RESUMEN: PRACTICANTE PROFESIONAL DE BASE DE DATOS SQL",
    "funciones": [
@@ -7975,7 +8107,7 @@ window.CERO_VAGOS = {
    "url": "https://www.laborum.pe/job/caja-metropolitana-de-lima/practicante-profesional-de-base-de-datos-sql/6b0b9ff67b7786f235c151dd"
   },
   {
-   "id": 188,
+   "id": 191,
    "puesto": "Sip: Asesor de Ventas",
    "empresa": "Grupo Intercorp",
    "cat": "Ventas",
@@ -7985,9 +8117,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Laborum",
-   "dias": 23,
+   "dias": 24,
    "vence": "2026-12-29",
-   "restan": 7,
+   "restan": 6,
    "score": 89,
    "resumen": "RESUMEN: Sip, empresa perteneciente al grupo Intercorp y con presencia en las cadenas de Retail a nivel nacional, nos encontramos en la búsqueda de Asesor de Ventas , que cumplan el siguiente perfil:",
    "funciones": [
@@ -8016,7 +8148,7 @@ window.CERO_VAGOS = {
    "url": "https://www.laborum.pe/job/grupo-intercorp/sip-asesor-de-ventas-plataforma-pueblo-libre-medio-tiempo/6b0b801f7b7786f235c10377"
   },
   {
-   "id": 189,
+   "id": 192,
    "puesto": "Anfitriona",
    "empresa": "El Tridente",
    "cat": "Recursos Humanos",
@@ -8026,9 +8158,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Laborum",
-   "dias": 23,
+   "dias": 24,
    "vence": "2026-12-29",
-   "restan": 7,
+   "restan": 6,
    "score": 86,
    "resumen": "RESUMEN: ¡ÚNETE AL EQUIPO DE EL TRIDENTE SABOR DIVINO!",
    "funciones": [
@@ -8056,7 +8188,7 @@ window.CERO_VAGOS = {
    "url": "https://www.laborum.pe/job/el-tridente/anfitriona-full-time/6b0bc9557b7786f235c17685"
   },
   {
-   "id": 190,
+   "id": 193,
    "puesto": "Mecánico de mantenimiento o Técnico de mantenimiento Industrial",
    "empresa": "Wellco Peruana SA",
    "cat": "Ingeniería",
@@ -8066,9 +8198,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Laborum",
-   "dias": 24,
+   "dias": 25,
    "vence": "2026-12-28",
-   "restan": 6,
+   "restan": 5,
    "score": 98,
    "resumen": "RESUMEN: Somos una empresa peruana líder en la fabricación de calzado de seguridad, buscamos Técnicos o Mécanicos de Mantenimiento Industrial para incorporarse a nuestro equipo de planta en Cercado de Lima.",
    "funciones": [
@@ -8094,7 +8226,7 @@ window.CERO_VAGOS = {
    "url": "https://www.laborum.pe/job/wellco-peruana-sa/mecanico-de-mantenimiento-o-tecnico-de-mantenimiento/6b0a607d7b7786f235c06a57"
   },
   {
-   "id": 191,
+   "id": 194,
    "puesto": "UPN Ate: Asesor(a) Comercial Admisiones",
    "empresa": "Laureate",
    "cat": "Ventas",
@@ -8104,9 +8236,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Laborum",
-   "dias": 24,
+   "dias": 25,
    "vence": "2026-12-28",
-   "restan": 6,
+   "restan": 5,
    "score": 97,
    "resumen": "En UPN contribuimos a la transformación del Perú a través de una educación inclusiva, accesible y de calidad que transforma vidas.",
    "funciones": [
@@ -8142,7 +8274,7 @@ window.CERO_VAGOS = {
    "url": "https://www.laborum.pe/job/laureate/upn-ate-asesor-a-comercial-admisiones-call-center-fijo-s/6b0a3ca57b7786f235c00a3f"
   },
   {
-   "id": 192,
+   "id": 195,
    "puesto": "Almacenero Salaverry por Campaña",
    "empresa": "ADN RETAIL S.A.C.",
    "cat": "Logística",
@@ -8152,9 +8284,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 24,
+   "dias": 25,
    "vence": "2027-02-26",
-   "restan": 66,
+   "restan": 65,
    "score": 95,
    "resumen": "Mantener el almacén continuamente ordenado para una venta mas eficaz.",
    "funciones": [
@@ -8182,7 +8314,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/almacenero-salaverry-por-campana-adn-retail-s.a.c.-1118681670.html"
   },
   {
-   "id": 193,
+   "id": 196,
    "puesto": "Practicante profesional de SSOM A",
    "empresa": "ACADEMIA VONEX",
    "cat": "Prácticas",
@@ -8192,9 +8324,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Laborum",
-   "dias": 24,
+   "dias": 25,
    "vence": "2026-12-28",
-   "restan": 6,
+   "restan": 5,
    "score": 95,
    "resumen": "RESUMEN: ¿Te interesa la Seguridad, Salud en el Trabajo y Medio Ambiente y quieres desarrollar experiencia participando en actividades reales de prevención y gestión?",
    "funciones": [
@@ -8231,7 +8363,7 @@ window.CERO_VAGOS = {
    "url": "https://www.laborum.pe/job/academia-vonex/practicante-profesional-de-ssom-a/6b0a672e7b7786f235c07b51"
   },
   {
-   "id": 194,
+   "id": 197,
    "puesto": "Auxiliar de almacén",
    "empresa": "'VARTINI PACKING' S.A.C",
    "cat": "Logística",
@@ -8241,9 +8373,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Laborum",
-   "dias": 24,
+   "dias": 25,
    "vence": "2026-12-28",
-   "restan": 6,
+   "restan": 5,
    "score": 94,
    "resumen": "Recepcionar la mercadería de manera oportuna y conforme a los estándares de la empresa.",
    "funciones": [
@@ -8280,7 +8412,7 @@ window.CERO_VAGOS = {
    "url": "https://www.laborum.pe/job/vartini-packing-s-a-c/auxiliar-de-almacen/6b0a2c5c7b7786f235bfda4a"
   },
   {
-   "id": 195,
+   "id": 198,
    "puesto": "Operario de Apoyo en Fabricación",
    "empresa": "CYL",
    "cat": "Ingeniería",
@@ -8290,9 +8422,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 24,
+   "dias": 25,
    "vence": "2027-01-27",
-   "restan": 36,
+   "restan": 35,
    "score": 92,
    "resumen": "¡TRABAJA Y DESARROLLA NUEVAS HABILIDADES EN EL SECTOR AUTOMOTRIZ!",
    "funciones": [
@@ -8323,7 +8455,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/operario-de-apoyo-en-fabricacion-|-con-o-sin-experiencia-|-ate-cyl-1118681712.html"
   },
   {
-   "id": 196,
+   "id": 199,
    "puesto": "Analista Contable Junior",
    "empresa": "CASALINDA",
    "cat": "Contabilidad",
@@ -8333,9 +8465,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 24,
+   "dias": 25,
    "vence": "2027-02-26",
-   "restan": 66,
+   "restan": 65,
    "score": 90,
    "resumen": "Contamos con diversas tiendas a nivel nacional y un equipo comprometido con la excelencia, la innovación y el crecimiento constante, contribuyendo al bienestar de los hogares peruanos.",
    "funciones": [
@@ -8370,7 +8502,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/analista-contable-junior-urgente-casalinda-1118484997.html"
   },
   {
-   "id": 197,
+   "id": 200,
    "puesto": "Asesor de Ventas Part Time",
    "empresa": "GRUPO CK2",
    "cat": "Ventas",
@@ -8380,9 +8512,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 24,
+   "dias": 25,
    "vence": "2027-01-27",
-   "restan": 36,
+   "restan": 35,
    "score": 84,
    "resumen": "En Grupo CK2, buscamos un talento como el tuyo !",
    "funciones": [
@@ -8412,7 +8544,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/-elige-tu-horario-asesor-de-ventas-part-time-grupo-ck2-1118681858.html"
   },
   {
-   "id": 198,
+   "id": 201,
    "puesto": "Tecnico en Mantenimiento",
    "empresa": "GELAFRUT S.A.C.",
    "cat": "Ingeniería",
@@ -8422,9 +8554,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Laborum",
-   "dias": 25,
+   "dias": 26,
    "vence": "2026-12-27",
-   "restan": 5,
+   "restan": 4,
    "score": 100,
    "resumen": "RESUMEN: Importante empresa de Producción de Alimentos, se encuentra en la búsqueda de un profesional para cubrir la posición de un TECNICO EN MANTENIMIENDO ELECTRICISTA Y MECANICO para planta industrial.",
    "funciones": [
@@ -8456,7 +8588,7 @@ window.CERO_VAGOS = {
    "url": "https://www.laborum.pe/job/gelafrut-s-a-c/tecnico-en-mantenimiento/6b08f2727b7786f235bf036f"
   },
   {
-   "id": 199,
+   "id": 202,
    "puesto": "Auxiliar de calidad en rubro de calzado industrial",
    "empresa": "Wellco Peruana SA",
    "cat": "Ingeniería",
@@ -8466,9 +8598,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Laborum",
-   "dias": 25,
+   "dias": 26,
    "vence": "2026-12-27",
-   "restan": 5,
+   "restan": 4,
    "score": 97,
    "resumen": "Verificar que las materias primas, los productos en proceso y los productos terminados cumplan con las especificaciones y estándares de calidad establecidos.",
    "funciones": [
@@ -8504,7 +8636,7 @@ window.CERO_VAGOS = {
    "url": "https://www.laborum.pe/job/wellco-peruana-sa/auxiliar-de-calidad-en-rubro-de-calzado-industrial-calidad/6b08f7257b7786f235bf10fb"
   },
   {
-   "id": 200,
+   "id": 203,
    "puesto": "Administrador de Tienda",
    "empresa": "PIEERS",
    "cat": "Ventas",
@@ -8514,9 +8646,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Laborum",
-   "dias": 25,
+   "dias": 26,
    "vence": "2026-12-27",
-   "restan": 5,
+   "restan": 4,
    "score": 97,
    "resumen": "RESUMEN: Actualmente nos encontramos en búsqueda de: ENCARGADO DE TIENDA - TIENDA CHOSICA",
    "funciones": [
@@ -8546,7 +8678,7 @@ window.CERO_VAGOS = {
    "url": "https://www.laborum.pe/job/pieers/administrador-de-tienda-chosica-retail/6b08c8c27b7786f235be8d15"
   },
   {
-   "id": 201,
+   "id": 204,
    "puesto": "Analista de Marketing Digital",
    "empresa": "BUMERAN SELECTA",
    "cat": "Marketing",
@@ -8556,9 +8688,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 25,
+   "dias": 26,
    "vence": "2027-02-25",
-   "restan": 65,
+   "restan": 64,
    "score": 95,
    "resumen": "Crear, grabar y editar videos de productos para campañas publicitarias y redes sociales.",
    "funciones": [
@@ -8591,7 +8723,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/analista-de-marketing-digital-bumeran-selecta-1118681572.html"
   },
   {
-   "id": 202,
+   "id": 205,
    "puesto": "Ayudante de producción Ingreso Directo a Planilla",
    "empresa": "Corporación de Industrias Plásticas S. A.",
    "cat": "Ingeniería",
@@ -8601,9 +8733,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Laborum",
-   "dias": 25,
+   "dias": 26,
    "vence": "2026-12-27",
-   "restan": 5,
+   "restan": 4,
    "score": 94,
    "resumen": "RESUMEN: ¡ÚNETE A NUESTRO EQUIPO Y CRECE CON NOSOTROS!",
    "funciones": [
@@ -8636,7 +8768,7 @@ window.CERO_VAGOS = {
    "url": "https://www.laborum.pe/job/corporacion-de-industrias-plasticas-s-a/ayudante-de-produccion-ingreso-directo-a-planilla-ate-con-o/6b08e5d37b7786f235bee314"
   },
   {
-   "id": 203,
+   "id": 206,
    "puesto": "Atención al cliente",
    "empresa": "PLANET GAME S.A.C.",
    "cat": "Otros",
@@ -8646,9 +8778,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Laborum",
-   "dias": 25,
+   "dias": 26,
    "vence": "2026-12-27",
-   "restan": 5,
+   "restan": 4,
    "score": 94,
    "resumen": "RESUMEN: ¡ÚNETE AL EQUIPO DE PLANET GAME S.A.C.!",
    "funciones": [
@@ -8674,7 +8806,7 @@ window.CERO_VAGOS = {
    "url": "https://www.laborum.pe/job/planet-game-s-a-c/multifuncional-sala-tragamonedas-full-time-san-miguel/6b08e1af7b7786f235bed641"
   },
   {
-   "id": 204,
+   "id": 207,
    "puesto": "Operador de Excavadora",
    "empresa": "Confidencial",
    "cat": "Ingeniería",
@@ -8684,9 +8816,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Arequipa",
    "fuente": "Bumeran",
-   "dias": 25,
+   "dias": 26,
    "vence": "2027-03-27",
-   "restan": 95,
+   "restan": 94,
    "score": 93,
    "resumen": "Corporativo Lomas es una destacada empresa minera peruana dedicada al procesamiento de minerales. Operamos a nivel nacional con plantas estratégicamente ubicadas en Piura, Arequipa, Trujillo y Nazca.",
    "funciones": [
@@ -8714,7 +8846,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/operador-de-excavadora-piura-1118681461.html"
   },
   {
-   "id": 205,
+   "id": 208,
    "puesto": "Ejecutivo",
    "empresa": "Aromaker SAC",
    "cat": "Ventas",
@@ -8724,9 +8856,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 25,
+   "dias": 26,
    "vence": "2027-02-25",
-   "restan": 65,
+   "restan": 64,
    "score": 92,
    "resumen": "Aromaker Perú ofrece soluciones de aromatización, higiene profesional y limpieza para hoteles, restaurantes, oficinas y empresas. Llegamos al Perú en 2026 con marcas como Sani Air, Clean Maker y Scent Maker y estamos en pleno crecimiento.",
    "funciones": [
@@ -8758,7 +8890,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/ejecutivo-a-comercial-y-coordinacion-de-pedidos-aromaker-sac-1118681468.html"
   },
   {
-   "id": 206,
+   "id": 209,
    "puesto": "Chofer de Furgón A2B",
    "empresa": "Multimoldes S.A.C.",
    "cat": "Ingeniería",
@@ -8768,9 +8900,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Laborum",
-   "dias": 25,
+   "dias": 26,
    "vence": "2026-12-27",
-   "restan": 5,
+   "restan": 4,
    "score": 92,
    "resumen": "Empresa peruana líder en la fabricación de envases de papel se encuentra en la búsqueda de un:",
    "funciones": [
@@ -8797,7 +8929,7 @@ window.CERO_VAGOS = {
    "url": "https://www.laborum.pe/job/multimoldes-s-a-c/chofer-de-furgon-a2b-con-exp-en-plantas-industriales/6b08f1117b7786f235bf0063"
   },
   {
-   "id": 207,
+   "id": 210,
    "puesto": "Técnico Todista",
    "empresa": "ACADEMIA VONEX",
    "cat": "Ingeniería",
@@ -8807,9 +8939,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Laborum",
-   "dias": 25,
+   "dias": 26,
    "vence": "2026-12-27",
-   "restan": 5,
+   "restan": 4,
    "score": 91,
    "resumen": "RESUMEN: ¡BUSCAMOS TÉCNICO TODISTA DE MANTENIMIENTO!",
    "funciones": [
@@ -8837,7 +8969,7 @@ window.CERO_VAGOS = {
    "url": "https://www.laborum.pe/job/academia-vonex/tecnico-todista-multifuncional/6b08e0737b7786f235bed363"
   },
   {
-   "id": 208,
+   "id": 211,
    "puesto": "Auxiliar Legal Junior",
    "empresa": "Grupo inmobiliario Robles",
    "cat": "Legal",
@@ -8847,9 +8979,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Laborum",
-   "dias": 25,
+   "dias": 26,
    "vence": "2026-12-27",
-   "restan": 5,
+   "restan": 4,
    "score": 89,
    "resumen": "RESUMEN: En Grupo Robles nos encontramos en búsqueda de un(a) AUXILIAR LEGAL para formar parte de nuestro equipo y brindar soporte en la gestión y revisión de documentación legal relacionada con nuestras operaciones inmobiliarias.",
    "funciones": [
@@ -8881,7 +9013,7 @@ window.CERO_VAGOS = {
    "url": "https://www.laborum.pe/job/grupo-inmobiliario-robles/auxiliar-legal-junior-rubro-inmobiliario-presencial-san/6b08c8517b7786f235be8b8a"
   },
   {
-   "id": 209,
+   "id": 212,
    "puesto": "Ayudante de Distribución Ate",
    "empresa": "TRBA SAC",
    "cat": "Logística",
@@ -8891,9 +9023,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Laborum",
-   "dias": 25,
+   "dias": 26,
    "vence": "2026-12-27",
-   "restan": 5,
+   "restan": 4,
    "score": 86,
    "resumen": "RESUMEN: ¡ÚNETE A UNA GRAN FAMILIA LOGÍSTICA - DECAPOLIS!",
    "funciones": [
@@ -8919,7 +9051,7 @@ window.CERO_VAGOS = {
    "url": "https://www.laborum.pe/job/trba-sac/ayudante-de-distribucion-ate-gana-mas-de-1800-planilla/6b08e3d47b7786f235bedd30"
   },
   {
-   "id": 210,
+   "id": 213,
    "puesto": "UPN Ate: Asesor(a) educativo (a) Comercial",
    "empresa": "Laureate",
    "cat": "Ventas",
@@ -8929,9 +9061,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Laborum",
-   "dias": 26,
+   "dias": 27,
    "vence": "2026-12-26",
-   "restan": 4,
+   "restan": 3,
    "score": 97,
    "resumen": "En UPN contribuimos a la transformación del Perú a través de una educación inclusiva, accesible y de calidad que transforma vidas.",
    "funciones": [
@@ -8967,7 +9099,7 @@ window.CERO_VAGOS = {
    "url": "https://www.laborum.pe/job/laureate/upn-ate-asesor-a-educativo-a-comercial-call-center-fijo-s/6b077eed7b7786f235bcf99a"
   },
   {
-   "id": 211,
+   "id": 214,
    "puesto": "Practicante contable",
    "empresa": "Confidencial",
    "cat": "Prácticas",
@@ -8977,9 +9109,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 26,
+   "dias": 27,
    "vence": "2027-02-24",
-   "restan": 64,
+   "restan": 63,
    "score": 93,
    "resumen": "Apoyo en la elaboración de conciliaciones bancarias.",
    "funciones": [
@@ -9008,7 +9140,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/practicante-contable-1118680010.html"
   },
   {
-   "id": 212,
+   "id": 215,
    "puesto": "Operario de Producción para Turno Nocturno",
    "empresa": "Confidencial",
    "cat": "Ingeniería",
@@ -9018,9 +9150,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 26,
+   "dias": 27,
    "vence": "2027-02-24",
-   "restan": 64,
+   "restan": 63,
    "score": 87,
    "resumen": "Apoyo en el empaquetado, paletizado y encaje del producto terminado.",
    "funciones": [
@@ -9055,7 +9187,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/operario-de-produccion-para-turno-nocturno-1118679982.html"
   },
   {
-   "id": 213,
+   "id": 216,
    "puesto": "Asistente de Planning",
    "empresa": "Confidencial",
    "cat": "Ingeniería",
@@ -9065,9 +9197,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 26,
+   "dias": 27,
    "vence": "2027-02-24",
-   "restan": 64,
+   "restan": 63,
    "score": 87,
    "resumen": "Importante empresa busca un(a) Asistente de Planning para laborar en el Callao.",
    "funciones": [
@@ -9093,7 +9225,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/asistente-de-planning-1118680092.html"
   },
   {
-   "id": 214,
+   "id": 217,
    "puesto": "Representante de las marcas",
    "empresa": "Confidencial",
    "cat": "Ventas",
@@ -9103,9 +9235,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 26,
+   "dias": 27,
    "vence": "2027-02-24",
-   "restan": 64,
+   "restan": 63,
    "score": 86,
    "resumen": "importante empresa representante de las marcas TOMMY HILFIGER Y CALVIN KLEIN buscamos vendedores para nuestra CAMPAÑA NAVIDEÑA 2026 para tiendas boutique y tiendas por departamento.",
    "funciones": [
@@ -9133,7 +9265,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/vendedores-campana-navidena-2026-1118680080.html"
   },
   {
-   "id": 215,
+   "id": 218,
    "puesto": "Analista de Planning",
    "empresa": "Confidencial",
    "cat": "Ingeniería",
@@ -9143,9 +9275,9 @@ window.CERO_VAGOS = {
    "modalidad": "Remoto",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 26,
+   "dias": 27,
    "vence": "2027-02-24",
-   "restan": 64,
+   "restan": 63,
    "score": 85,
    "resumen": "Importante empresa se encuenta en vúsqueda de un(a) Analista de Mejora Continua.",
    "funciones": [
@@ -9173,7 +9305,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/analista-de-planning-1118680071.html"
   },
   {
-   "id": 216,
+   "id": 219,
    "puesto": "Tecnico en Mantenimiendo Electricista y Mecanico",
    "empresa": "Confidencial",
    "cat": "Ingeniería",
@@ -9183,9 +9315,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 27,
+   "dias": 28,
    "vence": "2027-02-23",
-   "restan": 63,
+   "restan": 62,
    "score": 98,
    "resumen": "Importante empresa de Producción de Alimentos, se encuentra en la búsqueda de un profesional para cubrir la posición de un TECNICO EN MANTENIMIENDO ELECTRICISTA Y MECANICO para planta industrial.",
    "funciones": [
@@ -9217,7 +9349,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/tecnico-en-mantenimiendo-electricista-y-mecanico-1118678379.html"
   },
   {
-   "id": 217,
+   "id": 220,
    "puesto": "Asistente Legal Junior",
    "empresa": "NTT DATA",
    "cat": "Legal",
@@ -9227,9 +9359,9 @@ window.CERO_VAGOS = {
    "modalidad": "Remoto",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 27,
+   "dias": 28,
    "vence": "2027-02-23",
-   "restan": 63,
+   "restan": 62,
    "score": 97,
    "resumen": "En NTT DATA , empresa líder en servicios de tecnología y consultoría, nos encontramos en la búsqueda de un Asistente Legal Junior para formar parte de un importante proyecto del sector bancario.",
    "funciones": [
@@ -9263,7 +9395,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/asistente-legal-junior--sector-bancario-ntt-data-1118678292.html"
   },
   {
-   "id": 218,
+   "id": 221,
    "puesto": "Asistente Legal de Operaciones Bancarias",
    "empresa": "NTT DATA",
    "cat": "Legal",
@@ -9273,9 +9405,9 @@ window.CERO_VAGOS = {
    "modalidad": "Remoto",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 27,
+   "dias": 28,
    "vence": "2027-02-23",
-   "restan": 63,
+   "restan": 62,
    "score": 97,
    "resumen": "En NTT DATA , empresa líder en servicios de tecnología y consultoría, nos encontramos en la búsqueda de un Asistente Legal de Operaciones Bancarias para formar parte de un importante proyecto del sector bancario.",
    "funciones": [
@@ -9309,7 +9441,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/asistente-legal-de-operaciones-bancarias-ntt-data-1118678312.html"
   },
   {
-   "id": 219,
+   "id": 222,
    "puesto": "Coordinador de Propuestas",
    "empresa": "ALSUD",
    "cat": "Ingeniería",
@@ -9319,9 +9451,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 27,
+   "dias": 28,
    "vence": "2027-02-23",
-   "restan": 63,
+   "restan": 62,
    "score": 97,
    "resumen": "Buscamos un profesional con sólida experiencia en licitaciones, costos y presupuestos de proyectos industriales, con capacidad para articular diferentes áreas y garantizar propuestas técnica y económicamente consistentes.",
    "funciones": [
@@ -9364,7 +9496,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/coordinador-de-propuestas-construccion-industrial-alsud-1118678419.html"
   },
   {
-   "id": 220,
+   "id": 223,
    "puesto": "Asistente de Operaciones Bancarias",
    "empresa": "NTT DATA",
    "cat": "Tecnología",
@@ -9374,9 +9506,9 @@ window.CERO_VAGOS = {
    "modalidad": "Remoto",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 27,
+   "dias": 28,
    "vence": "2027-02-23",
-   "restan": 63,
+   "restan": 62,
    "score": 97,
    "resumen": "En NTT DATA , empresa líder en servicios de tecnología y consultoría, nos encontramos en la búsqueda de Asistentes de Operaciones Bancarias para formar parte de un importante proyecto del sector financiero.",
    "funciones": [
@@ -9409,7 +9541,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/asistente-de-operaciones-bancarias-ntt-data-1118678305.html"
   },
   {
-   "id": 221,
+   "id": 224,
    "puesto": "Agente de Seguridad Armada",
    "empresa": "SECURITY AND GENERAL SERVICE S.A.C",
    "cat": "Otros",
@@ -9419,9 +9551,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 27,
+   "dias": 28,
    "vence": "2027-01-24",
-   "restan": 33,
+   "restan": 32,
    "score": 93,
    "resumen": "Garantizar la seguridad y protección de las instalaciones y el personal asignado.",
    "funciones": [
@@ -9445,7 +9577,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/agente-de-seguridad-armada-security-and-general-service-s.a.c-1118678302.html"
   },
   {
-   "id": 222,
+   "id": 225,
    "puesto": "Diseñador Gráfico Rubro Casino",
    "empresa": "GLADCON",
    "cat": "Marketing",
@@ -9455,9 +9587,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Laborum",
-   "dias": 27,
+   "dias": 28,
    "vence": "2026-12-25",
-   "restan": 3,
+   "restan": 2,
    "score": 92,
    "resumen": "Diseñar y desarrollar conceptos visuales para campañas comerciales, garantizando una comunicación atractiva y efectiva en medios digitales y físicos, alineada a los objetivos del negocio.",
    "funciones": [
@@ -9492,7 +9624,7 @@ window.CERO_VAGOS = {
    "url": "https://www.laborum.pe/job/gladcon/se-solicita-disenador-grafico-rubro-casino-sede-santiago-de/6b0683a07b7786f235bc4ed8"
   },
   {
-   "id": 223,
+   "id": 226,
    "puesto": "Practicante Técnico de Mantenimiento (Electromecánico, Mecatrónico, Electricidad)",
    "empresa": "Klar",
    "cat": "Prácticas",
@@ -9502,9 +9634,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Laborum",
-   "dias": 27,
+   "dias": 28,
    "vence": "2026-12-25",
-   "restan": 3,
+   "restan": 2,
    "score": 89,
    "resumen": "Realizar inspecciones rutinarias a la maquinaria de planta para identificar necesidades de mantenimiento junto a un equipo de mantenimiento.",
    "funciones": [
@@ -9529,7 +9661,7 @@ window.CERO_VAGOS = {
    "url": "https://www.laborum.pe/job/klar/practicante-tecnico-de-mantenimiento-electromecanico/6b0632057b7786f235bb6309"
   },
   {
-   "id": 224,
+   "id": 227,
    "puesto": "Practicante Profesional de Data Analytics",
    "empresa": "ACADEMIA VONEX",
    "cat": "Prácticas",
@@ -9539,9 +9671,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Laborum",
-   "dias": 27,
+   "dias": 28,
    "vence": "2026-12-25",
-   "restan": 3,
+   "restan": 2,
    "score": 86,
    "resumen": "RESUMEN: Puesto: Practicante Profesional de Data Analytics",
    "funciones": [
@@ -9569,7 +9701,7 @@ window.CERO_VAGOS = {
    "url": "https://www.laborum.pe/job/academia-vonex/practicante-profesional-de-data-analytics/6b063d0c7b7786f235bb8a84"
   },
   {
-   "id": 225,
+   "id": 228,
    "puesto": "Practicante profesional de Soporte Técnico",
    "empresa": "UNIVERSIDAD AUTONOMA DEL PERU S.A.C.",
    "cat": "Prácticas",
@@ -9579,9 +9711,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Laborum",
-   "dias": 27,
+   "dias": 28,
    "vence": "2026-12-25",
-   "restan": 3,
+   "restan": 2,
    "score": 81,
    "resumen": "Apoyo en el mantenimiento de equipos informáticos.",
    "funciones": [
@@ -9606,7 +9738,7 @@ window.CERO_VAGOS = {
    "url": "https://www.laborum.pe/job/universidad-autonoma-del-peru-s-a-c/practicante-profesional-de-soporte-tecnico-villa-el-salvador/6b0657757b7786f235bbe680"
   },
   {
-   "id": 226,
+   "id": 229,
    "puesto": "Técnica",
    "empresa": "Diego Lopez",
    "cat": "Ingeniería",
@@ -9616,9 +9748,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 28,
+   "dias": 29,
    "vence": "2027-01-23",
-   "restan": 32,
+   "restan": 31,
    "score": 98,
    "resumen": "Operar y mantener tornos, fresadoras, taladros y equipos de soldadura.",
    "funciones": [
@@ -9650,7 +9782,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/tornero-diego-lopez-1118672407.html"
   },
   {
-   "id": 227,
+   "id": 230,
    "puesto": "Auxiliar de admisión",
    "empresa": "ManpowerGroup Perú",
    "cat": "Ingeniería",
@@ -9660,9 +9792,9 @@ window.CERO_VAGOS = {
    "modalidad": "Remoto",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 28,
+   "dias": 29,
    "vence": "2027-02-22",
-   "restan": 62,
+   "restan": 61,
    "score": 97,
    "resumen": "En Manpower Perú buscamos al mejor talento para asumir un nuevo reto laboral como Auxiliar de admisión y Verificación de Liquidaciones y Facturación ¡La oportunidad de tener un futuro mejor, está aquí!",
    "funciones": [
@@ -9698,7 +9830,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/estamos-contratando-auxiliar-de-admision-sector-salud-san-isidro-manpowergroup-peru-1118674840.html"
   },
   {
-   "id": 228,
+   "id": 231,
    "puesto": "Operario",
    "empresa": "AGROEMPAQUES",
    "cat": "Ingeniería",
@@ -9708,9 +9840,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Callao",
    "fuente": "Bumeran",
-   "dias": 28,
+   "dias": 29,
    "vence": "2027-02-22",
-   "restan": 62,
+   "restan": 61,
    "score": 97,
    "resumen": "Validación de POES: Supervisar y verificar el cumplimiento estricto de los Procedimientos Operativos Estándar de Sanitación (POES / SSOP) antes, durante y después del proceso productivo.",
    "funciones": [
@@ -9741,7 +9873,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/inspector-de-sanidad-y-limpieza-agroempaques-1118671675.html"
   },
   {
-   "id": 229,
+   "id": 232,
    "puesto": "Técnica",
    "empresa": "Alicer Perú",
    "cat": "Ingeniería",
@@ -9751,9 +9883,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 28,
+   "dias": 29,
    "vence": "2027-01-23",
-   "restan": 32,
+   "restan": 31,
    "score": 97,
    "resumen": ", Organismo Evaluador de la Conformidad (OEC) acreditado por INACAL, nos encontramos en la búsqueda del mejor talento para la posición de Inspector de Calidad, orientado al sector alimentario, que cumpla con lo siguiente:",
    "funciones": [
@@ -9786,7 +9918,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/inspector-de-calidad-alicer-peru-1118671839.html"
   },
   {
-   "id": 230,
+   "id": 233,
    "puesto": "Técnico de Mantenimiento Eléctrico y Mecatrónico",
    "empresa": "POLYROOF S.A.C.",
    "cat": "Ingeniería",
@@ -9796,9 +9928,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 28,
+   "dias": 29,
    "vence": "2027-01-23",
-   "restan": 32,
+   "restan": 31,
    "score": 97,
    "resumen": "Somos la primera y única empresa peruana especializada en materiales plásticos de ingeniería para la construcción, con presencia en más de 1 6 países. Hoy buscamos sumar talento joven a nuestro equipo para la posición de:",
    "funciones": [
@@ -9832,7 +9964,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/tecnico-de-mantenimiento-electrico-y-mecatronico-polyroof-s.a.c.-1118671941.html"
   },
   {
-   "id": 231,
+   "id": 234,
    "puesto": "Ejecutiva Comercial",
    "empresa": "Centro de Diagnóstico por Imágenes Dr. Bereche",
    "cat": "Ventas",
@@ -9842,9 +9974,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 28,
+   "dias": 29,
    "vence": "2027-01-23",
-   "restan": 32,
+   "restan": 31,
    "score": 95,
    "resumen": "Identificar y captar nuevos clientes y aliados estratégicos (médicos, consultorios, clínicas y centros de salud).",
    "funciones": [
@@ -9878,7 +10010,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/ejecutiva-comercial--sector-salud-centro-de-diagnostico-por-imagenes-dr.-bereche-1118672065.html"
   },
   {
-   "id": 232,
+   "id": 235,
    "puesto": "Técnico Electricista de Campo",
    "empresa": "MACRO PORTATIL S.A.C.",
    "cat": "Contabilidad",
@@ -9888,9 +10020,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 28,
+   "dias": 29,
    "vence": "2027-01-23",
-   "restan": 32,
+   "restan": 31,
    "score": 93,
    "resumen": "Empresa de ingeniería eléctrica requiere TÉCNICOS ELECTRICISTAS para el trabajo de campo de una auditoría energética en una unidad minera subterránea de altura (más de 4, 5 0 0 m s. n. m.).",
    "funciones": [
@@ -9915,7 +10047,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/tecnico-electricista-de-campo-auditoria-energetica-en-mineria-macro-portatil-s.a.c.-1118672117.html"
   },
   {
-   "id": 233,
+   "id": 236,
    "puesto": "Personal de Atención al Cliente",
    "empresa": "Pastelería El Universo E.I.R.L.",
    "cat": "Atención al Cliente",
@@ -9925,9 +10057,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 28,
+   "dias": 29,
    "vence": "2027-01-23",
-   "restan": 32,
+   "restan": 31,
    "score": 92,
    "resumen": "En Pastelería Cosmos nos encontramos en la búsqueda del mejor talento para incorporarse a nuestro equipo en el puesto de Atención al Cliente en nuestra Sede Cosmos Tolomeo .",
    "funciones": [
@@ -9953,7 +10085,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/personal-de-atencion-al-cliente-pasteleria-el-universo-e.i.r.l.-1118672159.html"
   },
   {
-   "id": 234,
+   "id": 237,
    "puesto": "Atención al cliente Con",
    "empresa": "Padec SAC",
    "cat": "Atención al Cliente",
@@ -9963,9 +10095,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 28,
+   "dias": 29,
    "vence": "2027-01-23",
-   "restan": 32,
+   "restan": 31,
    "score": 92,
    "resumen": "En PADEC nos encontramos en la búsqueda de colaboradores para ocupar el cargo de: Promotor(a)",
    "funciones": [
@@ -9993,7 +10125,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/atencion-al-cliente-con-sin-experiencia-full-time-mall-del-sur-padec-sac-1118672459.html"
   },
   {
-   "id": 235,
+   "id": 238,
    "puesto": "Técnico Electricista Egresado",
    "empresa": "INVESUX",
    "cat": "Ingeniería",
@@ -10003,9 +10135,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 28,
+   "dias": 29,
    "vence": "2027-01-23",
-   "restan": 32,
+   "restan": 31,
    "score": 90,
    "resumen": ", buscamos integrar al área de Proyectos a un TÉCNICO ELECTRICISTA EGRESADO con ganas de aprender y desarrollarse profesionalmente.",
    "funciones": [
@@ -10027,7 +10159,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/tecnico-electricista-egresado-con-o-sin-experiencia-invesux-1118671732.html"
   },
   {
-   "id": 236,
+   "id": 239,
    "puesto": "Atención al cliente",
    "empresa": "Los Jardines Perú",
    "cat": "Ventas",
@@ -10037,9 +10169,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 28,
+   "dias": 29,
    "vence": "2027-01-23",
-   "restan": 32,
+   "restan": 31,
    "score": 90,
    "resumen": "Prospección : Enviar cotizaciones, Programar reuniones virtuales o visitas guiadas con clientes potenciales.",
    "funciones": [
@@ -10070,7 +10202,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/asistente-comercial-part-o-full-time-bodas-y-eventos-los-jardines-peru-1118672292.html"
   },
   {
-   "id": 237,
+   "id": 240,
    "puesto": "Practicante Comercial",
    "empresa": "BRECAPA CORPORATION",
    "cat": "Prácticas",
@@ -10080,9 +10212,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 28,
+   "dias": 29,
    "vence": "2027-01-23",
-   "restan": 32,
+   "restan": 31,
    "score": 89,
    "resumen": "En CALH SALUD estamos creciendo y queremos que formes parte de nuestro equipo. Buscamos personas dinámicas, proactivas y con muchas ganas de aprender y desarrollarse en el área comercial.",
    "funciones": [
@@ -10119,7 +10251,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/practicante-comercial-brecapa-corporation-1118672041.html"
   },
   {
-   "id": 238,
+   "id": 241,
    "puesto": "Abogado",
    "empresa": "Global Ceo Net Inmobiliaria",
    "cat": "Legal",
@@ -10129,9 +10261,9 @@ window.CERO_VAGOS = {
    "modalidad": "Remoto",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 28,
+   "dias": 29,
    "vence": "2027-01-23",
-   "restan": 32,
+   "restan": 31,
    "score": 89,
    "resumen": "Buscamos un(a) profesional del derecho apasionado(a) por el sector inmobiliario, con alta capacidad de resolución, orientación al detalle y ganas de sumarse a un equipo dinámico.",
    "funciones": [
@@ -10157,7 +10289,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/abogado-a-inmobiliario-global-ceo-net-inmobiliaria-1118672107.html"
   },
   {
-   "id": 239,
+   "id": 242,
    "puesto": "Operario de Limpieza",
    "empresa": "Grupo Hotelero Solec",
    "cat": "Otros",
@@ -10167,9 +10299,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 28,
+   "dias": 29,
    "vence": "2027-01-23",
-   "restan": 32,
+   "restan": 31,
    "score": 89,
    "resumen": "Limpiar, ordenar y acondicionar las habitaciones según los estándares del hotel.",
    "funciones": [
@@ -10194,7 +10326,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/operario-de-limpieza-housekeeping-grupo-hotelero-solec-1118672399.html"
   },
   {
-   "id": 240,
+   "id": 243,
    "puesto": "Vendedor de Campo",
    "empresa": "KZMALL",
    "cat": "Ventas",
@@ -10204,9 +10336,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 28,
+   "dias": 29,
    "vence": "2027-01-23",
-   "restan": 32,
+   "restan": 31,
    "score": 87,
    "resumen": "Realizar visitas presenciales a clientes mayoristas, talleres, tiendas de repuestos, flotas y distribuidores.",
    "funciones": [
@@ -10231,7 +10363,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/vendedor-de-campo-sector-automotriz-kzmall-1118672464.html"
   },
   {
-   "id": 241,
+   "id": 244,
    "puesto": "Ejecutivo(a) de Citas Telefónicas",
    "empresa": "TWC CONSULTING S.A.C",
    "cat": "Recursos Humanos",
@@ -10241,9 +10373,9 @@ window.CERO_VAGOS = {
    "modalidad": "Remoto",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 28,
+   "dias": 29,
    "vence": "2027-01-23",
-   "restan": 32,
+   "restan": 31,
    "score": 86,
    "resumen": "SEB – Contacto Inteligente busca nuevos talentos para integrarse a nuestro equipo como Ejecutivos(as) de Citas Telefónicas.",
    "funciones": [
@@ -10274,7 +10406,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/ejecutivoa-de-citas-telefonicas--remoto-twc-consulting-s.a.c-1118672275.html"
   },
   {
-   "id": 242,
+   "id": 245,
    "puesto": "Atención al cliente",
    "empresa": "Pastelería El Universo E.I.R.L.",
    "cat": "Ventas",
@@ -10284,9 +10416,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 28,
+   "dias": 29,
    "vence": "2027-01-23",
-   "restan": 32,
+   "restan": 31,
    "score": 84,
    "resumen": "Buscamos incorporar personal Multifuncional con una excelente actitud de servicio y proactividad para unirse a nuestro equipo. El candidato ideal deberá poseer habilidades para la atención al cliente, manejo de caja y tareas de despacho.",
    "funciones": [
@@ -10313,7 +10445,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/personal-multifuncional-pasteleria-el-universo-e.i.r.l.-1118672168.html"
   },
   {
-   "id": 243,
+   "id": 246,
    "puesto": "Coordinador de Compensaciones y Desempeño",
    "empresa": "Well Consulting Services",
    "cat": "Otros",
@@ -10323,9 +10455,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 29,
+   "dias": 30,
    "vence": "2027-02-21",
-   "restan": 61,
+   "restan": 60,
    "score": 95,
    "resumen": "Liderar la gestión integral de los procesos de Compensaciones y Gestión del Desempeño .",
    "funciones": [
@@ -10358,7 +10490,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/coordinador-de-compensaciones-y-desempeno-|-san-isidro-well-consulting-services-1118674760.html"
   },
   {
-   "id": 244,
+   "id": 247,
    "puesto": "Gestor de Desarrollo Comercial",
    "empresa": "EMPLEA",
    "cat": "Ventas",
@@ -10368,9 +10500,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 29,
+   "dias": 30,
    "vence": "2027-02-21",
-   "restan": 61,
+   "restan": 60,
    "score": 84,
    "resumen": "Cumplir con las cuotas mensuales de venta asignadas para el canal tradicional.",
    "funciones": [
@@ -10394,7 +10526,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/gestor-de-desarrollo-comercial--canal-tradicional-consumo-masivo-emplea-1118674836.html"
   },
   {
-   "id": 245,
+   "id": 248,
    "puesto": "Ingeniero(a) Geotécnico",
    "empresa": "ManpowerGroup Perú",
    "cat": "Ingeniería",
@@ -10404,9 +10536,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 30,
+   "dias": 31,
    "vence": "2027-02-20",
-   "restan": 60,
+   "restan": 59,
    "score": 98,
    "resumen": "En Manpower Perú buscamos al mejor talento para asumir el reto como Ingeniero(a) Geotécnico, en el rubro de minero en la ciudad de Lima. ¡La oportunidad de tener un futuro mejor, está aquí!",
    "funciones": [
@@ -10438,7 +10570,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/ingenieroa-geotecnico-experiencia-en-presas-de-relaves-proyecto-6-meses-lima-4888-manpowergroup-peru-1118672860.html"
   },
   {
-   "id": 246,
+   "id": 249,
    "puesto": "Asesor de Ventas de Diplomados UPC Ate",
    "empresa": "Laureate Perú",
    "cat": "Ventas",
@@ -10448,9 +10580,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 30,
+   "dias": 31,
    "vence": "2027-02-20",
-   "restan": 60,
+   "restan": 59,
    "score": 97,
    "resumen": "¡Únete a UPC! ❤️En UPC contribuimos a la transformación del Perú a través de una educación inclusiva, accesible y de calidad que transforma vidas.",
    "funciones": [
@@ -10486,7 +10618,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/asesor-de-ventas-de-diplomados-upc-ate-sueldo-fijo-s-1500-comisiones-hasta-s-4000-laureate-peru-1118672941.html"
   },
   {
-   "id": 247,
+   "id": 250,
    "puesto": "Grupo Intercorp: Asesor de Ventas",
    "empresa": "Sip",
    "cat": "Ventas",
@@ -10496,9 +10628,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Puno",
    "fuente": "Bumeran",
-   "dias": 30,
+   "dias": 31,
    "vence": "2027-02-20",
-   "restan": 60,
+   "restan": 59,
    "score": 92,
    "resumen": "Perfilar al cliente, despertar interés, brindar asesoría financiera, ofrecer y vender la combinación de productos establecidos por Sip, según la necesidad del cliente.",
    "funciones": [
@@ -10526,7 +10658,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/sip-grupo-intercorp-asesor-de-ventas-puno-tiempo-completo-sip-1118672821.html"
   },
   {
-   "id": 248,
+   "id": 251,
    "puesto": "Grupo Intercorp: Asesor de Ventas",
    "empresa": "Sip",
    "cat": "Ventas",
@@ -10536,9 +10668,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Arequipa",
    "fuente": "Bumeran",
-   "dias": 30,
+   "dias": 31,
    "vence": "2027-02-20",
-   "restan": 60,
+   "restan": 59,
    "score": 92,
    "resumen": "Perfilar al cliente, despertar interés, brindar asesoría financiera, ofrecer y vender la combinación de productos establecidos por Sip, según la necesidad del cliente.",
    "funciones": [
@@ -10566,7 +10698,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/sip-grupo-intercorp-asesor-de-ventas-arequipa-tiempo-completo-sip-1118672828.html"
   },
   {
-   "id": 249,
+   "id": 252,
    "puesto": "Grupo Intercorp: Asesor de Ventas",
    "empresa": "Sip",
    "cat": "Ventas",
@@ -10576,9 +10708,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 30,
+   "dias": 31,
    "vence": "2027-02-20",
-   "restan": 60,
+   "restan": 59,
    "score": 92,
    "resumen": "Perfilar al cliente, despertar interés, brindar asesoría financiera, ofrecer y vender la combinación de productos establecidos por Sip, según la necesidad del cliente.",
    "funciones": [
@@ -10606,7 +10738,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/sip-grupo-intercorp-asesor-de-ventas-barranco-medio-tiempo-sip-1118672830.html"
   },
   {
-   "id": 250,
+   "id": 253,
    "puesto": "Trabaja en Atención al Cliente en Español para el Sector Aerolíneas",
    "empresa": "ADECCO PERU S.A.",
    "cat": "Atención al Cliente",
@@ -10616,9 +10748,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 30,
+   "dias": 31,
    "vence": "2027-02-20",
-   "restan": 60,
+   "restan": 59,
    "score": 90,
    "resumen": "¿Tienes experiencia en atención al cliente y te gustaría formar parte de una operación del sector aerolíneas? ¡Esta oportunidad es para ti!",
    "funciones": [
@@ -10643,7 +10775,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/trabaja-en-atencion-al-cliente-en-espanol-para-el-sector-aerolineas-adecco-peru-s.a.-1118672769.html"
   },
   {
-   "id": 251,
+   "id": 254,
    "puesto": "UPC: Ejecutivo de ventas call center CURSOS CORTOS",
    "empresa": "Laureate Perú",
    "cat": "Ventas",
@@ -10653,9 +10785,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 31,
+   "dias": 32,
    "vence": "2027-02-19",
-   "restan": 59,
+   "restan": 58,
    "score": 100,
    "resumen": "En #UPC creemos que la innovación nace del ser y pensar diferente, incorporando acciones que promuevan el cambio. ¡Contribuye con el equipo que lidera la transformación del país!",
    "funciones": [
@@ -10681,7 +10813,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/upc-ejecutivo-de-ventas-call-center-cursos-cortos-sede-chorrillos-laureate-peru-1118672375.html"
   },
   {
-   "id": 252,
+   "id": 255,
    "puesto": "Asistente Comercial",
    "empresa": "PRESTACLUB",
    "cat": "Ventas",
@@ -10691,9 +10823,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 31,
+   "dias": 32,
    "vence": "2027-02-19",
-   "restan": 59,
+   "restan": 58,
    "score": 95,
    "resumen": "La función principal del ASISTENTE COMERCIAL es la de apoyar en la gestión administrativa, comercial y coordinación con otras áreas.",
    "funciones": [
@@ -10725,7 +10857,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/asistente-comercial-oficina-vmt-prestaclub-1118672360.html"
   },
   {
-   "id": 253,
+   "id": 256,
    "puesto": "Analista de automatización e IA",
    "empresa": "CASALINDA",
    "cat": "Ventas",
@@ -10735,9 +10867,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 31,
+   "dias": 32,
    "vence": "2027-02-19",
-   "restan": 59,
+   "restan": 58,
    "score": 94,
    "resumen": "Identificar oportunidades de mejora y automatización en los procesos de las diferentes áreas de la empresa.",
    "funciones": [
@@ -10770,7 +10902,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/analista-de-automatizacion-e-ia-casalinda-1118672540.html"
   },
   {
-   "id": 254,
+   "id": 257,
    "puesto": "Cajero Reponedor",
    "empresa": "HUMAN TO BUSINESS S.A.C.",
    "cat": "Ventas",
@@ -10780,9 +10912,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 31,
+   "dias": 32,
    "vence": "2027-02-19",
-   "restan": 59,
+   "restan": 58,
    "score": 94,
    "resumen": "¡TRABAJA CON NOSOTROS EN ASIA! CAJERO REPONEDOR",
    "funciones": [
@@ -10812,7 +10944,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/cajero-reponedor-boulevard-asia-canete-s-.1500-400-bonos-human-to-business-s.a.c.-1118672709.html"
   },
   {
-   "id": 255,
+   "id": 258,
    "puesto": "Analista Contable",
    "empresa": "PRESTACLUB",
    "cat": "Contabilidad",
@@ -10822,9 +10954,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 31,
+   "dias": 32,
    "vence": "2027-02-19",
-   "restan": 59,
+   "restan": 58,
    "score": 94,
    "resumen": "Somos una empresa de servicios financieros, en busca del mejor talento para crecer con nosotros",
    "funciones": [
@@ -10855,7 +10987,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/analista-contable-prestaclub-1118672366.html"
   },
   {
-   "id": 256,
+   "id": 259,
    "puesto": "Call center",
    "empresa": "Laureate Perú",
    "cat": "Ventas",
@@ -10865,9 +10997,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 31,
+   "dias": 32,
    "vence": "2027-02-19",
-   "restan": 59,
+   "restan": 58,
    "score": 94,
    "resumen": "En UPN contribuimos a la transformación del Perú a través de una educación inclusiva, accesible y de calidad que transforma vidas .",
    "funciones": [
@@ -10901,7 +11033,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/upn-sjl-formador-capacitador-de-ventas-en-call-center-fijo-s-3-300-planilla-100-laureate-peru-1118672373.html"
   },
   {
-   "id": 257,
+   "id": 260,
    "puesto": "Ejecutivo de ventas, marketing y gestión comercial",
    "empresa": "THINK-E",
    "cat": "Ventas",
@@ -10911,9 +11043,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 31,
+   "dias": 32,
    "vence": "2027-02-19",
-   "restan": 59,
+   "restan": 58,
    "score": 93,
    "resumen": "🚀 En Think-e no buscamos líderes afuera. Los formamos desde adentro.",
    "funciones": [
@@ -10944,7 +11076,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/ejecutivo-de-ventas-marketing-y-gestion-comercial-think-e-1118672438.html"
   },
   {
-   "id": 258,
+   "id": 261,
    "puesto": "Cibertec: Asesor de admisión counter",
    "empresa": "Laureate Perú",
    "cat": "Ventas",
@@ -10954,9 +11086,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 31,
+   "dias": 32,
    "vence": "2027-02-19",
-   "restan": 59,
+   "restan": 58,
    "score": 92,
    "resumen": "En CIBERTEC contribuimos a la transformación del Perú a través de una educación inclusiva, accesible y de calidad que transforma vidas .",
    "funciones": [
@@ -10983,7 +11115,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/cibertec-asesor-de-admision-counter-campus-san-juan-de-lurigancho-laureate-peru-1118672372.html"
   },
   {
-   "id": 259,
+   "id": 262,
    "puesto": "Despachador",
    "empresa": "HUMAN TO BUSINESS S.A.C.",
    "cat": "Ventas",
@@ -10993,9 +11125,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 31,
+   "dias": 32,
    "vence": "2027-02-19",
-   "restan": 59,
+   "restan": 58,
    "score": 92,
    "resumen": "¡TRABAJA CON NOSOTROS EN ASIA!DESPACHADORES(AS) DE COMBUSTIBLE",
    "funciones": [
@@ -11024,7 +11156,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/despachador-a-de-combustible-boulevard-asia-canete-s-.1630-bonos-human-to-business-s.a.c.-1118672695.html"
   },
   {
-   "id": 260,
+   "id": 263,
    "puesto": "Técnica",
    "empresa": "PRESTACLUB",
    "cat": "Ventas",
@@ -11034,9 +11166,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 31,
+   "dias": 32,
    "vence": "2027-02-19",
-   "restan": 59,
+   "restan": 58,
    "score": 92,
    "resumen": "Liderar, supervisar y administrar el punto de venta asignado, garantizando el cumplimiento de las metas comerciales de colocación de créditos, la correcta evaluación del riesgo y el óptimo desempeño del equipo de asesores.",
    "funciones": [
@@ -11076,7 +11208,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/coord.-comercial-ventanilla-y-vmt-prestaclub-1118672359.html"
   },
   {
-   "id": 261,
+   "id": 264,
    "puesto": "Asistente Administrativa",
    "empresa": "ESTUDIO SAAVEDRA TARMEÑO & ASOCIADOS SAC",
    "cat": "Administración",
@@ -11086,9 +11218,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 31,
+   "dias": 32,
    "vence": "2027-02-19",
-   "restan": 59,
+   "restan": 58,
    "score": 90,
    "resumen": "Estudio Saavedra Tarmeño & Asociados S.A.C.",
    "funciones": [
@@ -11112,7 +11244,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/asistente-administrativa-estudio-saavedra-tarmeno-asociados-sac-1118672314.html"
   },
   {
-   "id": 262,
+   "id": 265,
    "puesto": "Auxiliar de Operaciones de Producción",
    "empresa": "CYL",
    "cat": "Ingeniería",
@@ -11122,9 +11254,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 31,
+   "dias": 32,
    "vence": "2027-01-20",
-   "restan": 29,
+   "restan": 28,
    "score": 88,
    "resumen": "Apoyar en las actividades de producción.",
    "funciones": [
@@ -11158,7 +11290,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/auxiliar-de-operaciones-de-produccion-|-sector-automotriz-|-ate-cyl-1118672451.html"
   },
   {
-   "id": 263,
+   "id": 266,
    "puesto": "Auxiliar de Almacén",
    "empresa": "CYL",
    "cat": "Logística",
@@ -11168,9 +11300,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 31,
+   "dias": 32,
    "vence": "2027-01-20",
-   "restan": 29,
+   "restan": 28,
    "score": 86,
    "resumen": "¡Únete a nuestro equipo de trabajo en el sector tecnológico!",
    "funciones": [
@@ -11204,7 +11336,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/auxiliar-de-almacen-|-planilla-completa-|-ate--santa-anita-cyl-1118672440.html"
   },
   {
-   "id": 264,
+   "id": 267,
    "puesto": "Barista",
    "empresa": "PRESTACLUB",
    "cat": "Gastronomía",
@@ -11214,9 +11346,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 31,
+   "dias": 32,
    "vence": "2027-02-19",
-   "restan": 59,
+   "restan": 58,
    "score": 86,
    "resumen": "En Café Libertador buscamos un(a) Barista con experiencia en preparación de bebidas calientes y frías a base de café, calibración y manejo de máquina espresso y molino .",
    "funciones": [
@@ -11246,7 +11378,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/barista--cafe-libertador-prestaclub-1118672370.html"
   },
   {
-   "id": 265,
+   "id": 268,
    "puesto": "Auxiliar de Producción",
    "empresa": "CYL",
    "cat": "Ingeniería",
@@ -11256,9 +11388,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 31,
+   "dias": 32,
    "vence": "2027-01-20",
-   "restan": 29,
+   "restan": 28,
    "score": 86,
    "resumen": "Importante empresa del sector tecnológico busca personal para realizar actividades de apoyo en la reparación y acondicionamiento de equipos electrónicos.",
    "funciones": [
@@ -11289,7 +11421,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/auxiliar-de-produccion-|-empresa-tecnologica-|-ate--santa-anita-cyl-1118672454.html"
   },
   {
-   "id": 266,
+   "id": 269,
    "puesto": "Auxiliar de Fábrica de Calzado",
    "empresa": "CYL",
    "cat": "Recursos Humanos",
@@ -11299,9 +11431,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 31,
+   "dias": 32,
    "vence": "2027-01-20",
-   "restan": 29,
+   "restan": 28,
    "score": 85,
    "resumen": "¿Buscas empleo y tienes ganas de salir adelante? Una empresa peruana del sector calzado busca personal masculino para realizar actividades de apoyo en la fabricación de zapatos. Puedes postular con o sin experiencia.",
    "funciones": [
@@ -11332,7 +11464,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/auxiliar-de-fabrica-de-calzado-|-pagos-semanales--ate-cyl-1118672449.html"
   },
   {
-   "id": 267,
+   "id": 270,
    "puesto": "Asistente de Compras Locales",
    "empresa": "ZAMINE PERU",
    "cat": "Logística",
@@ -11342,9 +11474,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 32,
+   "dias": 33,
    "vence": "2027-02-18",
-   "restan": 58,
+   "restan": 57,
    "score": 94,
    "resumen": "Nos encontramos en la búsqueda de 01 Comprador Local (Asistente de Compras Locales) para nuestro centro de operaciones en Lurín.",
    "funciones": [
@@ -11379,7 +11511,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/asistente-de-compras-locales-lurin-zamine-peru-1118672233.html"
   },
   {
-   "id": 268,
+   "id": 271,
    "puesto": "Atención al cliente",
    "empresa": "Grupo Lucky",
    "cat": "Ventas",
@@ -11389,9 +11521,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 32,
+   "dias": 33,
    "vence": "2027-02-18",
-   "restan": 58,
+   "restan": 57,
    "score": 93,
    "resumen": "🎄 ¡Trabaja con nosotros esta Campaña Navideña!",
    "funciones": [
@@ -11420,7 +11552,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/impulsadores-por-campana-navidena-pavos-|-supermercados-|-lima-metropolitana-grupo-lucky-1118672287.html"
   },
   {
-   "id": 269,
+   "id": 272,
    "puesto": "Ejecutivo(a) de Negociación y Cobranza Sector Financiero",
    "empresa": "Grupo Carrillo Royalty S.A.C.",
    "cat": "Contabilidad",
@@ -11430,9 +11562,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 32,
+   "dias": 33,
    "vence": "2027-02-18",
-   "restan": 58,
+   "restan": 57,
    "score": 91,
    "resumen": "Somos una empresa especializada en financiamiento para clientes MYPE y buscamos una persona ágil, comunicativa y con capacidad de negociación , orientada a prevenir atrasos y generar compromisos de pago con un trato cercano y profesional.",
    "funciones": [
@@ -11475,7 +11607,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/ejecutivoa-de-negociacion-y-cobranza-sector-financiero-grupo-carrillo-royalty-s.a.c.-1118672213.html"
   },
   {
-   "id": 270,
+   "id": 273,
    "puesto": "Asesor de Seguros Chorrillos Huaylas",
    "empresa": "FALABELLA SERVICIOS GENERALES S.A.C.",
    "cat": "Ventas",
@@ -11485,9 +11617,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 32,
+   "dias": 33,
    "vence": "2027-02-18",
-   "restan": 58,
+   "restan": 57,
    "score": 86,
    "resumen": "Sueldo fijo + Comisiones + Línea de carrera en Grupo Falabella",
    "funciones": [
@@ -11518,7 +11650,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/asesor-de-seguros-chorrillos-huaylas-falabella-servicios-generales-s.a.c.-1118672255.html"
   },
   {
-   "id": 271,
+   "id": 274,
    "puesto": "Asesor de Seguros San Miguel Piloto",
    "empresa": "FALABELLA SERVICIOS GENERALES S.A.C.",
    "cat": "Ventas",
@@ -11528,9 +11660,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 32,
+   "dias": 33,
    "vence": "2027-02-18",
-   "restan": 58,
+   "restan": 57,
    "score": 86,
    "resumen": "Sueldo fijo + Comisiones + Línea de carrera en Grupo Falabella",
    "funciones": [
@@ -11561,7 +11693,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/asesor-de-seguros-san-miguel-piloto-falabella-servicios-generales-s.a.c.-1118672256.html"
   },
   {
-   "id": 272,
+   "id": 275,
    "puesto": "Asesor de Seguros Begonias",
    "empresa": "FALABELLA SERVICIOS GENERALES S.A.C.",
    "cat": "Ventas",
@@ -11571,9 +11703,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 32,
+   "dias": 33,
    "vence": "2027-02-18",
-   "restan": 58,
+   "restan": 57,
    "score": 86,
    "resumen": "Sueldo fijo + Comisiones + Línea de carrera en Grupo Falabella",
    "funciones": [
@@ -11604,7 +11736,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/asesor-de-seguros-begonias-falabella-servicios-generales-s.a.c.-1118672259.html"
   },
   {
-   "id": 273,
+   "id": 276,
    "puesto": "Asesor de Seguros Mall del Sur",
    "empresa": "FALABELLA SERVICIOS GENERALES S.A.C.",
    "cat": "Ventas",
@@ -11614,9 +11746,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 32,
+   "dias": 33,
    "vence": "2027-02-18",
-   "restan": 58,
+   "restan": 57,
    "score": 86,
    "resumen": "Sueldo fijo + Comisiones + Línea de carrera en Grupo Falabella",
    "funciones": [
@@ -11647,7 +11779,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/asesor-de-seguros-mall-del-sur-falabella-servicios-generales-s.a.c.-1118672260.html"
   },
   {
-   "id": 274,
+   "id": 277,
    "puesto": "Asesor de Seguros Tarapto",
    "empresa": "FALABELLA SERVICIOS GENERALES S.A.C.",
    "cat": "Ventas",
@@ -11657,9 +11789,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Tarapoto",
    "fuente": "Bumeran",
-   "dias": 32,
+   "dias": 33,
    "vence": "2027-03-20",
-   "restan": 88,
+   "restan": 87,
    "score": 86,
    "resumen": "Sueldo fijo + Comisiones + Línea de carrera en Grupo Falabella",
    "funciones": [
@@ -11690,7 +11822,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/asesor-de-seguros-tarapto-falabella-servicios-generales-s.a.c.-1118672261.html"
   },
   {
-   "id": 275,
+   "id": 278,
    "puesto": "Asesor de Seguros Puente Piedra",
    "empresa": "FALABELLA SERVICIOS GENERALES S.A.C.",
    "cat": "Ventas",
@@ -11700,9 +11832,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 32,
+   "dias": 33,
    "vence": "2027-02-18",
-   "restan": 58,
+   "restan": 57,
    "score": 86,
    "resumen": "Sueldo fijo + Comisiones + Línea de carrera en Grupo Falabella",
    "funciones": [
@@ -11733,7 +11865,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/asesor-de-seguros-puente-piedra-falabella-servicios-generales-s.a.c.-1118672262.html"
   },
   {
-   "id": 276,
+   "id": 279,
    "puesto": "Asesor de Seguros Arequipa Cayma",
    "empresa": "FALABELLA SERVICIOS GENERALES S.A.C.",
    "cat": "Ventas",
@@ -11743,9 +11875,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Arequipa",
    "fuente": "Bumeran",
-   "dias": 32,
+   "dias": 33,
    "vence": "2027-03-20",
-   "restan": 88,
+   "restan": 87,
    "score": 86,
    "resumen": "Sueldo fijo + Comisiones + Línea de carrera en Grupo Falabella",
    "funciones": [
@@ -11776,7 +11908,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/asesor-de-seguros-arequipa-cayma-falabella-servicios-generales-s.a.c.-1118672263.html"
   },
   {
-   "id": 277,
+   "id": 280,
    "puesto": "Asesor de Seguros B&S San Borja",
    "empresa": "FALABELLA SERVICIOS GENERALES S.A.C.",
    "cat": "Ventas",
@@ -11786,9 +11918,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 32,
+   "dias": 33,
    "vence": "2027-02-18",
-   "restan": 58,
+   "restan": 57,
    "score": 86,
    "resumen": "Sueldo fijo + Comisiones + Línea de carrera en Grupo Falabella",
    "funciones": [
@@ -11819,7 +11951,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/asesor-de-seguros-bs-san-borja-falabella-servicios-generales-s.a.c.-1118672265.html"
   },
   {
-   "id": 278,
+   "id": 281,
    "puesto": "Asesor de Banca Pyme –San Juan de Lurigancho",
    "empresa": "TECHNETSOL SOCIEDAD ANONIMA CERRADA",
    "cat": "Ventas",
@@ -11829,9 +11961,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 32,
+   "dias": 33,
    "vence": "2027-02-18",
-   "restan": 58,
+   "restan": 57,
    "score": 84,
    "resumen": "¿Buscas generar altos ingresos según tu desempeño? ¡Únete a nuestro equipo!",
    "funciones": [
@@ -11859,7 +11991,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/asesor-de-banca-pyme-san-juan-de-lurigancho-productos-scotiabank-technetsol-sociedad-anonima-cerrada-1118410764.html"
   },
   {
-   "id": 279,
+   "id": 282,
    "puesto": "Ejecutivo Comercial",
    "empresa": "TECHNETSOL SOCIEDAD ANONIMA CERRADA",
    "cat": "Ventas",
@@ -11869,9 +12001,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 32,
+   "dias": 33,
    "vence": "2027-02-18",
-   "restan": 58,
+   "restan": 57,
    "score": 84,
    "resumen": "¿Buscas generar altos ingresos según tu desempeño? ¡Únete a nuestro equipo!",
    "funciones": [
@@ -11899,7 +12031,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/ejecutivo-comercial-|-asesor-de-negocios-|-banca-pyme--ate-la-molina-productos-scotiabank-technetsol-sociedad-anonima-cerrada-1118410757.html"
   },
   {
-   "id": 280,
+   "id": 283,
    "puesto": "Asistente de Negocios Escuela Mibanco para Agencia Lurin MA",
    "empresa": "MANPOWERGROUP",
    "cat": "Educación",
@@ -11909,9 +12041,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 33,
+   "dias": 34,
    "vence": "2027-02-17",
-   "restan": 57,
+   "restan": 56,
    "score": 97,
    "resumen": "Cumplir con todas las tareas y actividades que conforman el Programa Formativo- Escuela.",
    "funciones": [
@@ -11949,7 +12081,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/asistente-de-negocios-escuela-mibanco-para-agencia-lurin-ma-manpowergroup-1118670868.html"
   },
   {
-   "id": 281,
+   "id": 284,
    "puesto": "Asistente de Negocios Escuela Mibanco para Pachacamac Pueblo",
    "empresa": "MANPOWERGROUP",
    "cat": "Educación",
@@ -11959,9 +12091,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 33,
+   "dias": 34,
    "vence": "2027-02-17",
-   "restan": 57,
+   "restan": 56,
    "score": 97,
    "resumen": "Cumplir con todas las tareas y actividades que conforman el Programa Formativo- Escuela.",
    "funciones": [
@@ -11999,7 +12131,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/asistente-de-negocios-escuela-mibanco-para-pachacamac-pueblo-manpowergroup-1118670870.html"
   },
   {
-   "id": 282,
+   "id": 285,
    "puesto": "Asistente de Producción gráfica",
    "empresa": "ADECCO PERU S.A.",
    "cat": "Ingeniería",
@@ -12009,9 +12141,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 33,
+   "dias": 34,
    "vence": "2027-02-17",
-   "restan": 57,
+   "restan": 56,
    "score": 97,
    "resumen": "En Adecco Perú, firma global especializada en atracción y selección de personal, nos encontramos en búsqueda del mejor talento para cubrir la siguiente vacante.",
    "funciones": [
@@ -12051,7 +12183,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/asistente-de-produccion-grafica.-adecco-peru-s.a.-1118670854.html"
   },
   {
-   "id": 283,
+   "id": 286,
    "puesto": "Técnico Supervisor de Operaciones y Mantenimiento",
    "empresa": "BUMERAN SELECTA",
    "cat": "Ingeniería",
@@ -12061,9 +12193,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Chiclayo",
    "fuente": "Bumeran",
-   "dias": 33,
+   "dias": 34,
    "vence": "2027-03-19",
-   "restan": 87,
+   "restan": 86,
    "score": 97,
    "resumen": "Coordinar y supervisar la correcta ejecución de los servicios funerarios y las actividades operativas del camposanto.",
    "funciones": [
@@ -12100,7 +12232,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/tecnico-supervisor-de-operaciones-y-mantenimiento-chiclayo-bumeran-selecta-1118669243.html"
   },
   {
-   "id": 284,
+   "id": 287,
    "puesto": "Técnico Supervisor de Operaciones y Mantenimiento",
    "empresa": "BUMERAN SELECTA",
    "cat": "Ingeniería",
@@ -12110,9 +12242,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Piura",
    "fuente": "Bumeran",
-   "dias": 33,
+   "dias": 34,
    "vence": "2027-03-19",
-   "restan": 87,
+   "restan": 86,
    "score": 97,
    "resumen": "Coordinar y supervisar la correcta ejecución de los servicios funerarios y las actividades operativas del camposanto.",
    "funciones": [
@@ -12149,7 +12281,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/tecnico-supervisor-de-operaciones-y-mantenimiento-piura-bumeran-selecta-1118669246.html"
   },
   {
-   "id": 285,
+   "id": 288,
    "puesto": "Técnico Supervisor de Operaciones y Mantenimiento",
    "empresa": "BUMERAN SELECTA",
    "cat": "Ingeniería",
@@ -12159,9 +12291,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Ica",
    "fuente": "Bumeran",
-   "dias": 33,
+   "dias": 34,
    "vence": "2027-03-19",
-   "restan": 87,
+   "restan": 86,
    "score": 97,
    "resumen": "Coordinar y supervisar la correcta ejecución de los servicios funerarios y las actividades operativas del camposanto.",
    "funciones": [
@@ -12198,7 +12330,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/tecnico-supervisor-de-operaciones-y-mantenimiento-ica-bumeran-selecta-1118669248.html"
   },
   {
-   "id": 286,
+   "id": 289,
    "puesto": "Jefe de Ventas Inmobiliario",
    "empresa": "BUMERAN SELECTA",
    "cat": "Ventas",
@@ -12208,9 +12340,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 33,
+   "dias": 34,
    "vence": "2027-02-17",
-   "restan": 57,
+   "restan": 56,
    "score": 97,
    "resumen": "Liderar, supervisar y desarrollar al equipo comercial, asegurando el cumplimiento de metas individuales y grupales.",
    "funciones": [
@@ -12251,7 +12383,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/jefe-de-ventas-inmobiliario-bumeran-selecta-1118669242.html"
   },
   {
-   "id": 287,
+   "id": 290,
    "puesto": "Back Office Bancario",
    "empresa": "NTT DATA",
    "cat": "Ventas",
@@ -12261,9 +12393,9 @@ window.CERO_VAGOS = {
    "modalidad": "Híbrido",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 33,
+   "dias": 34,
    "vence": "2027-02-17",
-   "restan": 57,
+   "restan": 56,
    "score": 95,
    "resumen": "¿Te gustaría desarrollar tu experiencia en operaciones financieras dentro de un importante proyecto bancario?",
    "funciones": [
@@ -12300,7 +12432,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/back-office-bancario-|-financiamiento-de-ventas-|-hibrido-ntt-data-1118669239.html"
   },
   {
-   "id": 288,
+   "id": 291,
    "puesto": "Promotor de Servicios de Transporte",
    "empresa": "GRUPO ECONOMICO ZAPATA",
    "cat": "Ventas",
@@ -12310,9 +12442,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 33,
+   "dias": 34,
    "vence": "2027-01-18",
-   "restan": 27,
+   "restan": 26,
    "score": 93,
    "resumen": "Captar clientes y asesorarlos sobre los servicios de transporte disponibles.",
    "funciones": [
@@ -12335,7 +12467,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/promotor-de-servicios-de-transporte-grupo-economico-zapata-1118670778.html"
   },
   {
-   "id": 289,
+   "id": 292,
    "puesto": "Auxiliar de Cocina",
    "empresa": "CMC",
    "cat": "Otros",
@@ -12345,9 +12477,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 33,
+   "dias": 34,
    "vence": "2027-02-17",
-   "restan": 57,
+   "restan": 56,
    "score": 92,
    "resumen": "Restaurante especializado en parrillas, carnes y panes, se encuentra en la búsqueda de un(a) Auxiliar de Cocina con conocimientos en Parrilla, para formar parte de su equipo de cocina:",
    "funciones": [
@@ -12378,7 +12510,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/auxiliar-de-cocina-cmc-1118670881.html"
   },
   {
-   "id": 290,
+   "id": 293,
    "puesto": "Asistente Administrativo",
    "empresa": "ADECCO PERU S.A.",
    "cat": "Administración",
@@ -12388,9 +12520,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 33,
+   "dias": 34,
    "vence": "2027-02-17",
-   "restan": 57,
+   "restan": 56,
    "score": 92,
    "resumen": "En Adecco Perú, firma global especializada en atracción y selección de personal, nos encontramos en búsqueda del mejor talento para cubrir la siguiente vacante.",
    "funciones": [
@@ -12426,7 +12558,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/asistente-administrativo-adecco-peru-s.a.-1118670853.html"
   },
   {
-   "id": 291,
+   "id": 294,
    "puesto": "Practicante Profesional",
    "empresa": "Caja de Pensiones Militar Policial",
    "cat": "Prácticas",
@@ -12436,9 +12568,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 33,
+   "dias": 34,
    "vence": "2027-02-17",
-   "restan": 57,
+   "restan": 56,
    "score": 89,
    "resumen": "Somos la empresa “ Caja de Pensiones Militar Policial ”, ubicada en el distrito de San Isidro y actualmente estamos en búsqueda de un nuevo talento para el puesto de PRACTICANTE PROFESIONAL de la Gerencia de Inversiones .",
    "funciones": [
@@ -12471,7 +12603,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/practicante-profesional-gerencia-de-inversiones-caja-de-pensiones-militar-policial-1118515330.html"
   },
   {
-   "id": 292,
+   "id": 295,
    "puesto": "Agente de Atención al Cliente Bilingüe B2",
    "empresa": "ADECCO PERU S.A.",
    "cat": "Atención al Cliente",
@@ -12481,9 +12613,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 34,
+   "dias": 35,
    "vence": "2027-02-16",
-   "restan": 56,
+   "restan": 55,
    "score": 97,
    "resumen": "¡Forma parte de una importante plataforma internacional del sector turismo y viajes! ✈️🌎",
    "funciones": [
@@ -12516,7 +12648,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/agente-de-atencion-al-cliente-bilingue-b2-travel-website-adecco-peru-s.a.-1118669218.html"
   },
   {
-   "id": 293,
+   "id": 296,
    "puesto": "Practicante de Legal",
    "empresa": "Banco Agropecuario",
    "cat": "Prácticas",
@@ -12526,9 +12658,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 34,
+   "dias": 35,
    "vence": "2027-02-16",
-   "restan": 56,
+   "restan": 55,
    "score": 91,
    "resumen": "Apoyo en la asistencia al Poder Judicial en la realización de gestiones relacionadas con procesos judiciales, tales como la presentación de documentos, seguimiento del estado de los procesos, entre otras actividades afines.",
    "funciones": [
@@ -12554,7 +12686,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/practicante-de-legal-sector-financiero-banco-agropecuario-1118669228.html"
   },
   {
-   "id": 294,
+   "id": 297,
    "puesto": "Asesor Técnico",
    "empresa": "BUMERAN SELECTA",
    "cat": "Tecnología",
@@ -12564,9 +12696,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 35,
+   "dias": 36,
    "vence": "2027-02-15",
-   "restan": 55,
+   "restan": 54,
    "score": 95,
    "resumen": "Brindar soporte técnico especializado a clientes industriales en la selección, aplicación y uso adecuado de lubricantes.",
    "funciones": [
@@ -12607,7 +12739,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/asesor-tecnico--linea-de-lubricantes-bumeran-selecta-1118667412.html"
   },
   {
-   "id": 295,
+   "id": 298,
    "puesto": "Practicante Profesional de Bienestar Social",
    "empresa": "WU RESTAURANTES",
    "cat": "Prácticas",
@@ -12617,9 +12749,9 @@ window.CERO_VAGOS = {
    "modalidad": "Híbrido",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 35,
+   "dias": 36,
    "vence": "2027-02-15",
-   "restan": 55,
+   "restan": 54,
    "score": 94,
    "resumen": "Buscamos el mejor talento para el puesto de Practicante de Bienestar Social",
    "funciones": [
@@ -12647,7 +12779,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/practicante-profesional-de-bienestar-social-wu-restaurantes-1118667317.html"
   },
   {
-   "id": 296,
+   "id": 299,
    "puesto": "Auxiliar de Almacen",
    "empresa": "COSTEÑO ALIMENTOS S.A.C.",
    "cat": "Logística",
@@ -12657,9 +12789,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 35,
+   "dias": 36,
    "vence": "2027-02-15",
-   "restan": 55,
+   "restan": 54,
    "score": 92,
    "resumen": "PUESTO: AUXILIAR DE ALMACEN (recepción, almacenaje, picking y despacho de materia prima y/o producto terminado) - PLANTA BOCANEGRA CALLAO",
    "funciones": [
@@ -12689,7 +12821,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/auxiliar-de-almacen-costeno-alimentos-s.a.c.-1118667266.html"
   },
   {
-   "id": 297,
+   "id": 300,
    "puesto": "Upn: Asistente de Conversión y Matriculas",
    "empresa": "Laureate Perú",
    "cat": "Ventas",
@@ -12699,9 +12831,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 35,
+   "dias": 36,
    "vence": "2027-02-15",
-   "restan": 55,
+   "restan": 54,
    "score": 92,
    "resumen": "En UPN contribuimos a la transformación del Perú a través de una educación inclusiva, accesible y de calidad que transforma vidas .",
    "funciones": [
@@ -12735,7 +12867,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/upn-asistente-de-conversion-y-matriculas-comercial-temporal-5-meses-gana-2100-y-comisiones-laureate-peru-1118667436.html"
   },
   {
-   "id": 298,
+   "id": 301,
    "puesto": "Upn: Asesor de Matriculas Comercial",
    "empresa": "Laureate Perú",
    "cat": "Ventas",
@@ -12745,9 +12877,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 35,
+   "dias": 36,
    "vence": "2027-02-15",
-   "restan": 55,
+   "restan": 54,
    "score": 92,
    "resumen": "En UPN contribuimos a la transformación del Perú a través de una educación inclusiva, accesible y de calidad que transforma vidas .",
    "funciones": [
@@ -12781,7 +12913,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/upn-asesor-de-matriculas-comercial-temporal-5-meses-gana-2100-y-comisiones-laureate-peru-1118667437.html"
   },
   {
-   "id": 299,
+   "id": 302,
    "puesto": "Coordinador",
    "empresa": "Confidencial",
    "cat": "Administración",
@@ -12791,9 +12923,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 35,
+   "dias": 36,
    "vence": "2027-02-15",
-   "restan": 55,
+   "restan": 54,
    "score": 87,
    "resumen": "Planificar y supervisar el trabajo del equipo administrativo, definiendo prioridades, responsables y plazos.",
    "funciones": [
@@ -12820,7 +12952,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/coordinador-a-administrativo-a-planilla-de-regimen-general-1118667388.html"
   },
   {
-   "id": 300,
+   "id": 303,
    "puesto": "Auxiliar de Almacén y reparto",
    "empresa": "Eurofirms Group",
    "cat": "Logística",
@@ -12830,9 +12962,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 35,
+   "dias": 36,
    "vence": "2027-02-15",
-   "restan": 55,
+   "restan": 54,
    "score": 83,
    "resumen": "Somos Eurofirms empresa dedicada al Reclutamiento y Selección del mejor talento nos encontramos en búsqueda de Auxiliar de Almacén para importante empresa de productos para el cuidado personal.",
    "funciones": [
@@ -12859,7 +12991,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/auxiliar-de-almacen-y-reparto-punta-hermosa-planilla-mypemovilidadbonos-produccion-y-asistencia-eurofirms-group-1118667318.html"
   },
   {
-   "id": 301,
+   "id": 304,
    "puesto": "Ingeniero(a) de Experiencia al Cliente",
    "empresa": "RADICAL INSIDERS",
    "cat": "Ingeniería",
@@ -12869,9 +13001,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 36,
+   "dias": 37,
    "vence": "2027-01-15",
-   "restan": 24,
+   "restan": 23,
    "score": 95,
    "resumen": "Por encargo de nuestro cliente, una empresa líder en el alquiler, venta y mantenimiento de grupos electrógenos, nos encontramos en la búsqueda del mejor talento para la posición de Ingeniero(a) de Experiencia al Cliente.",
    "funciones": [
@@ -12902,7 +13034,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/ingenieroa-de-experiencia-al-cliente-radical-insiders-1118664583.html"
   },
   {
-   "id": 302,
+   "id": 305,
    "puesto": "Asistente Técnico de Mantenimiento y Logística",
    "empresa": "Leyincor",
    "cat": "Logística",
@@ -12912,9 +13044,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 36,
+   "dias": 37,
    "vence": "2027-01-15",
-   "restan": 24,
+   "restan": 23,
    "score": 89,
    "resumen": "Coordinar y recopilar información de producción.",
    "funciones": [
@@ -12941,7 +13073,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/asistente-tecnico-de-mantenimiento-y-logistica-leyincor-1118661902.html"
   },
   {
-   "id": 303,
+   "id": 306,
    "puesto": "Recepcionista de Hotel",
    "empresa": "SUMAQ INN SAC",
    "cat": "Administración",
@@ -12951,9 +13083,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 36,
+   "dias": 37,
    "vence": "2027-01-15",
-   "restan": 24,
+   "restan": 23,
    "score": 89,
    "resumen": "Realizar el registro de ingreso y salida de huéspedes (Check-in y Check-out).",
    "funciones": [
@@ -12977,7 +13109,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/recepcionista-de-hotel-sumaq-inn-sac-1118662506.html"
   },
   {
-   "id": 304,
+   "id": 307,
    "puesto": "Recepcionista",
    "empresa": "Confidencial",
    "cat": "Administración",
@@ -12987,9 +13119,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 36,
+   "dias": 37,
    "vence": "2027-02-14",
-   "restan": 54,
+   "restan": 53,
    "score": 86,
    "resumen": "Importante empresa del sector inmobiliario, en pleno crecimiento, busca a una persona comunicativa, proactiva y con ganas de crecer con nosotros, para el puesto de Recepcionista y Call Center en nuestra oficina.",
    "funciones": [
@@ -13018,7 +13150,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/recepcionista-call-center-1118664599.html"
   },
   {
-   "id": 305,
+   "id": 308,
    "puesto": "Asistente de Oficina Técnica",
    "empresa": "GEZZTION INMOBILIARIA S.A.C.",
    "cat": "Tecnología",
@@ -13028,9 +13160,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 37,
+   "dias": 38,
    "vence": "2027-02-13",
-   "restan": 53,
+   "restan": 52,
    "score": 95,
    "resumen": "Brindar soporte técnico y documentario a la Oficina Técnica en la gestión y control de la información del proyecto, mediante la elaboración de metrados, valorizaciones, requerimientos y documentación técnica, contribuyendo al adecuado control de costos, plazos y calidad durante la ejecución de la obra.",
    "funciones": [
@@ -13063,7 +13195,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/asistente-de-oficina-tecnica-rubro-imobiliario-gezztion-inmobiliaria-s.a.c.-1118631872.html"
   },
   {
-   "id": 306,
+   "id": 309,
    "puesto": "Técnica de",
    "empresa": "GEZZTION INMOBILIARIA S.A.C.",
    "cat": "Construcción",
@@ -13073,9 +13205,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 37,
+   "dias": 38,
    "vence": "2027-02-13",
-   "restan": 53,
+   "restan": 52,
    "score": 92,
    "resumen": "Dirige y controla la ejecución integral de la obra en plazo, costo, calidad, seguridad y rentabilidad.",
    "funciones": [
@@ -13109,7 +13241,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/residente-de-obra-sector-inmobiliario-gezztion-inmobiliaria-s.a.c.-1118631870.html"
   },
   {
-   "id": 307,
+   "id": 310,
    "puesto": "Ingeniero de Producción . Rubro Inmobiliario",
    "empresa": "GEZZTION INMOBILIARIA S.A.C.",
    "cat": "Ingeniería",
@@ -13119,9 +13251,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 37,
+   "dias": 38,
    "vence": "2027-02-13",
-   "restan": 53,
+   "restan": 52,
    "score": 92,
    "resumen": "Administrar y controlar los recursos humanos, económicos y administrativos de la obra, asegurando el cumplimiento de la normativa laboral vigente, las políticas internas y los procedimientos de la empresa, contribuyendo a la continuidad operativa y al cumplimiento de los objetivos del proyecto.",
    "funciones": [
@@ -13153,7 +13285,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/ingeniero-de-produccion-.-rubro-inmobiliario-gezztion-inmobiliaria-s.a.c.-1118631875.html"
   },
   {
-   "id": 308,
+   "id": 311,
    "puesto": "Ingeniero de Calidad",
    "empresa": "GEZZTION INMOBILIARIA S.A.C.",
    "cat": "Ingeniería",
@@ -13163,9 +13295,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 37,
+   "dias": 38,
    "vence": "2027-02-13",
-   "restan": 53,
+   "restan": 52,
    "score": 92,
    "resumen": "Implementar y supervisar el plan, aseguramiento y control de calidad de los trabajos en las diferentes etapas de la Obra asignada a fin de garantizar el cumplimiento del expediente técnico contractual.",
    "funciones": [
@@ -13199,7 +13331,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/ingeniero-de-calidad-rubro-inmobiliario-gezztion-inmobiliaria-s.a.c.-1118631879.html"
   },
   {
-   "id": 309,
+   "id": 312,
    "puesto": "Ingeniero de Producción",
    "empresa": "GEZZTION INMOBILIARIA S.A.C.",
    "cat": "Ingeniería",
@@ -13209,9 +13341,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 37,
+   "dias": 38,
    "vence": "2027-02-13",
-   "restan": 53,
+   "restan": 52,
    "score": 86,
    "resumen": "Planificar, coordinar y ejecutar las actividades de obras civiles y acabados, garantizando el cumplimiento de los plazos, estándares de calidad y objetivos de productividad establecidos para el proyecto, mediante la aplicación de herramientas y metodologías de Lean Construction.",
    "funciones": [
@@ -13237,7 +13369,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/ingeniero-de-produccion-rubro-inmobiliario-gezztion-inmobiliaria-s.a.c.-1118631873.html"
   },
   {
-   "id": 310,
+   "id": 313,
    "puesto": "Supervisor de Producción",
    "empresa": "Confidencial",
    "cat": "Ingeniería",
@@ -13247,9 +13379,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 38,
+   "dias": 39,
    "vence": "2027-02-12",
-   "restan": 52,
+   "restan": 51,
    "score": 95,
    "resumen": "Supervisar la ejecución del programa de producción, asegurando el cumplimiento de las metas y los estándares establecidos.",
    "funciones": [
@@ -13294,7 +13426,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/supervisor-de-produccion-1118631717.html"
   },
   {
-   "id": 311,
+   "id": 314,
    "puesto": "Ejecutivo de expansión",
    "empresa": "Confidencial",
    "cat": "Ventas",
@@ -13304,9 +13436,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 38,
+   "dias": 39,
    "vence": "2027-01-13",
-   "restan": 22,
+   "restan": 21,
    "score": 93,
    "resumen": "En Finvivir Perú, nos encontramos en búsqueda del mejor talento para poder unirse a nuestro equipo en el área de Expansión.",
    "funciones": [
@@ -13332,7 +13464,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/ejecutivo-de-expansion--viaja-por-el-peru-1118631805.html"
   },
   {
-   "id": 312,
+   "id": 315,
    "puesto": "Coordinador(a) Junior de Administración de Personal",
    "empresa": "Grupo Lucky",
    "cat": "Otros",
@@ -13342,9 +13474,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 38,
+   "dias": 39,
    "vence": "2027-02-12",
-   "restan": 52,
+   "restan": 51,
    "score": 92,
    "resumen": "Coordinar los procesos de administración de personal: contratos, renovaciones, ceses, vacaciones, licencias y control de asistencia.",
    "funciones": [
@@ -13382,7 +13514,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/coordinadora-junior-de-administracion-de-personal-grupo-lucky-1118631748.html"
   },
   {
-   "id": 313,
+   "id": 316,
    "puesto": "Practicante de Atención al Cliente",
    "empresa": "LUZ DEL SUR S.A.A.",
    "cat": "Prácticas",
@@ -13392,9 +13524,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 38,
+   "dias": 39,
    "vence": "2027-02-12",
-   "restan": 52,
+   "restan": 51,
    "score": 89,
    "resumen": "Absolver consultas y reclamos de clientes acerca de convenios, orientación en requisitos comerciales y técnicos, contratos, ventas, viajes indebidos.",
    "funciones": [
@@ -13417,7 +13549,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/practicante-de-atencion-al-cliente-san-bartolo-luz-del-sur-s.a.a.-1118631806.html"
   },
   {
-   "id": 314,
+   "id": 317,
    "puesto": "Coordinador(a) de Proyectos de Inversión Pública",
    "empresa": "ManpowerGroup Perú",
    "cat": "Ingeniería",
@@ -13427,9 +13559,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 39,
+   "dias": 40,
    "vence": "2027-02-11",
-   "restan": 51,
+   "restan": 50,
    "score": 100,
    "resumen": "En Manpower Perú buscamos al mejor talento! Estamos en la búsqueda de un profesional para asumir el reto como Coordinador(a) de Proyectos de Inversión Pública - Obras por Impuestos (OXI) para laborar en San Isidro:",
    "funciones": [
@@ -13464,7 +13596,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/coordinadora-de-proyectos-de-inversion-publica-obras-por-impuestos-oxi-manpowergroup-peru-1118607205.html"
   },
   {
-   "id": 315,
+   "id": 318,
    "puesto": "Ejecutivo Comercial",
    "empresa": "ADECCO PERU S.A.",
    "cat": "Ventas",
@@ -13474,9 +13606,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 39,
+   "dias": 40,
    "vence": "2027-02-11",
-   "restan": 51,
+   "restan": 50,
    "score": 97,
    "resumen": "Gestionar y fidelizar la cartera de clientes asignada.",
    "funciones": [
@@ -13510,7 +13642,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/ejecutivo-comercial-canal-horeca-adecco-peru-s.a.-1118607270.html"
   },
   {
-   "id": 316,
+   "id": 319,
    "puesto": "Chofer A2B",
    "empresa": "CHAMBA TALENT S.A.C.",
    "cat": "Logística",
@@ -13520,9 +13652,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Chiclayo",
    "fuente": "Bumeran",
-   "dias": 39,
+   "dias": 40,
    "vence": "2027-03-13",
-   "restan": 81,
+   "restan": 80,
    "score": 95,
    "resumen": "Importante empresa del sector de ferreteria busca un Chofer con licencia A2B para sumarse a su equipo de trabajo.",
    "funciones": [
@@ -13550,7 +13682,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/chofer-a2b-chamba-talent-s.a.c.-1118607291.html"
   },
   {
-   "id": 317,
+   "id": 320,
    "puesto": "Supervisor de Ventas",
    "empresa": "ADECCO PERU S.A.",
    "cat": "Ventas",
@@ -13560,9 +13692,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Trujillo",
    "fuente": "Bumeran",
-   "dias": 39,
+   "dias": 40,
    "vence": "2027-03-13",
-   "restan": 81,
+   "restan": 80,
    "score": 95,
    "resumen": "Por encargo de nuestro cliente, importante empresa del rubro de consumo masivo, nos encontramos en la búsqueda de un Supervisor de Ventas para liderar un equipo comercial consolidado en la ciudad de TRUJILLO",
    "funciones": [
@@ -13595,7 +13727,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/supervisor-de-ventas-canal-tradicional-consumo-masivo-s-4000-consumo-masivo-adecco-peru-s.a.-1118533034.html"
   },
   {
-   "id": 318,
+   "id": 321,
    "puesto": "Técnico Operario de Máquinas",
    "empresa": "ManpowerGroup Perú",
    "cat": "Ingeniería",
@@ -13605,9 +13737,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Ica",
    "fuente": "Bumeran",
-   "dias": 39,
+   "dias": 40,
    "vence": "2027-03-13",
-   "restan": 81,
+   "restan": 80,
    "score": 92,
    "resumen": "En Manpower Perú buscamos personal para desempeñarse como Técnico Operario en una importante empresa del sector industrial y agrícola.",
    "funciones": [
@@ -13643,7 +13775,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/tecnico-operario-de-maquinas-manpowergroup-peru-1118607254.html"
   },
   {
-   "id": 319,
+   "id": 322,
    "puesto": "Ejecutivo de ATC y Reservas",
    "empresa": "OL",
    "cat": "Atención al Cliente",
@@ -13653,9 +13785,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 40,
+   "dias": 41,
    "vence": "2027-02-10",
-   "restan": 50,
+   "restan": 49,
    "score": 92,
    "resumen": "Nos encontramos en la búsqueda de una persona creativa, organizada y con excelente trato al cliente para desempeñarse como Ejecutivo(a) de Atención al Cliente y Reservas en nuestra cafetería.",
    "funciones": [
@@ -13685,7 +13817,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/ejecutivo-de-atc-y-reservas-ol-1118519866.html"
   },
   {
-   "id": 320,
+   "id": 323,
    "puesto": "Diseñadora de Modas",
    "empresa": "ADN RETAIL S.A.C.",
    "cat": "Ventas",
@@ -13695,9 +13827,9 @@ window.CERO_VAGOS = {
    "modalidad": "Remoto",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 40,
+   "dias": 41,
    "vence": "2027-02-10",
-   "restan": 50,
+   "restan": 49,
    "score": 92,
    "resumen": "Diseño de nuevas colecciones según el ADN de la marcas.",
    "funciones": [
@@ -13726,7 +13858,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/disenadora-de-modas-adn-retail-s.a.c.-1118518463.html"
   },
   {
-   "id": 321,
+   "id": 324,
    "puesto": "Analista de Planeamiento y Organización",
    "empresa": "Caja de Pensiones Militar Policial",
    "cat": "Ingeniería",
@@ -13736,9 +13868,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 40,
+   "dias": 41,
    "vence": "2027-02-10",
-   "restan": 50,
+   "restan": 49,
    "score": 89,
    "resumen": "Formular las propuestas de los planes estratégico y operativo de la entidad, así como aquellas correspondientes a su modificación, cuando corresponda.",
    "funciones": [
@@ -13773,7 +13905,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/analista-de-planeamiento-y-organizacion-caja-de-pensiones-militar-policial-1118515326.html"
   },
   {
-   "id": 322,
+   "id": 325,
    "puesto": "Vendedor Cusco Campaña",
    "empresa": "ADN RETAIL S.A.C.",
    "cat": "Ventas",
@@ -13783,9 +13915,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Cusco",
    "fuente": "Bumeran",
-   "dias": 40,
+   "dias": 41,
    "vence": "2027-03-12",
-   "restan": 80,
+   "restan": 79,
    "score": 87,
    "resumen": "Asesoramiento a clientes en búsqueda de los diversos productos.",
    "funciones": [
@@ -13812,7 +13944,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/vendedor-cusco-campana-adn-retail-s.a.c.-1118519991.html"
   },
   {
-   "id": 323,
+   "id": 326,
    "puesto": "Asistente de Proyectos",
    "empresa": "Inversiones Dayra Perú S.A.C.",
    "cat": "Ingeniería",
@@ -13822,9 +13954,9 @@ window.CERO_VAGOS = {
    "modalidad": "Híbrido",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 40,
+   "dias": 41,
    "vence": "2027-02-10",
-   "restan": 50,
+   "restan": 49,
    "score": 85,
    "resumen": "Empresa consultora de proyectos de ingeniería, estamos en búsqueda del mejor talento para que se sume al equipo de Mine & Flows.",
    "funciones": [
@@ -13857,7 +13989,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/asistente-de-proyectos-inversiones-dayra-peru-s.a.c.-1118519916.html"
   },
   {
-   "id": 324,
+   "id": 327,
    "puesto": "Practicante financiero Arequipa",
    "empresa": "Upscale Company",
    "cat": "Prácticas",
@@ -13867,9 +13999,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Arequipa",
    "fuente": "Bumeran",
-   "dias": 41,
+   "dias": 42,
    "vence": "2027-02-09",
-   "restan": 49,
+   "restan": 48,
    "score": 100,
    "resumen": "Buscamos personas dinámicas, con mucha actitud y ganas de aprender.",
    "funciones": [
@@ -13905,7 +14037,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/practicante-financiero-arequipa-santander-consumer-upscale-company-1118513589.html"
   },
   {
-   "id": 325,
+   "id": 328,
    "puesto": "Analista de Riesgo de Crédito de Admisión- Financiamiento Estructurado -Sector Financiero",
    "empresa": "ManpowerGroup Perú",
    "cat": "Recursos Humanos",
@@ -13915,9 +14047,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 41,
+   "dias": 42,
    "vence": "2027-02-09",
-   "restan": 49,
+   "restan": 48,
    "score": 97,
    "resumen": "En Manpower Perú buscamos al mejor talento para asumir el reto como Analista de Admisión FE para la ciudad de Lima ¡La oportunidad de tener un futuro mejor, está aquí!",
    "funciones": [
@@ -13955,7 +14087,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/analista-de-riesgo-de-credito-de-admision-financiamiento-estructurado-sector-financiero-ref110636-manpowergroup-peru-1118518426.html"
   },
   {
-   "id": 326,
+   "id": 329,
    "puesto": "Ejecutivo de Ventas",
    "empresa": "Coalition Group",
    "cat": "Ventas",
@@ -13965,9 +14097,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 41,
+   "dias": 42,
    "vence": "2027-01-10",
-   "restan": 19,
+   "restan": 18,
    "score": 96,
    "resumen": "Generar y desarrollar la cartera de Créditos Hipotecarios.",
    "funciones": [
@@ -13993,7 +14125,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/ejecutivo-de-ventas-creditos-hipotecarios-bbva-coalition-group-1118513591.html"
   },
   {
-   "id": 327,
+   "id": 330,
    "puesto": "Practicante Preprofesional de Contabilidad",
    "empresa": "BCJ constructores",
    "cat": "Prácticas",
@@ -14003,9 +14135,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Ica",
    "fuente": "Bumeran",
-   "dias": 41,
+   "dias": 42,
    "vence": "2027-02-09",
-   "restan": 49,
+   "restan": 48,
    "score": 95,
    "resumen": "Revisar y realizar el seguimiento del buzón de SUNAT.",
    "funciones": [
@@ -14033,7 +14165,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/practicante-preprofesional-de-contabilidad-bcj-constructores-1118513618.html"
   },
   {
-   "id": 328,
+   "id": 331,
    "puesto": "Asesor Comercial",
    "empresa": "TODO PARA HOTELES PERÚ",
    "cat": "Ventas",
@@ -14043,9 +14175,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 41,
+   "dias": 42,
    "vence": "2027-02-09",
-   "restan": 49,
+   "restan": 48,
    "score": 92,
    "resumen": "2 ASESORES(AS) COMERCIALES – ALIMENTOS Y BEBIDAS | HORECA",
    "funciones": [
@@ -14076,7 +14208,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/asesor-comercial--alimentos-y-bebidas-|-horeca-todo-para-hoteles-peru-1118518592.html"
   },
   {
-   "id": 329,
+   "id": 332,
    "puesto": "Atención al cliente",
    "empresa": "BUMERAN SELECTA",
    "cat": "Ventas",
@@ -14086,9 +14218,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 41,
+   "dias": 42,
    "vence": "2027-02-09",
-   "restan": 49,
+   "restan": 48,
    "score": 91,
    "resumen": "Importante empresa del sector de alimentos y consumo masivo se encuentra en la búsqueda de Promotores de Ventas Part Time para trabajar en supermercados de Lima Metropolitana.",
    "funciones": [
@@ -14123,7 +14255,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/promotores-de-ventas-part-time--zona-sur-este-centro-fin-de-semana-bumeran-selecta-1118516969.html"
   },
   {
-   "id": 330,
+   "id": 333,
    "puesto": "Operario de Almacén Lurin",
    "empresa": "Confidencial",
    "cat": "Logística",
@@ -14133,9 +14265,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 41,
+   "dias": 42,
    "vence": "2027-02-09",
-   "restan": 49,
+   "restan": 48,
    "score": 89,
    "resumen": "Recepción y verificación de mercadería.",
    "funciones": [
@@ -14164,7 +14296,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/operario-de-almacen-lurin-1118518541.html"
   },
   {
-   "id": 331,
+   "id": 334,
    "puesto": "Auxiliar de Atención al cliente",
    "empresa": "Laureate Perú",
    "cat": "Atención al Cliente",
@@ -14174,9 +14306,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 41,
+   "dias": 42,
    "vence": "2027-02-09",
-   "restan": 49,
+   "restan": 48,
    "score": 87,
    "resumen": "En UPC contribuimos a la transformación del Perú a través de una educación inclusiva, accesible y de calidad que transforma vidas.",
    "funciones": [
@@ -14200,7 +14332,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/upc-auxiliar-de-atencion-al-cliente-centro-dental-chorrillos-laureate-peru-1118518554.html"
   },
   {
-   "id": 332,
+   "id": 335,
    "puesto": "Analista de Marketing digital",
    "empresa": "ManpowerGroup Perú",
    "cat": "Marketing",
@@ -14210,9 +14342,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 42,
+   "dias": 43,
    "vence": "2027-02-08",
-   "restan": 48,
+   "restan": 47,
    "score": 100,
    "resumen": "En Manpower Perú buscamos al mejor talento para asumir el reto como Analista de Marketing Digital para uno de nuestro clientes. La oportunidad de tener un futuro mejor, está aquí!",
    "funciones": [
@@ -14242,7 +14374,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/analista-de-marketing-digital-manpowergroup-peru-1118516823.html"
   },
   {
-   "id": 333,
+   "id": 336,
    "puesto": "UPC: Asesor de ventas Institucionales",
    "empresa": "Laureate Perú",
    "cat": "Ventas",
@@ -14252,9 +14384,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 42,
+   "dias": 43,
    "vence": "2027-02-08",
-   "restan": 48,
+   "restan": 47,
    "score": 97,
    "resumen": "EJECUTIVO(A) COMERCIAL B2B – RED LAUREATE (UPC | UPN | CIBERTEC)",
    "funciones": [
@@ -14288,7 +14420,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/upc-asesor-de-ventas-institucionales-sede-surco-laureate-peru-1118515316.html"
   },
   {
-   "id": 334,
+   "id": 337,
    "puesto": "UPC Remoto: Analista de Datos y Programación Horaria",
    "empresa": "Laureate Perú",
    "cat": "Tecnología",
@@ -14298,9 +14430,9 @@ window.CERO_VAGOS = {
    "modalidad": "Remoto",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 42,
+   "dias": 43,
    "vence": "2027-02-08",
-   "restan": 48,
+   "restan": 47,
    "score": 97,
    "resumen": "En UPC contribuimos a la transformación del Perú a través de una educación inclusiva, accesible y de calidad que transforma vidas .",
    "funciones": [
@@ -14337,7 +14469,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/upc-remoto-analista-de-datos-y-programacion-horaria-sector-educativo-temporal-1-mes-laureate-peru-1118515318.html"
   },
   {
-   "id": 335,
+   "id": 338,
    "puesto": "Asistente de sst (solo técnicos egresado ) S",
    "empresa": "ARCH LATAM",
    "cat": "Ingeniería",
@@ -14347,9 +14479,9 @@ window.CERO_VAGOS = {
    "modalidad": "Remoto",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 42,
+   "dias": 43,
    "vence": "2027-02-08",
-   "restan": 48,
+   "restan": 47,
    "score": 95,
    "resumen": "¡ÚNETE A ARCH LATAM COMO ASISTENTE DE SST!",
    "funciones": [
@@ -14381,7 +14513,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/asistente-de-sst-solo-tecnicos-egresado-s-.1500-s-.200-vale-de-alimentacion-planilla-completa-arch-latam-1118516889.html"
   },
   {
-   "id": 336,
+   "id": 339,
    "puesto": "Técnico Electromecánico",
    "empresa": "GESPASA",
    "cat": "Ingeniería",
@@ -14391,9 +14523,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 42,
+   "dias": 43,
    "vence": "2027-01-09",
-   "restan": 18,
+   "restan": 17,
    "score": 95,
    "resumen": "Realizar la instalación, mantenimiento preventivo y correctivo de equipos.",
    "funciones": [
@@ -14422,7 +14554,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/tecnico-electromecanico-gespasa-1118512970.html"
   },
   {
-   "id": 337,
+   "id": 340,
    "puesto": "Anfitrión",
    "empresa": "MACGA",
    "cat": "Otros",
@@ -14432,9 +14564,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Trujillo",
    "fuente": "Bumeran",
-   "dias": 42,
+   "dias": 43,
    "vence": "2027-02-08",
-   "restan": 48,
+   "restan": 47,
    "score": 95,
    "resumen": "Asegurar la operatividad y el orden del módulo de atención.",
    "funciones": [
@@ -14462,7 +14594,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/anfitrion-macga-1118513242.html"
   },
   {
-   "id": 338,
+   "id": 341,
    "puesto": "auxiliar de almacen",
    "empresa": "FCEDIFICACIONES",
    "cat": "Logística",
@@ -14472,9 +14604,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 42,
+   "dias": 43,
    "vence": "2027-01-09",
-   "restan": 18,
+   "restan": 17,
    "score": 95,
    "resumen": "Somos una empresa Inmobiliaria & Constructora. Queremos seleccionar al mejor profesional que quiera empezar una nueva experiencia laboral, y desarrollarse en nuestra empresa.",
    "funciones": [
@@ -14504,7 +14636,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/auxiliar-de-almacen-fcedificaciones-1118513246.html"
   },
   {
-   "id": 339,
+   "id": 342,
    "puesto": "Analista Comercial",
    "empresa": "DANKE",
    "cat": "Ventas",
@@ -14514,9 +14646,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 42,
+   "dias": 43,
    "vence": "2027-01-09",
-   "restan": 18,
+   "restan": 17,
    "score": 95,
    "resumen": "En Grupo HNG, seguimos impulsando el crecimiento de nuestras empresas a través del talento y la innovación.",
    "funciones": [
@@ -14544,7 +14676,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/analista-comercial-danke-1118513250.html"
   },
   {
-   "id": 340,
+   "id": 343,
    "puesto": "Vendedora Multifuncional",
    "empresa": "GRUPO KARODA SAC",
    "cat": "Ventas",
@@ -14554,9 +14686,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 42,
+   "dias": 43,
    "vence": "2027-01-09",
-   "restan": 18,
+   "restan": 17,
    "score": 95,
    "resumen": "Atender y asesorar a los clientes de manera presencial en tienda.",
    "funciones": [
@@ -14590,7 +14722,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/vendedora-multifuncional-grupo-karoda-sac-1118513362.html"
   },
   {
-   "id": 341,
+   "id": 344,
    "puesto": "Diseñadora de modas los",
    "empresa": "Luvaro",
    "cat": "Otros",
@@ -14600,9 +14732,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 42,
+   "dias": 43,
    "vence": "2027-01-09",
-   "restan": 18,
+   "restan": 17,
    "score": 92,
    "resumen": "En LUVARO , marca de moda 1 0 0% peruana nos encontramos en la búsqueda de un(a) Patronista para incorporarse a nuestro equipo. Buscamos un perfil proactivo, organizado y con interés en desarrollarse la industria de la moda.",
    "funciones": [
@@ -14635,7 +14767,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/patronista-senior-luvaro-1118512712.html"
   },
   {
-   "id": 342,
+   "id": 345,
    "puesto": "Asesor",
    "empresa": "ZENTIDOS ABC S.A.C.",
    "cat": "Ventas",
@@ -14645,9 +14777,9 @@ window.CERO_VAGOS = {
    "modalidad": "Híbrido",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 42,
+   "dias": 43,
    "vence": "2027-01-09",
-   "restan": 18,
+   "restan": 17,
    "score": 92,
    "resumen": "Brindar atención e información a clientes potenciales.",
    "funciones": [
@@ -14677,7 +14809,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/asesor-a-de-ventas-part-time-zentidos-abc-s.a.c.-1118512763.html"
   },
   {
-   "id": 343,
+   "id": 346,
    "puesto": "Auxiliar Contable",
    "empresa": "ESTUDIO CONTABLE PRADO & CUZCANO S.A.C.",
    "cat": "Contabilidad",
@@ -14687,9 +14819,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 42,
+   "dias": 43,
    "vence": "2027-01-09",
-   "restan": 18,
+   "restan": 17,
    "score": 92,
    "resumen": "Buscamos un Auxiliar Contable proactivo y organizado para integrarse a nuestro equipo. El candidato ideal poseerá conocimientos sólidos en contabilidad y habilidades para el registro y análisis de operaciones financieras.",
    "funciones": [
@@ -14717,7 +14849,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/auxiliar-contable-surco-estudio-contable-prado-cuzcano-s.a.c.-1118513010.html"
   },
   {
-   "id": 344,
+   "id": 347,
    "puesto": "Asesor(a) Multiskill",
    "empresa": "TREINTA SAC",
    "cat": "Ventas",
@@ -14727,9 +14859,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Cajamarca",
    "fuente": "Bumeran",
-   "dias": 42,
+   "dias": 43,
    "vence": "2027-02-08",
-   "restan": 48,
+   "restan": 47,
    "score": 92,
    "resumen": "Brindar atención de calidad a los clientes.",
    "funciones": [
@@ -14756,7 +14888,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/asesora-multiskill-treinta-sac-1118513262.html"
   },
   {
-   "id": 345,
+   "id": 348,
    "puesto": "Asistente de Logística",
    "empresa": "MINERA JINXUN PERU S.A.C.",
    "cat": "Logística",
@@ -14766,9 +14898,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 42,
+   "dias": 43,
    "vence": "2027-01-09",
-   "restan": 18,
+   "restan": 17,
    "score": 92,
    "resumen": "Somos una empresa en el sector de comercialización de minerales, en esta oportunidad requiere incorporar un nuevo colaborador para ocupar el puesto de Asistente Logístico , que cumpla con siguientes requerimientos:",
    "funciones": [
@@ -14797,7 +14929,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/asistente-de-logistica-minera-jinxun-peru-s.a.c.-1118512754.html"
   },
   {
-   "id": 346,
+   "id": 349,
    "puesto": "Analista de Créditos e Inversiones Hipotecarias",
    "empresa": "GTH TALENTS",
    "cat": "Recursos Humanos",
@@ -14807,9 +14939,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Arequipa",
    "fuente": "Bumeran",
-   "dias": 42,
+   "dias": 43,
    "vence": "2027-02-08",
-   "restan": 48,
+   "restan": 47,
    "score": 90,
    "resumen": "Buscamos profesionales con experiencia comercial, habilidades de negociación y orientación al cumplimiento de objetivos.",
    "funciones": [
@@ -14841,7 +14973,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/analista-de-creditos-e-inversiones-hipotecarias-gth-talents-1118516886.html"
   },
   {
-   "id": 347,
+   "id": 350,
    "puesto": "Practicante Preprofesional de Ingeniería Civil",
    "empresa": "Grupo Habikon S.A.C.",
    "cat": "Prácticas",
@@ -14851,9 +14983,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 42,
+   "dias": 43,
    "vence": "2027-01-09",
-   "restan": 18,
+   "restan": 17,
    "score": 90,
    "resumen": "Apoyo en la elaboración de presupuestos y programación de obras.",
    "funciones": [
@@ -14878,7 +15010,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/practicante-preprofesional-de-ingenieria-civil-grupo-habikon-s.a.c.-1118516893.html"
   },
   {
-   "id": 348,
+   "id": 351,
    "puesto": "Recepcionista de Hotel",
    "empresa": "HT KIRA",
    "cat": "Administración",
@@ -14888,9 +15020,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 42,
+   "dias": 43,
    "vence": "2027-01-09",
-   "restan": 18,
+   "restan": 17,
    "score": 87,
    "resumen": "Realizar el registro de huéspedes y la actualización de información en los sistemas de gestión hotelera.",
    "funciones": [
@@ -14912,7 +15044,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/recepcionista-de-hotel-ht-kira-1118513230.html"
   },
   {
-   "id": 349,
+   "id": 352,
    "puesto": "Tecnico de Servicios técnicos",
    "empresa": "SINO SUPPLY PERÚ",
    "cat": "Tecnología",
@@ -14922,9 +15054,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 42,
+   "dias": 43,
    "vence": "2027-01-09",
-   "restan": 18,
+   "restan": 17,
    "score": 87,
    "resumen": "Ubicación: Cercado de Lima – Víctor Reynel 1 8 1",
    "funciones": [
@@ -14958,7 +15090,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/tecnico-de-servicios-tecnicos-graficos-sino-supply-peru-1118513311.html"
   },
   {
-   "id": 350,
+   "id": 353,
    "puesto": "Agente de Call Center",
    "empresa": "BOHR PHARMACEUTICAL",
    "cat": "Atención al Cliente",
@@ -14968,9 +15100,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 42,
+   "dias": 43,
    "vence": "2027-01-09",
-   "restan": 18,
+   "restan": 17,
    "score": 86,
    "resumen": "Gestionar llamadas entrantes y salientes, realizando seguimientos efectivos para maximizar las oportunidades de venta.",
    "funciones": [
@@ -14998,7 +15130,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/agente-de-call-center-ventas-y-atencion-al-cliente-bohr-pharmaceutical-1118512823.html"
   },
   {
-   "id": 351,
+   "id": 354,
    "puesto": "Ejecutivo",
    "empresa": "TREINTA SAC",
    "cat": "Ventas",
@@ -15008,9 +15140,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 42,
+   "dias": 43,
    "vence": "2027-01-09",
-   "restan": 18,
+   "restan": 17,
    "score": 81,
    "resumen": "En Mase buscamos Ejecutivos/as de Ventas con experiencia y motivación para incrementar sus ingresos. El rol principal será la comercialización de servicios en entornos residenciales. Tenemos para puesto PART TIME Y FULL TIME.",
    "funciones": [
@@ -15035,7 +15167,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/ejecutivo-a-de-ventas-treinta-sac-1118513255.html"
   },
   {
-   "id": 352,
+   "id": 355,
    "puesto": "Vendedor",
    "empresa": "ADN RETAIL S.A.C.",
    "cat": "Ventas",
@@ -15045,9 +15177,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 44,
+   "dias": 45,
    "vence": "2027-02-06",
-   "restan": 46,
+   "restan": 45,
    "score": 92,
    "resumen": "2 vendedores/as full time para su boutique de Plaza San Miguel.",
    "funciones": [
@@ -15075,7 +15207,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/vendedores-campana-adn-retail-s.a.c.-1118513598.html"
   },
   {
-   "id": 353,
+   "id": 356,
    "puesto": "Asesor(a) de Atención al Cliente",
    "empresa": "Gunz corp",
    "cat": "Atención al Cliente",
@@ -15085,9 +15217,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 44,
+   "dias": 45,
    "vence": "2027-01-07",
-   "restan": 16,
+   "restan": 15,
    "score": 89,
    "resumen": "Brindar atención cordial y personalizada a los clientes.",
    "funciones": [
@@ -15114,7 +15246,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/asesora-de-atencion-al-cliente-gunz-corp-1118513457.html"
   },
   {
-   "id": 354,
+   "id": 357,
    "puesto": "Gestor Comercial de Campo",
    "empresa": "ManpowerGroup Perú",
    "cat": "Ventas",
@@ -15124,9 +15256,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 45,
+   "dias": 46,
    "vence": "2027-02-05",
-   "restan": 45,
+   "restan": 44,
    "score": 97,
    "resumen": "En Manpower Perú buscamos al mejor talento para asumir un nuevo reto laboral como Gestor Comercial de Campo - Tranferencista. ¡La oportunidad de tener un futuro mejor, está aquí!",
    "funciones": [
@@ -15161,7 +15293,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/gestor-comercial-de-campo-|-canal-tradicional-|-ingreso-inmediato-manpowergroup-peru-1118513153.html"
   },
   {
-   "id": 355,
+   "id": 358,
    "puesto": "Supervisor de Marketing",
    "empresa": "ManpowerGroup Perú",
    "cat": "Marketing",
@@ -15171,9 +15303,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 45,
+   "dias": 46,
    "vence": "2027-02-05",
-   "restan": 45,
+   "restan": 44,
    "score": 95,
    "resumen": "En Manpower Perú estamos buscando al mejor talento para asumir la posición de Supervisor de Marketing. ¡La oportunidad de tener un futuro mejor está aquí!",
    "funciones": [
@@ -15202,7 +15334,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/supervisor-de-marketing-food-service-.-empresa-importante-de-consumo-masivo-manpowergroup-peru-1118513269.html"
   },
   {
-   "id": 356,
+   "id": 359,
    "puesto": "Coordinador de Tienda",
    "empresa": "CASALINDA",
    "cat": "Ventas",
@@ -15212,9 +15344,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 45,
+   "dias": 46,
    "vence": "2027-02-05",
-   "restan": 45,
+   "restan": 44,
    "score": 94,
    "resumen": "Liderar, supervisar y desarrollar al equipo de tienda.",
    "funciones": [
@@ -15253,7 +15385,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/coordinador-de-tienda-sjl-casalinda-1118513285.html"
   },
   {
-   "id": 357,
+   "id": 360,
    "puesto": "Atención al cliente",
    "empresa": "elvo",
    "cat": "Ventas",
@@ -15263,9 +15395,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 45,
+   "dias": 46,
    "vence": "2027-02-05",
-   "restan": 45,
+   "restan": 44,
    "score": 94,
    "resumen": "Contactar a clientes potenciales que han expresado interés en nuestros productos.",
    "funciones": [
@@ -15293,7 +15425,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/asesores-de-venta-con-comision-elvo-1118513408.html"
   },
   {
-   "id": 358,
+   "id": 361,
    "puesto": "Auxiliar Contable",
    "empresa": "CHK MATERIALS PERU SAC",
    "cat": "Contabilidad",
@@ -15303,9 +15435,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 45,
+   "dias": 46,
    "vence": "2027-02-05",
-   "restan": 45,
+   "restan": 44,
    "score": 92,
    "resumen": "Profesional técnico egresado o universitario de últimos ciclos",
    "funciones": [
@@ -15337,7 +15469,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/auxiliar-contable-chk-materials-peru-sac-1118513188.html"
   },
   {
-   "id": 359,
+   "id": 362,
    "puesto": "Asesor Comercial Factoring B2B",
    "empresa": "ManpowerGroup Perú",
    "cat": "Ventas",
@@ -15347,9 +15479,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 45,
+   "dias": 46,
    "vence": "2027-02-05",
-   "restan": 45,
+   "restan": 44,
    "score": 91,
    "resumen": "En Manpower Perú buscamos al mejor talento para asumir un nuevo reto laboral como Gestor Comercial Factoring para laborar. ¡La oportunidad de tener un futuro mejor, está aquí!",
    "funciones": [
@@ -15383,7 +15515,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/asesor-comercial-factoring-b2b-|-sector-financiero-y-bancario-|-san-isidro-manpowergroup-peru-1118513152.html"
   },
   {
-   "id": 360,
+   "id": 363,
    "puesto": "Almacenero de repuestos",
    "empresa": "MYM REPUESTOS Y SERVICIOS",
    "cat": "Logística",
@@ -15393,9 +15525,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 45,
+   "dias": 46,
    "vence": "2027-02-05",
-   "restan": 45,
+   "restan": 44,
    "score": 90,
    "resumen": "Descripción del puesto: Almacenero de repuestos",
    "funciones": [
@@ -15420,7 +15552,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/almacenero-de-repuestos-copia-mym-repuestos-y-servicios-1118513338.html"
   },
   {
-   "id": 361,
+   "id": 364,
    "puesto": "Vendedora Jockey",
    "empresa": "ADN RETAIL S.A.C.",
    "cat": "Ventas",
@@ -15430,9 +15562,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 45,
+   "dias": 46,
    "vence": "2027-02-05",
-   "restan": 45,
+   "restan": 44,
    "score": 90,
    "resumen": "Responsable de brindar una adecuada atención al cliente de acuerdo a los estándares de la compañía.",
    "funciones": [
@@ -15455,7 +15587,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/vendedora-jockey-adn-retail-s.a.c.-1118513394.html"
   },
   {
-   "id": 362,
+   "id": 365,
    "puesto": "talento-Técnico Motorizado-con o",
    "empresa": "cyl",
    "cat": "Recursos Humanos",
@@ -15465,9 +15597,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 45,
+   "dias": 46,
    "vence": "2027-01-06",
-   "restan": 15,
+   "restan": 14,
    "score": 89,
    "resumen": "Los postulantes deberán cumplir con el siguiente perfil:",
    "funciones": [
@@ -15494,7 +15626,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/buscamos-talento-tecnico-motorizado-con-o-sin-experiencia-cyl-1118513235.html"
   },
   {
-   "id": 363,
+   "id": 366,
    "puesto": "Técnico motorizado-moto propia- licencia propia",
    "empresa": "cyl",
    "cat": "Recursos Humanos",
@@ -15504,9 +15636,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 45,
+   "dias": 46,
    "vence": "2027-01-06",
-   "restan": 15,
+   "restan": 14,
    "score": 89,
    "resumen": "Los postulantes deberán cumplir con el siguiente perfil:",
    "funciones": [
@@ -15533,7 +15665,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/tecnico-motorizado-moto-propia-licencia-propia-cyl-1118513236.html"
   },
   {
-   "id": 364,
+   "id": 367,
    "puesto": "Auxiliar Contable",
    "empresa": "ZONA LLANTAS",
    "cat": "Contabilidad",
@@ -15543,9 +15675,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 45,
+   "dias": 46,
    "vence": "2027-01-06",
-   "restan": 15,
+   "restan": 14,
    "score": 87,
    "resumen": "Registro de compras.",
    "funciones": [
@@ -15569,7 +15701,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/auxiliar-contable-zona-llantas-1118513261.html"
   },
   {
-   "id": 365,
+   "id": 368,
    "puesto": "Técnico Electricista Tablerista",
    "empresa": "Confidencial",
    "cat": "Ingeniería",
@@ -15579,9 +15711,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 45,
+   "dias": 46,
    "vence": "2027-02-05",
-   "restan": 45,
+   "restan": 44,
    "score": 87,
    "resumen": "Empresa dedicada al alquiler, venta y mantenimiento de grupos electrógenos, se encuentra en búsqueda de un TÉCNICO ELECTRICISTA TABLERISTA para incorporarse a nuestro equipo.",
    "funciones": [
@@ -15610,7 +15742,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/tecnico-electricista-tablerista-2-anos-de-experiencia-1118513395.html"
   },
   {
-   "id": 366,
+   "id": 369,
    "puesto": "Asesor de Cobranzas",
    "empresa": "RECUPERA MAS SAC",
    "cat": "Contabilidad",
@@ -15620,9 +15752,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 46,
+   "dias": 47,
    "vence": "2027-01-05",
-   "restan": 14,
+   "restan": 13,
    "score": 96,
    "resumen": "Realizar la gestión y recuperación de créditos a través de llamadas telefónicas.",
    "funciones": [
@@ -15648,7 +15780,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/asesor-de-cobranzas-call-center-recupera-mas-sac-1118512990.html"
   },
   {
-   "id": 367,
+   "id": 370,
    "puesto": "remoto asesor de retención",
    "empresa": "ADECCO PERU S.A.",
    "cat": "Recursos Humanos",
@@ -15658,9 +15790,9 @@ window.CERO_VAGOS = {
    "modalidad": "Remoto",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 46,
+   "dias": 47,
    "vence": "2027-02-04",
-   "restan": 44,
+   "restan": 43,
    "score": 91,
    "resumen": "Se atenderán llamadas de clientes chilenos que han solicitado la baja de sus servicios con el propósito de retener y fidelizar.",
    "funciones": [
@@ -15699,7 +15831,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/remoto-asesor-de-retencion-con-planilla-completa-adecco-peru-s.a.-1118513141.html"
   },
   {
-   "id": 368,
+   "id": 371,
    "puesto": "Asistente tecnico Conductor",
    "empresa": "Bureau Veritas del Peru SA",
    "cat": "Logística",
@@ -15709,9 +15841,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 46,
+   "dias": 47,
    "vence": "2027-02-04",
-   "restan": 44,
+   "restan": 43,
    "score": 86,
    "resumen": "Realizar el traslado del personal a los puntos de trabajos, de acuerdo al cronograma establecido por su N+1.",
    "funciones": [
@@ -15743,7 +15875,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/asistente-tecnico-conductor-chiclayo-cajamarca-bureau-veritas-del-peru-sa-1118512983.html"
   },
   {
-   "id": 369,
+   "id": 372,
    "puesto": "Asesor(a) de Ventas Call Center",
    "empresa": "Agile Consuling",
    "cat": "Ventas",
@@ -15753,9 +15885,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 46,
+   "dias": 47,
    "vence": "2027-01-05",
-   "restan": 14,
+   "restan": 13,
    "score": 86,
    "resumen": "¿Buscas trabajo, tienes actitud y quieres generar ingresos?",
    "funciones": [
@@ -15787,7 +15919,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/asesora-de-ventas-call-center-portabilidad-movistar-agile-consuling-1118512996.html"
   },
   {
-   "id": 370,
+   "id": 373,
    "puesto": "Practicante Profesional de Operaciones",
    "empresa": "RACIEMSA",
    "cat": "Prácticas",
@@ -15797,9 +15929,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 47,
+   "dias": 48,
    "vence": "2027-02-03",
-   "restan": 43,
+   "restan": 42,
    "score": 100,
    "resumen": "Emitir guías de remisión de acuerdo a los procedimientos del área.",
    "funciones": [
@@ -15825,7 +15957,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/practicante-profesional-de-operaciones-raciemsa-1118511449.html"
   },
   {
-   "id": 371,
+   "id": 374,
    "puesto": "Ingeniero de planeamiento y confiabilidad",
    "empresa": "ANALYTICA MINERAL SERVICES",
    "cat": "Ingeniería",
@@ -15835,9 +15967,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Arequipa",
    "fuente": "Bumeran",
-   "dias": 47,
+   "dias": 48,
    "vence": "2027-03-05",
-   "restan": 73,
+   "restan": 72,
    "score": 95,
    "resumen": "Planificar órdenes de trabajo con alcance, recursos, HH, materiales, herramientas, riesgos, duración y ventanas de intervención.",
    "funciones": [
@@ -15865,48 +15997,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/ingeniero-de-planeamiento-y-confiabilidad-analytica-mineral-services-1118511307.html"
   },
   {
-   "id": 372,
-   "puesto": "Representante de Servicios",
-   "empresa": "CAJA CUSCO",
-   "cat": "Ventas",
-   "min": 1380,
-   "max": 1380,
-   "moneda": "PEN",
-   "modalidad": "Presencial",
-   "ciudad": "Cusco",
-   "fuente": "Bumeran",
-   "dias": 47,
-   "vence": "2027-03-05",
-   "restan": 73,
-   "score": 94,
-   "resumen": "Atender las operaciones de clientes y realizar la venta de servicios brindando un servicio de calidad, transparencia de información y guardando la confidencialidad de las operaciones e información de clientes garantizando la confidencialidad de información de los usuarios.",
-   "funciones": [
-    "Atender las operaciones de clientes y realizar la venta de servicios brindando un servicio de calidad, transparencia de información y guardando la confidencialidad de las operaciones e información de clientes garantizando la confidencialidad de información de los usuarios.",
-    "Orientar a los clientes con información transparente sobre los productos y servicios que se ofrecen, brindando soluciones para asegurar una atención de calidad, cortesía a clientes y preservar una buena imagen institucional.",
-    "Realizar la venta de servicios según las metas asignadas para el cumplimiento de objetivos de las Agencia y de la empresa.",
-    "Realizar el cuadre de efectivo de forma diaria e informar en caso de identificar sobrantes o faltantes para cumplir con los procedimientos de control interno.",
-    "Realizar actividades de control interno que aseguren que las operaciones se realicen cumpliendo los procedimientos internos y normas de entes supervisores, a fin de minimizar riesgos de sanciones."
-   ],
-   "requisitos": [
-    "Experiencia al Cliente",
-    "Espíritu Colaborativo",
-    "Mejora Continua",
-    "Profesional Técnico, Egresado, Bachiller o Estudios truncos de cualquier especialidad de Institutos o Universidades.",
-    "Representante de servicios con categoría superior: Seis (6) meses en el mismo cargo o un (1) año como Auxiliar de Atención al Usuario y Calidad o Puestos equivalentes en empresas del Sistema Financiero.",
-    "Representante de servicios junior: sin experiencia"
-   ],
-   "beneficios": [
-    "Remuneración fija de S/. 1380.",
-    "Tarjeta de alimentación trimestral.",
-    "Oportunidad de Línea de carrera.",
-    "Ingreso a planilla con todos los beneficios de ley.",
-    "Opcional: Acceso a seguro privado de salud.",
-    "Fecha límite de postulación: Jueves 12 de Noviembre del 2026"
-   ],
-   "url": "https://www.bumeran.com.pe/empleos/representante-de-servicios-agencia-puerto-maldonado-caja-cusco-1118511320.html"
-  },
-  {
-   "id": 373,
+   "id": 375,
    "puesto": "Asesor Financiero",
    "empresa": "Expansion Sales Management S.A.C",
    "cat": "Ventas",
@@ -15916,9 +16007,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Puno",
    "fuente": "Bumeran",
-   "dias": 47,
+   "dias": 48,
    "vence": "2027-02-03",
-   "restan": 43,
+   "restan": 42,
    "score": 93,
    "resumen": "Contactar y asesorar a clientes potenciales a través de diversos canales.",
    "funciones": [
@@ -15943,7 +16034,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/asesor-financiero-expansion-sales-management-s.a.c-1118511290.html"
   },
   {
-   "id": 374,
+   "id": 376,
    "puesto": "Especialista de Operaciones Ultima Milla",
    "empresa": "Confidencial",
    "cat": "Logística",
@@ -15953,9 +16044,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 47,
+   "dias": 48,
    "vence": "2027-02-03",
-   "restan": 43,
+   "restan": 42,
    "score": 93,
    "resumen": "¡Únete a nuestro equipo de Operaciones Ultima Milla",
    "funciones": [
@@ -15985,7 +16076,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/especialista-de-operaciones-ultima-milla-1118511440.html"
   },
   {
-   "id": 375,
+   "id": 377,
    "puesto": "Asistente",
    "empresa": "OXO LABORATORIO OPTICO",
    "cat": "Administración",
@@ -15995,9 +16086,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Tarapoto",
    "fuente": "Bumeran",
-   "dias": 47,
+   "dias": 48,
    "vence": "2027-03-05",
-   "restan": 73,
+   "restan": 72,
    "score": 92,
    "resumen": "Asistente Administrativo de Punto de Venta – INVERSIONES ÓPTICAS",
    "funciones": [
@@ -16026,7 +16117,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/asistente-a-administrativo-a-oxo-laboratorio-optico-1118511284.html"
   },
   {
-   "id": 376,
+   "id": 378,
    "puesto": "Practicante Profesional de Ingenieria Industrial",
    "empresa": "Confidencial",
    "cat": "Prácticas",
@@ -16036,9 +16127,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 47,
+   "dias": 48,
    "vence": "2027-02-03",
-   "restan": 43,
+   "restan": 42,
    "score": 90,
    "resumen": "🕘 Presencial | 🧾 Subvención: S/ 1300 | 🗓️ Lunes a viernes de 9:00 a.m. a 6:00 p.m.",
    "funciones": [
@@ -16067,7 +16158,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/practicante-profesional-de-ingenieria-industrial-1118511468.html"
   },
   {
-   "id": 377,
+   "id": 379,
    "puesto": "Analista de Soporte y QA",
    "empresa": "Confidencial",
    "cat": "Tecnología",
@@ -16077,9 +16168,9 @@ window.CERO_VAGOS = {
    "modalidad": "Remoto",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 47,
+   "dias": 48,
    "vence": "2027-02-03",
-   "restan": 43,
+   "restan": 42,
    "score": 84,
    "resumen": "¿Te apasiona la tecnología, disfrutas resolver problemas y tienes buen ojo para detectar errores?",
    "funciones": [
@@ -16114,7 +16205,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/analista-de-soporte-y-qa-|-remoto-1118511444.html"
   },
   {
-   "id": 378,
+   "id": 380,
    "puesto": "Asistente Comerical",
    "empresa": "MALUPLAST SOCIEDAD ANONIMA CERRADA",
    "cat": "Ventas",
@@ -16124,9 +16215,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 48,
+   "dias": 49,
    "vence": "2027-02-02",
-   "restan": 42,
+   "restan": 41,
    "score": 95,
    "resumen": "MALUPLAST S.A.C. UNETE A NUESTRO EQUIPO!",
    "funciones": [
@@ -16151,7 +16242,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/asistente-comerical-maluplast-sociedad-anonima-cerrada-1118509692.html"
   },
   {
-   "id": 379,
+   "id": 381,
    "puesto": "Reponedor por Campaña Lurin",
    "empresa": "ADN RETAIL S.A.C.",
    "cat": "Ventas",
@@ -16161,9 +16252,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 48,
+   "dias": 49,
    "vence": "2027-02-02",
-   "restan": 42,
+   "restan": 41,
    "score": 92,
    "resumen": "Recepcionar, verificar y registrar la mercadería que llega a tienda.",
    "funciones": [
@@ -16192,7 +16283,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/reponedor-por-campana-lurin-adn-retail-s.a.c.-1118509649.html"
   },
   {
-   "id": 380,
+   "id": 382,
    "puesto": "Enfermera colegiada con horarios flexibles",
    "empresa": "Hunting Consulting SAC",
    "cat": "Salud",
@@ -16202,9 +16293,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 48,
+   "dias": 49,
    "vence": "2027-02-02",
-   "restan": 42,
+   "restan": 41,
    "score": 84,
    "resumen": "Administrar vacunas de manera presencial en las sedes de la empresa y mediante visitas a domicilio.",
    "funciones": [
@@ -16225,7 +16316,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/enfermera-colegiada-con-horarios-flexibles-planilla-completa-de-regimen-general-hunting-consulting-sac-1118509679.html"
   },
   {
-   "id": 381,
+   "id": 383,
    "puesto": "Auxiliar de Recursos Humanos",
    "empresa": "Universal Lima E.I.R.L",
    "cat": "Prácticas",
@@ -16235,9 +16326,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 48,
+   "dias": 49,
    "vence": "2027-01-03",
-   "restan": 12,
+   "restan": 11,
    "score": 82,
    "resumen": "En Universal Consorcio C. estamos en búsqueda de estudiantes interesados en realizar prácticas preprofesionales y desarrollar sus habilidades en el área de Recursos Humanos.",
    "funciones": [
@@ -16266,7 +16357,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/auxiliar-de-recursos-humanos--medio-tiempo-|-practicantes-universal-lima-e.i.r.l-1118509789.html"
   },
   {
-   "id": 382,
+   "id": 384,
    "puesto": "Promotor(a) de Ventas Retail",
    "empresa": "ARCH LATAM",
    "cat": "Ventas",
@@ -16276,9 +16367,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 49,
+   "dias": 50,
    "vence": "2027-02-01",
-   "restan": 41,
+   "restan": 40,
    "score": 97,
    "resumen": "¡Únete a CREDITEX y desarrolla tu talento comercial!",
    "funciones": [
@@ -16315,7 +16406,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/promotora-de-ventas-retail--sector-textil-|-s-1250-comisiones-|-la-molina-arch-latam-1118507985.html"
   },
   {
-   "id": 383,
+   "id": 385,
    "puesto": "Operador de montacarga",
    "empresa": "Confidencial",
    "cat": "Logística",
@@ -16325,9 +16416,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 49,
+   "dias": 50,
    "vence": "2027-02-01",
-   "restan": 41,
+   "restan": 40,
    "score": 96,
    "resumen": "Importante empresa del sector Industrial se encuentra en búsqueda Operadores de MONTACARGA para SEDE PUNTA HERMOSA que cumpla con las siguientes tareas.",
    "funciones": [
@@ -16356,7 +16447,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/montacarguistas-zona-sur-punta-hermosa-lurin-ves-vmt-punta-negra-bsf-1118508034.html"
   },
   {
-   "id": 384,
+   "id": 386,
    "puesto": "Jefe de Almacén",
    "empresa": "INSUMOS PERU SAC",
    "cat": "Logística",
@@ -16366,9 +16457,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 49,
+   "dias": 50,
    "vence": "2027-02-01",
-   "restan": 41,
+   "restan": 40,
    "score": 95,
    "resumen": "En Insumos Perú, empresa importadora y comercializadora de insumos para la industria textil, buscamos un Jefe de Almacén para liderar las operaciones de nuestro almacén en La Victoria.",
    "funciones": [
@@ -16399,7 +16490,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/jefe-de-almacen-insumos-peru-sac-1118508004.html"
   },
   {
-   "id": 385,
+   "id": 387,
    "puesto": "Supervisor de Logística",
    "empresa": "Confidencial",
    "cat": "Logística",
@@ -16409,9 +16500,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 49,
+   "dias": 50,
    "vence": "2027-02-01",
-   "restan": 41,
+   "restan": 40,
    "score": 93,
    "resumen": "Si tienes experiencia coordinando conductores, auxiliares y equipos operativos, organizando rutas y asegurando que los paquetes lleguen a su destino en los tiempos establecidos, ¡esta oportunidad es para ti!",
    "funciones": [
@@ -16444,7 +16535,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/supervisor-de-logistica-1118508012.html"
   },
   {
-   "id": 386,
+   "id": 388,
    "puesto": "Practicante Profesional de Laboratorio Químico",
    "empresa": "Consorcio Minero Horizonte S.A.",
    "cat": "Prácticas",
@@ -16454,9 +16545,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "La Libertad",
    "fuente": "Bumeran",
-   "dias": 49,
+   "dias": 50,
    "vence": "2027-03-03",
-   "restan": 71,
+   "restan": 70,
    "score": 84,
    "resumen": "Empresa peruana que realiza labores de exploración, explotación y metalurgia de minerales auríferos.",
    "funciones": [
@@ -16480,7 +16571,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/practicante-profesional-de-laboratorio-quimico-consorcio-minero-horizonte-s.a.-1118492515.html"
   },
   {
-   "id": 387,
+   "id": 389,
    "puesto": "Asistente de Cotizaciones",
    "empresa": "Well Consulting Services",
    "cat": "Ventas",
@@ -16490,9 +16581,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 50,
+   "dias": 51,
    "vence": "2027-01-31",
-   "restan": 40,
+   "restan": 39,
    "score": 89,
    "resumen": "Empresa líder en el rubro de equipamiento y servicios técnicos para la industria panificadora y gastronómica, se encuentra en la búsqueda del mejor talento para la posición de: ASISTENTE DE COTIZACIONES",
    "funciones": [
@@ -16518,7 +16609,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/asistente-de-cotizaciones-well-consulting-services-1118506221.html"
   },
   {
-   "id": 388,
+   "id": 390,
    "puesto": "Supervisor de Operaciones y Administración de Inmuebles",
    "empresa": "EDIFICIOS Y CONST. SANTA PATRICIA S.A.",
    "cat": "Otros",
@@ -16528,9 +16619,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 51,
+   "dias": 52,
    "vence": "2027-01-30",
-   "restan": 39,
+   "restan": 38,
    "score": 92,
    "resumen": "Buscamos un profesional organizado, con buena comunicación y orientación al servicio, para supervisar la operación de edificios corporativos, estacionamientos y servicios de soporte del hotel, coordinando con los responsables de cada sede.",
    "funciones": [
@@ -16561,7 +16652,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/supervisor-de-operaciones-y-administracion-de-inmuebles-edificios-y-const.-santa-patricia-s.a.-1118504438.html"
   },
   {
-   "id": 389,
+   "id": 391,
    "puesto": "Jefe de Administración y Finanzas",
    "empresa": "EDIFICIOS Y CONST. SANTA PATRICIA S.A.",
    "cat": "Contabilidad",
@@ -16571,9 +16662,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 51,
+   "dias": 52,
    "vence": "2027-01-30",
-   "restan": 39,
+   "restan": 38,
    "score": 92,
    "resumen": "Buscamos un profesional con sólida capacidad financiera, contable y analítica para liderar la gestión administrativa y financiera de empresas vinculadas a hotelería, edificios corporativos y estacionamientos.",
    "funciones": [
@@ -16611,7 +16702,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/jefe-de-administracion-y-finanzas-edificios-y-const.-santa-patricia-s.a.-1118504442.html"
   },
   {
-   "id": 390,
+   "id": 392,
    "puesto": "Auxiliar de Iventario- almacen industrial",
    "empresa": "T&T Ingeniería y Construcción S.A.",
    "cat": "Logística",
@@ -16621,9 +16712,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 51,
+   "dias": 52,
    "vence": "2027-01-30",
-   "restan": 39,
+   "restan": 38,
    "score": 91,
    "resumen": "Recibir, verificar, almacenar las tuberías y/o materiales.",
    "funciones": [
@@ -16649,7 +16740,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/auxiliar-de-iventario-almacen-industrial-tt-ingenieria-y-construccion-s.a.-1118504377.html"
   },
   {
-   "id": 391,
+   "id": 393,
    "puesto": "Asesor de ventas Seguros Vida Digital",
    "empresa": "ManpowerGroup Perú",
    "cat": "Ventas",
@@ -16659,9 +16750,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 51,
+   "dias": 52,
    "vence": "2027-01-30",
-   "restan": 39,
+   "restan": 38,
    "score": 89,
    "resumen": "🚀 ¡IMPULSA TUS INGRESOS! BUSCAMOS ASESORES/AS COMERCIALES DIGITALES – SEGUROS DE VIDA",
    "funciones": [
@@ -16691,7 +16782,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/asesor-de-ventas-seguros-vida-digital-manpowergroup-peru-1118504437.html"
   },
   {
-   "id": 392,
+   "id": 394,
    "puesto": "Practicante de Administración",
    "empresa": "Confidencial",
    "cat": "Prácticas",
@@ -16701,9 +16792,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Callao",
    "fuente": "Bumeran",
-   "dias": 51,
+   "dias": 52,
    "vence": "2027-01-30",
-   "restan": 39,
+   "restan": 38,
    "score": 84,
    "resumen": "Nos encontramos en la Búsqueda de un Practicante de Administración con los siguientes requisitos:",
    "funciones": [
@@ -16728,7 +16819,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/practicante-de-administracion-ingles-intermedio-1118504328.html"
   },
   {
-   "id": 393,
+   "id": 395,
    "puesto": "Analista de Atención al Cliente y Onboarding",
    "empresa": "Confidencial",
    "cat": "Atención al Cliente",
@@ -16738,9 +16829,9 @@ window.CERO_VAGOS = {
    "modalidad": "Remoto",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 52,
+   "dias": 53,
    "vence": "2027-01-29",
-   "restan": 38,
+   "restan": 37,
    "score": 95,
    "resumen": "Horario: Lunes a sábado, de 8:00 a. m. a 5:00 p. m.",
    "funciones": [
@@ -16773,7 +16864,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/analista-de-atencion-al-cliente-y-onboarding-1118504207.html"
   },
   {
-   "id": 394,
+   "id": 396,
    "puesto": "Analista de Aseguramiento de Calidad de Software",
    "empresa": "Confidencial",
    "cat": "Tecnología",
@@ -16783,9 +16874,9 @@ window.CERO_VAGOS = {
    "modalidad": "Remoto",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 52,
+   "dias": 53,
    "vence": "2027-01-29",
-   "restan": 38,
+   "restan": 37,
    "score": 93,
    "resumen": "¡Únete a una empresa del sector e-commerce en crecimiento!",
    "funciones": [
@@ -16812,7 +16903,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/analista-de-aseguramiento-de-calidad-de-software-qa-junior-|-e-commerce-1118504254.html"
   },
   {
-   "id": 395,
+   "id": 397,
    "puesto": "Jefe de Cocina",
    "empresa": "Perú Tres Nortes",
    "cat": "Gastronomía",
@@ -16822,9 +16913,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Tarapoto",
    "fuente": "Bumeran",
-   "dias": 52,
+   "dias": 53,
    "vence": "2027-01-29",
-   "restan": 38,
+   "restan": 37,
    "score": 92,
    "resumen": "Supervisar y dirigir las operaciones diarias de la cocina.",
    "funciones": [
@@ -16852,7 +16943,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/jefe-de-cocina-chef-ejecutivo-peru-tres-nortes-1118504188.html"
   },
   {
-   "id": 396,
+   "id": 398,
    "puesto": "Supervisor Comercial",
    "empresa": "Confidencial",
    "cat": "Ventas",
@@ -16862,9 +16953,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 52,
+   "dias": 53,
    "vence": "2027-01-29",
-   "restan": 38,
+   "restan": 37,
    "score": 90,
    "resumen": "¡Buscamos un líder comercial que convierta oportunidades en resultados!",
    "funciones": [
@@ -16897,7 +16988,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/supervisor-comercial-1118504256.html"
   },
   {
-   "id": 397,
+   "id": 399,
    "puesto": "Operario",
    "empresa": "APJL TEXTIL S.A.C.",
    "cat": "Ingeniería",
@@ -16907,9 +16998,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 52,
+   "dias": 53,
    "vence": "2026-12-30",
-   "restan": 8,
+   "restan": 7,
    "score": 87,
    "resumen": "Colaborar activamente en los distintos procesos de producción textil.",
    "funciones": [
@@ -16933,7 +17024,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/operario-a-de-produccion-textil-apjl-textil-s.a.c.-1118504212.html"
   },
   {
-   "id": 398,
+   "id": 400,
    "puesto": "Recepcionista o Counter",
    "empresa": "BUMERAN SELECTA",
    "cat": "Administración",
@@ -16943,9 +17034,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 53,
+   "dias": 54,
    "vence": "2027-01-28",
-   "restan": 37,
+   "restan": 36,
    "score": 97,
    "resumen": "Clínica veterinaria y centro integral para el cuidado de mascotas",
    "funciones": [
@@ -16985,7 +17076,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/recepcionista-o-counter--clinica-veterinaria-en-los-olivos-bumeran-selecta-1118504057.html"
   },
   {
-   "id": 399,
+   "id": 401,
    "puesto": "Técnico de Laboratorio",
    "empresa": "Confidencial",
    "cat": "Tecnología",
@@ -16995,9 +17086,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 53,
+   "dias": 54,
    "vence": "2027-01-28",
-   "restan": 37,
+   "restan": 36,
    "score": 91,
    "resumen": "Tomar y recibir las muestras verificando el petitorio de análisis de los pacientes cumpliendo los procedimientos y criterios establecidos.",
    "funciones": [
@@ -17020,7 +17111,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/tecnico-de-laboratorio-1118343421.html"
   },
   {
-   "id": 400,
+   "id": 402,
    "puesto": "Auxiliar de Almacén",
    "empresa": "Eurofirms Group",
    "cat": "Logística",
@@ -17030,9 +17121,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 53,
+   "dias": 54,
    "vence": "2027-01-28",
-   "restan": 37,
+   "restan": 36,
    "score": 88,
    "resumen": "Somos Eurofirms empresa dedicada al Reclutamiento y Selección del mejor talento nos encontramos en búsqueda de Auxiliar de Almacén para importante empresa de productos para el cuidado personal.",
    "funciones": [
@@ -17062,7 +17153,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/en-eurofirms-group-promovemos-el-liderazgo-basado-en-valores-y-el-desarrollo-continuo-de-las-person-eurofirms-group-1118503947.html"
   },
   {
-   "id": 401,
+   "id": 403,
    "puesto": "Vendedor Faucett",
    "empresa": "ADN RETAIL S.A.C.",
    "cat": "Ventas",
@@ -17072,9 +17163,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 54,
+   "dias": 55,
    "vence": "2027-01-27",
-   "restan": 36,
+   "restan": 35,
    "score": 92,
    "resumen": "Asesoramiento a clientes en búsqueda de los diversos productos.",
    "funciones": [
@@ -17103,7 +17194,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/vendedor-faucett-adn-retail-s.a.c.-1118502538.html"
   },
   {
-   "id": 402,
+   "id": 404,
    "puesto": "Reponedor",
    "empresa": "ADN RETAIL S.A.C.",
    "cat": "Ventas",
@@ -17113,9 +17204,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 54,
+   "dias": 55,
    "vence": "2027-01-27",
-   "restan": 36,
+   "restan": 35,
    "score": 92,
    "resumen": "1 reponedor/a para su boutique del C.C. Jockey Plaza.",
    "funciones": [
@@ -17144,7 +17235,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/reponedores-por-campana-adn-retail-s.a.c.-1118502541.html"
   },
   {
-   "id": 403,
+   "id": 405,
    "puesto": "Asesor corporativo de Seguros vehiculares Rímac en concesionarias en Lima",
    "empresa": "TCONTAKTO SAC",
    "cat": "Ventas",
@@ -17154,9 +17245,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 54,
+   "dias": 55,
    "vence": "2027-01-27",
-   "restan": 36,
+   "restan": 35,
    "score": 87,
    "resumen": "Actualmente nos encontramos en la búsqueda de Ejecutivos de ventas para Seguros vehiculares dentro del concesionario en LIMA!",
    "funciones": [
@@ -17180,7 +17271,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/asesor-corporativo-de-seguros-vehiculares-rimac-en-concesionarias-en-lima-tcontakto-sac-1118502522.html"
   },
   {
-   "id": 404,
+   "id": 406,
    "puesto": "Asistente de Back Office I",
    "empresa": "Caja de Pensiones Militar Policial",
    "cat": "Atención al Cliente",
@@ -17190,9 +17281,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 54,
+   "dias": 55,
    "vence": "2027-01-27",
-   "restan": 36,
+   "restan": 35,
    "score": 86,
    "resumen": "Somos la empresa “ Caja de Pensiones Militar Policial ”, ubicada en el distrito de San Isidro y actualmente estamos en búsqueda de un nuevo talento para el puesto de ASISTENTE DE BACK OFFICE I para el Departamento de Control de Inversiones.",
    "funciones": [
@@ -17227,7 +17318,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/asistente-de-back-office-i-caja-de-pensiones-militar-policial-1118498922.html"
   },
   {
-   "id": 405,
+   "id": 407,
    "puesto": "Ejecutivo Comercial B2B",
    "empresa": "Grupo Tawa",
    "cat": "Ventas",
@@ -17237,9 +17328,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 54,
+   "dias": 55,
    "vence": "2027-01-26",
-   "restan": 35,
+   "restan": 34,
    "score": 83,
    "resumen": "Importante empresa del sector Retail se encuentra en la búsqueda de Ejecutivo de ventas para integrarse al una empresa líder en servicios empresariales en el distrito de Jesús María.",
    "funciones": [
@@ -17275,7 +17366,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/ejecutivo-comercial-b2b-ventas-corporativas-comisiones-ilimitadas-jesus-maria-grupo-tawa-1118502436.html"
   },
   {
-   "id": 406,
+   "id": 408,
    "puesto": "Asesor",
    "empresa": "BUMERAN SELECTA",
    "cat": "Ventas",
@@ -17285,9 +17376,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Arequipa",
    "fuente": "Bumeran",
-   "dias": 55,
+   "dias": 56,
    "vence": "2027-02-25",
-   "restan": 65,
+   "restan": 64,
    "score": 100,
    "resumen": "Gestionar y desarrollar comercialmente la cartera de clientes industriales asignada.",
    "funciones": [
@@ -17330,7 +17421,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/asesor-a-tecnico-comercial-mina--arequipa-bumeran-selecta-1118500956.html"
   },
   {
-   "id": 407,
+   "id": 409,
    "puesto": "Auxiliar de Reclutamiento y Selección",
    "empresa": "SSAYS",
    "cat": "Recursos Humanos",
@@ -17340,9 +17431,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 55,
+   "dias": 56,
    "vence": "2027-01-26",
-   "restan": 35,
+   "restan": 34,
    "score": 95,
    "resumen": "Somos SSAYS, una empresa peruana con más de 38 años de trayectoria, líder en servicios de limpieza profesional, saneamiento ambiental y Facility Management a nivel nacional.",
    "funciones": [
@@ -17376,7 +17467,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/auxiliar-de-reclutamiento-y-seleccion-ssays-1118500751.html"
   },
   {
-   "id": 408,
+   "id": 410,
    "puesto": "Técnico Controlador de Mineral",
    "empresa": "Consorcio Minero Horizonte S.A.",
    "cat": "Ingeniería",
@@ -17386,9 +17477,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "La Libertad",
    "fuente": "Bumeran",
-   "dias": 55,
+   "dias": 56,
    "vence": "2027-02-25",
-   "restan": 65,
+   "restan": 64,
    "score": 95,
    "resumen": "Empresa peruana que realiza labores de exploración, explotación y metalurgia de minerales auríferos.",
    "funciones": [
@@ -17416,7 +17507,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/tecnico-controlador-de-mineral-mina-parcoy-consorcio-minero-horizonte-s.a.-1118500829.html"
   },
   {
-   "id": 409,
+   "id": 411,
    "puesto": "Asesor de Ventas por Call Center",
    "empresa": "Confidencial",
    "cat": "Ventas",
@@ -17426,9 +17517,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 55,
+   "dias": 56,
    "vence": "2027-01-26",
-   "restan": 35,
+   "restan": 34,
    "score": 89,
    "resumen": "La Universidad Norbert Wiener se encuentra en búsqueda de un(a) Ejecutivo(a) de Ventas Call Center para incorporarse a nuestro equipo comercial.",
    "funciones": [
@@ -17462,7 +17553,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/asesor-de-ventas-por-call-center-sector-educativo-s-1918-asegurable-1er-mes-s-3000-de-variable-1118500878.html"
   },
   {
-   "id": 410,
+   "id": 412,
    "puesto": "Técnica",
    "empresa": "Mind selection",
    "cat": "Logística",
@@ -17472,9 +17563,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 55,
+   "dias": 56,
    "vence": "2027-01-26",
-   "restan": 35,
+   "restan": 34,
    "score": 89,
    "resumen": "En Molinos del Triunfo nos encontramos en la búsqueda de un Montacarguista comprometido y responsable para formar parte de nuestro equipo.",
    "funciones": [
@@ -17507,7 +17598,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/montacarguista-experiencia-certificada-molinos-del-triunfo-sede-callao-mind-selection-1118500876.html"
   },
   {
-   "id": 411,
+   "id": 413,
    "puesto": "Ayudante de Cocina Restaurante Cafeteria",
    "empresa": "La Mora",
    "cat": "Gastronomía",
@@ -17517,9 +17608,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 55,
+   "dias": 56,
    "vence": "2027-01-26",
-   "restan": 35,
+   "restan": 34,
    "score": 88,
    "resumen": "Pastelería y Panadería La Mora, cafetería y pastelería europea con 30 años de trayectoria, se encuentra en búsqueda de Ayudantes de Cocina para nuestras sede MIRAFLORES .",
    "funciones": [
@@ -17553,7 +17644,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/ayudante-de-cocina-restaurante-cafeteria-la-mora-1118500742.html"
   },
   {
-   "id": 412,
+   "id": 414,
    "puesto": "Ayudante de cocina para Restaurante cafeteria San Isidro",
    "empresa": "La Mora",
    "cat": "Gastronomía",
@@ -17563,9 +17654,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 55,
+   "dias": 56,
    "vence": "2027-01-26",
-   "restan": 35,
+   "restan": 34,
    "score": 88,
    "resumen": "Pastelería y Panadería La Mora, cafetería y pastelería europea con 30 años de trayectoria, se encuentra en búsqueda de Ayudantes de Cocina para nuestras sedes de SAN ISIDRO",
    "funciones": [
@@ -17599,7 +17690,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/ayudante-de-cocina-para-restaurante-cafeteria-san-isidro-la-mora-1118500748.html"
   },
   {
-   "id": 413,
+   "id": 415,
    "puesto": "Asesor",
    "empresa": "Laboral.AI",
    "cat": "Marketing",
@@ -17609,9 +17700,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 56,
+   "dias": 57,
    "vence": "2026-12-26",
-   "restan": 4,
+   "restan": 3,
    "score": 96,
    "resumen": "Atender consultas a través de diversos canales de comunicación (mensajería instantánea, redes sociales, llamadas) con empatía y profesionalismo.",
    "funciones": [
@@ -17636,7 +17727,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/asesor-a-de-bienestar-laboral.ai-1118499244.html"
   },
   {
-   "id": 414,
+   "id": 416,
    "puesto": "Gestor",
    "empresa": "ManpowerGroup Perú",
    "cat": "Marketing",
@@ -17646,9 +17737,9 @@ window.CERO_VAGOS = {
    "modalidad": "Remoto",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 56,
+   "dias": 57,
    "vence": "2027-01-25",
-   "restan": 34,
+   "restan": 33,
    "score": 92,
    "resumen": "Modalidad: Híbrida (2 días presenciales y 3 días remotos) Horario: Lunes a viernes, de 8:30 a. m. a 6:30 p. m.",
    "funciones": [
@@ -17673,7 +17764,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/gestor-a-de-contenido-digital-junior-2-dias-presenciales-y-3-dias-remotos-manpowergroup-peru-1118499132.html"
   },
   {
-   "id": 415,
+   "id": 417,
    "puesto": "Intercorp: Asesor de Ventas",
    "empresa": "Sip",
    "cat": "Ventas",
@@ -17683,9 +17774,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 56,
+   "dias": 57,
    "vence": "2027-01-25",
-   "restan": 34,
+   "restan": 33,
    "score": 92,
    "resumen": "Perfilar al cliente, despertar interés, brindar asesoría financiera, ofrecer y vender la combinación de productos establecidos por Sip, según la necesidad del cliente.",
    "funciones": [
@@ -17713,7 +17804,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/sip-intercorp-asesor-de-ventas-plataforma-jiron-de-la-union-tiempo-completo-sip-1118499298.html"
   },
   {
-   "id": 416,
+   "id": 418,
    "puesto": "Asesor(a) de Atención al Cliente",
    "empresa": "ManpowerGroup Perú",
    "cat": "Atención al Cliente",
@@ -17723,9 +17814,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 56,
+   "dias": 57,
    "vence": "2027-01-25",
-   "restan": 34,
+   "restan": 33,
    "score": 92,
    "resumen": "Estudios técnicos o superiores en Administración, Ingeniería Industrial o carreras afines (en curso, truncos o concluidos).",
    "funciones": [
@@ -17754,7 +17845,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/asesora-de-atencion-al-cliente-call-center-concesionario-de-autos-manpowergroup-peru-1118497568.html"
   },
   {
-   "id": 417,
+   "id": 419,
    "puesto": "Anfitrion de Estacionamiento Vivanda Pezet",
    "empresa": "apparka",
    "cat": "Recursos Humanos",
@@ -17764,9 +17855,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 56,
+   "dias": 57,
    "vence": "2027-01-25",
-   "restan": 34,
+   "restan": 33,
    "score": 89,
    "resumen": "En apparka nos encontramos en búsqueda del mejor talento para el puesto de Anfitrión de Estacionamiento.",
    "funciones": [
@@ -17794,7 +17885,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/anfitrion-de-estacionamiento-vivanda-pezet-pago-quincenal-planilla-completa-apparka-1118499137.html"
   },
   {
-   "id": 418,
+   "id": 420,
    "puesto": "Auxiliar Contable",
    "empresa": "ManpowerGroup Perú",
    "cat": "Contabilidad",
@@ -17804,9 +17895,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 56,
+   "dias": 57,
    "vence": "2027-01-25",
-   "restan": 34,
+   "restan": 33,
    "score": 89,
    "resumen": "En Manpower Perú, por encargo de nuestro cliente estamos en la búsqueda del mejor talento para la vacante de Auxiliar Contable.",
    "funciones": [
@@ -17836,7 +17927,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/auxiliar-contable-manpowergroup-peru-1118497571.html"
   },
   {
-   "id": 419,
+   "id": 421,
    "puesto": "Asistente de Operaciones",
    "empresa": "Happy Teddies",
    "cat": "Logística",
@@ -17846,9 +17937,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Callao",
    "fuente": "Bumeran",
-   "dias": 56,
+   "dias": 57,
    "vence": "2027-01-25",
-   "restan": 34,
+   "restan": 33,
    "score": 87,
    "resumen": "Ensamblar productos y preparar pedidos para su envío.",
    "funciones": [
@@ -17873,7 +17964,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/asistente-de-operaciones-temporal-happy-teddies-1118499181.html"
   },
   {
-   "id": 420,
+   "id": 422,
    "puesto": "Analista senior de control financiero",
    "empresa": "ADECCO PERU S.A.",
    "cat": "Otros",
@@ -17883,9 +17974,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 57,
+   "dias": 58,
    "vence": "2027-01-24",
-   "restan": 33,
+   "restan": 32,
    "score": 100,
    "resumen": "Analizar los estados de resultados y márgenes brutos de las cuentas asignadas, identificando desviaciones entre los resultados teóricos y reales.",
    "funciones": [
@@ -17924,7 +18015,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/analista-senior-de-control-financiero-adecco-peru-s.a.-1118497509.html"
   },
   {
-   "id": 421,
+   "id": 423,
    "puesto": "Asesor Comercial Seguros Vida",
    "empresa": "Nugo Talent hub",
    "cat": "Ventas",
@@ -17934,9 +18025,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 57,
+   "dias": 58,
    "vence": "2027-01-24",
-   "restan": 33,
+   "restan": 32,
    "score": 97,
    "resumen": "En MAPFRE Perú, empresa líder en el sector asegurador, buscamos profesionales con sólida experiencia en ventas consultivas, amplia red de contactos y enfoque en resultados para integrarse a nuestro equipo comercial de Vida.",
    "funciones": [
@@ -17971,7 +18062,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/asesor-comercial-seguros-vida--mapfre-|-sueldo-comisiones-sin-tope-nugo-talent-hub-1118497417.html"
   },
   {
-   "id": 422,
+   "id": 424,
    "puesto": "supervisor de piping",
    "empresa": "CONFIPETROL ANDINA S.A.",
    "cat": "Ingeniería",
@@ -17981,9 +18072,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Arequipa",
    "fuente": "Bumeran",
-   "dias": 57,
+   "dias": 58,
    "vence": "2027-02-23",
-   "restan": 63,
+   "restan": 62,
    "score": 95,
    "resumen": "¡Únete a Confipetrol! Nos encontramos en búsqueda de un Supervisor de Piping para proyectos del sector industrial y minero.",
    "funciones": [
@@ -18011,7 +18102,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/supervisor-de-piping-montaje-de-tuberias-hdpe-confipetrol-andina-s.a.-1118497531.html"
   },
   {
-   "id": 423,
+   "id": 425,
    "puesto": "Asesor(a) de Ventas Financieras",
    "empresa": "ManpowerGroup Perú",
    "cat": "Ventas",
@@ -18021,9 +18112,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 57,
+   "dias": 58,
    "vence": "2027-01-24",
-   "restan": 33,
+   "restan": 32,
    "score": 91,
    "resumen": "¡Si tienes experiencia en ventas y quieres potenciar tus ingresos, esta oportunidad es para ti!",
    "funciones": [
@@ -18055,7 +18146,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/asesora-de-ventas-financieras-creditos-vehiculares-|-incorporacion-inmediata-manpowergroup-peru-1118497527.html"
   },
   {
-   "id": 424,
+   "id": 426,
    "puesto": "Especialista en Comunicaciones y Contenido",
    "empresa": "PRESTACLUB",
    "cat": "Marketing",
@@ -18065,9 +18156,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 58,
+   "dias": 59,
    "vence": "2027-01-23",
-   "restan": 32,
+   "restan": 31,
    "score": 95,
    "resumen": "Diseñar la estrategia anual y trimestral de comunicaciones, PR y contenido, alineada con los objetivos comerciales y el posicionamiento de Prestaclub.",
    "funciones": [
@@ -18103,7 +18194,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/especialista-en-comunicaciones-y-contenido-prestaclub-1118495738.html"
   },
   {
-   "id": 425,
+   "id": 427,
    "puesto": "Auxiliar de Soporte Operativo",
    "empresa": "PRESTACLUB",
    "cat": "Ventas",
@@ -18113,9 +18204,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 58,
+   "dias": 59,
    "vence": "2027-01-23",
-   "restan": 32,
+   "restan": 31,
    "score": 94,
    "resumen": "Realizar el traslado, entrega y recojo de documentos y encargos entre oficinas, clientes, notarías, proveedores y otras entidades.",
    "funciones": [
@@ -18149,7 +18240,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/auxiliar-de-soporte-operativo-prestaclub-1118495726.html"
   },
   {
-   "id": 426,
+   "id": 428,
    "puesto": "Ejecutivo Comercial B2B",
    "empresa": "CASALINDA",
    "cat": "Ventas",
@@ -18159,9 +18250,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 59,
+   "dias": 60,
    "vence": "2027-01-22",
-   "restan": 31,
+   "restan": 30,
    "score": 95,
    "resumen": "Desarrollar el canal institucional y corporativo de CasaLinda mediante la prospección, captación y fidelización de empresas e instituciones. La posición deberá construir una cartera de clientes desde cero, generando nuevas oportunidades de negocio, ventas rentables y relaciones comerciales de largo plazo.",
    "funciones": [
@@ -18203,7 +18294,7 @@ window.CERO_VAGOS = {
    "url": "https://www.bumeran.com.pe/empleos/ejecutivo-comercial-b2b-casalinda-1118480086.html"
   },
   {
-   "id": 427,
+   "id": 429,
    "puesto": "Asesor Comercial B2C",
    "empresa": "CHAMBA TALENT S.A.C.",
    "cat": "Ventas",
@@ -18213,9 +18304,9 @@ window.CERO_VAGOS = {
    "modalidad": "Presencial",
    "ciudad": "Lima",
    "fuente": "Bumeran",
-   "dias": 59,
+   "dias": 60,
    "vence": "2027-01-22",
-   "restan": 31,
+   "restan": 30,
    "score": 89,
    "resumen": "Importante empresa del sector retail busca asesor comercial B2C para incorporarse a su equipo de trabajo.",
    "funciones": [
@@ -18239,177 +18330,6 @@ window.CERO_VAGOS = {
     "Barranco - Presencial | Lunes a Sabado de 9:00 am hasta 6:00 pm"
    ],
    "url": "https://www.bumeran.com.pe/empleos/asesor-comercial-b2c-chamba-talent-s.a.c.-1118495550.html"
-  },
-  {
-   "id": 428,
-   "puesto": "Analista de Reclamos Bancarios",
-   "empresa": "NTT DATA",
-   "cat": "Tecnología",
-   "min": 1400,
-   "max": 1400,
-   "moneda": "PEN",
-   "modalidad": "Remoto",
-   "ciudad": "Lima",
-   "fuente": "Bumeran",
-   "dias": 60,
-   "vence": "2027-01-21",
-   "restan": 30,
-   "score": 95,
-   "resumen": "Analizar y atender reclamaciones e incidencias registradas en los aplicativos del banco.",
-   "funciones": [
-    "Analizar y atender reclamaciones e incidencias registradas en los aplicativos del banco.",
-    "Registrar y actualizar información en los sistemas bancarios.",
-    "Revisar, validar y analizar datos y documentación confidencial.",
-    "Administrar el buzón de correos y gestionar las solicitudes recibidas."
-   ],
-   "requisitos": [
-    "Egresados técnicos o universitarios de Administración, Administración Bancaria, Economía o carreras afines.",
-    "Experiencia mínima de un año en gestión bancaria, incluyendo revisión y análisis de información.",
-    "Experiencia en gestión de reclamaciones o incidencias bancarias de clientes y oficinas.",
-    "Conocimiento de productos bancarios activos o pasivos.",
-    "Experiencia en digitación y registro de información.",
-    "Dominio de Office y Excel a nivel avanzado.",
-    "Disponibilidad para trabajar en turno de madrugada. Se valorará experiencia previa en este horario."
-   ],
-   "beneficios": [
-    "Remuneración: S/ 1,400 + bono de nocturnidad equivalente al 35 % del sueldo.",
-    "Modalidad híbrida: asistencia presencial una o dos veces al mes en Magdalena del Mar.",
-    "Horario: lunes a viernes, de 2:00 a. m. a 12:00 p. m.",
-    "Incorporación prevista: 16/11",
-    "Planilla completa, con todos los beneficios de ley.",
-    "Laptop corporativa para trabajar desde casa.",
-    "Tres medios días libres adicionales a tus vacaciones.",
-    "Aguinaldo por Navidad.",
-    "Pack de cumpleaños.",
-    "Acceso a Cuponeate, plataforma de descuentos corporativos.",
-    "Oportunidad de trabajar en un proyecto internacional.",
-    "“NTT DATA es un entorno inclusivo donde cada voz es escuchada y cada historia es valorada. Por eso, nuestro proceso de selección y reclutamiento se enfoca en identificar el talento sin distinción o sesgos relacionados con género, sexo, orientación sexual, discapacidad, edad u otras características personales”"
-   ],
-   "url": "https://www.bumeran.com.pe/empleos/analista-de-reclamos-bancarios-|-turno-madrugada-hibrido-ntt-data-1118493463.html"
-  },
-  {
-   "id": 429,
-   "puesto": "Operario de producción",
-   "empresa": "GRAFTON LATAM",
-   "cat": "Ingeniería",
-   "min": 1500,
-   "max": 1500,
-   "moneda": "PEN",
-   "modalidad": "Presencial",
-   "ciudad": "Lima",
-   "fuente": "Bumeran",
-   "dias": 60,
-   "vence": "2027-01-21",
-   "restan": 30,
-   "score": 94,
-   "resumen": "Operarios de Producción – Estables (Lurin)",
-   "funciones": [
-    "Realizar el abastecimiento, traslado y manipulación de materiales, insumos y producto terminado, de acuerdo con los procedimientos establecidos.",
-    "Verificar las condiciones operativas de los equipos y materiales durante la ejecución de sus actividades, reportando cualquier anomalía detectada.",
-    "Ejecutar la limpieza de equipos y del área de trabajo, manteniendo las condiciones operativas y evitando la acumulación de producto.",
-    "Informar oportunamente las desviaciones, condiciones inseguras o fallas identificadas durante la operación.",
-    "Cumplir con las BPM, manteniendo el orden y la limpieza del área (5S).",
-    "Lunes a viernes de 7:00 a. m. a 5:20 p. m (turno día) y 7 pm a 5:20 am (turno noche).",
-    "Turnos rotativos quincenales.",
-    "Disponibilidad de horas extras voluntarias de 5:20 p. m. a 7:00 p. m. y 5:20 am a 7:00 am. Las horas extras son pagadas."
-   ],
-   "requisitos": [
-    "Secundaria completa",
-    "Disponibilidad para trabajar horas extras",
-    "Experiencia previa en planta industrial."
-   ],
-   "beneficios": [
-    "Contrato estable: Sueldo básico 1500 + horas extras (pago quincenal)",
-    "Ajuste remunerativo anual",
-    "Alimentación cubierta al 100%",
-    "Bono nocturno (35% adicional a ley)",
-    "Bono de cumpleaños + Bono por primero de mayo + Gratificación extraordinaria anual",
-    "Pago de utilidades",
-    "Bus de acercamiento gratuita en todos los turnos",
-    "En diciembre se da una canasta navideña y vale de pavo",
-    "Asignación educativa por cada hijo + Asignación vacacional",
-    "Planilla directa + Beneficios de ley",
-    "Si buscas una oportunidad de desarrollo y estabilidad laboral en una empresa líder del sector industrial, te invitamos a postular y ser parte de este proceso de selección."
-   ],
-   "url": "https://www.bumeran.com.pe/empleos/operario-de-produccion-grafton-latam-1118495223.html"
-  },
-  {
-   "id": 430,
-   "puesto": "Practicante de Asuntos Regulatorios de Productos Cosméticos",
-   "empresa": "SOUL QUALITY",
-   "cat": "Prácticas",
-   "min": 1200,
-   "max": 1300,
-   "moneda": "PEN",
-   "modalidad": "Presencial",
-   "ciudad": "Lima",
-   "fuente": "Bumeran",
-   "dias": 60,
-   "vence": "2026-12-22",
-   "restan": 0,
-   "score": 93,
-   "resumen": "Apoyar en la gestión de trámites de Asuntos Regulatorios de Productos Sanitarios.",
-   "funciones": [
-    "Apoyar en la gestión de trámites de Asuntos Regulatorios de Productos Sanitarios.",
-    "Coordinar con diversas áreas internas para el correcto desarrollo de las funciones.",
-    "Realizar el seguimiento de trámites administrativos.",
-    "Asegurar el cumplimiento de las normativas vigentes."
-   ],
-   "requisitos": [
-    "Egresado(a) de Farmacia y Bioquímica, Toxicología o carrera afín.",
-    "Sólidos conocimientos en Normas de Productos sanitarios.",
-    "Excelente actitud para el aprendizaje en materia de Asuntos Regulatorios.",
-    "Proactivo(a) y con habilidades de comunicación efectiva.",
-    "Muy buena redacción."
-   ],
-   "beneficios": [
-    "Oportunidad de desarrollo profesional.",
-    "Excelente clima laboral.",
-    "Constante capacitación.",
-    "Ingreso a Pllanilla.",
-    "Desarrollo de Línea de Carrera.",
-    "Grato ambiente laboral.",
-    "Capacitación y actualización constante."
-   ],
-   "url": "https://www.bumeran.com.pe/empleos/practicante-de-asuntos-regulatorios-de-productos-cosmeticos-soul-quality-1118495271.html"
-  },
-  {
-   "id": 431,
-   "puesto": "Practicante Profesional de Gestión de Calidad",
-   "empresa": "SOUL QUALITY",
-   "cat": "Prácticas",
-   "min": 1200,
-   "max": 1300,
-   "moneda": "PEN",
-   "modalidad": "Presencial",
-   "ciudad": "Lima",
-   "fuente": "Bumeran",
-   "dias": 60,
-   "vence": "2026-12-22",
-   "restan": 0,
-   "score": 90,
-   "resumen": "Apoyar en la gestión del soporte documentario de los diferentes casos.",
-   "funciones": [
-    "Apoyar en la gestión del soporte documentario de los diferentes casos.",
-    "Colaborar en la coordinación con otras áreas internas.",
-    "Realizar seguimiento a trámites relacionados con establecimientos."
-   ],
-   "requisitos": [
-    "Egresado(a) de Farmacia y Bioquímica, Toxicología o carrera afín.",
-    "Sólidos conocimientos en Normas sanitarias de Aseguramiento de la Calidad.",
-    "Excelente actitud para el aprendizaje en materia de Gestión de la Calidad.",
-    "Proactivo(a) y con buen manejo de comunicación efectiva."
-   ],
-   "beneficios": [
-    "Forma parte de un excelente clima laboral.",
-    "Acceso a constante capacitación.",
-    "Oportunidad de desarrollo de carrera profesional.",
-    "Ingreso a Pllanilla.",
-    "Desarrollo de Línea de Carrera.",
-    "Grato ambiente laboral.",
-    "Capacitación y actualización constante."
-   ],
-   "url": "https://www.bumeran.com.pe/empleos/practicante-profesional-de-gestion-de-calidad-soul-quality-1118495275.html"
   }
  ]
 };
